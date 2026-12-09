@@ -1,0 +1,341 @@
+{
+	"haven": {
+		"town": {
+			"structures": {
+				"extraAnimation": {
+					"animation": "haven/town-screen/buildings/TBHVEXT6.def",
+					"x": 0,
+					"y": 0,
+					"z": 1
+				},
+				"mageGuild1": {
+					"animation": "haven/town-screen/buildings/TBHVMAGE.def",
+					"x": 0,
+					"y": 0,
+					"z": 14,
+					"border": "haven/town-screen/buildings-border/TOHVMAGE.png",
+					"area": "haven/town-screen/buildings-area/TZHVMAGE.png"
+				},
+				"mageGuild2": {
+					"animation": "haven/town-screen/buildings/TBHVMAG2.def",
+					"x": 0,
+					"y": 0,
+					"z": 14,
+					"border": "haven/town-screen/buildings-border/TOHVMAG2.png",
+					"area": "haven/town-screen/buildings-area/TZHVMAG2.png"
+				},
+				"mageGuild3": {
+					"animation": "haven/town-screen/buildings/TBHVMAG3.def",
+					"x": 0,
+					"y": 0,
+					"z": 14,
+					"border": "haven/town-screen/buildings-border/TOHVMAG3.png",
+					"area": "haven/town-screen/buildings-area/TZHVMAG3.png"
+				},
+				"mageGuild4": {
+					"animation": "haven/town-screen/buildings/TBHVMAG4.def",
+					"x": 0,
+					"y": 0,
+					"z": 14,
+					"border": "haven/town-screen/buildings-border/TOHVMAG4.png",
+					"area": "haven/town-screen/buildings-area/TZHVMAG4.png"
+				},
+				"ship": {
+					"animation": "haven/town-screen/buildings/TBHVDOCK.def",
+					"x": 0,
+					"y": 0,
+					"z": 5,
+					"border": "haven/town-screen/buildings-border/TOHVDOCK.png",
+					"area": "haven/town-screen/buildings-area/TZHVDOCK.png",
+					"hidden": true
+				},
+				"shipyard": {
+					"animation": "haven/town-screen/buildings/TBHVDOCK.def",
+					"x": 0,
+					"y": 0,
+					"z": 4,
+					"border": "haven/town-screen/buildings-border/TOHVDOCK.png",
+					"area": "haven/town-screen/buildings-area/TZHVDOCK.png"
+				},
+				"tavern": {
+					"animation": "haven/town-screen/buildings/TBHVTVRN.def",
+					"x": 0,
+					"y": 0,
+					"z": 14,
+					"border": "haven/town-screen/buildings-border/TOHVTVRN.png",
+					"area": "haven/town-screen/buildings-area/TZHVTVRN.png"
+				},
+				"fort": {
+					"animation": "haven/town-screen/buildings/TBHVCSTL.def",
+					"x": 0,
+					"y": 0,
+					"z": 3,
+					"border": "haven/town-screen/buildings-border/TOHVCSTL.png",
+					"area": "haven/town-screen/buildings-area/TZHVCSTL.png"
+				},
+				"citadel": {
+					"animation": "haven/town-screen/buildings/TBHVCAS2.def",
+					"x": 0,
+					"y": 0,
+					"z": 3,
+					"border": "haven/town-screen/buildings-border/TOHVCAS2.png",
+					"area": "haven/town-screen/buildings-area/TZHVCAS2.png"
+				},
+				"castle": {
+					"animation": "haven/town-screen/buildings/TBHVCAS3.def",
+					"x": 0,
+					"y": 0,
+					"z": 3,
+					"border": "haven/town-screen/buildings-border/TOHVCAS3.png",
+					"area": "haven/town-screen/buildings-area/TZHVCAS3.png"
+				},
+				"villageHall": {
+					"animation": "haven/town-screen/buildings/TBHVHALL.def",
+					"x": 0,
+					"y": 0,
+					"z": 13,
+					"border": "haven/town-screen/buildings-border/TOHVHALL.png",
+					"area": "haven/town-screen/buildings-area/TZHVHALL.png"
+				},
+				"townHall": {
+					"animation": "haven/town-screen/buildings/TBHVHAL2.def",
+					"x": 0,
+					"y": 0,
+					"z": 13,
+					"border": "haven/town-screen/buildings-border/TOHVHAL2.png",
+					"area": "haven/town-screen/buildings-area/TZHVHAL2.png"
+				},
+				"cityHall": {
+					"animation": "haven/town-screen/buildings/TBHVHAL3.def",
+					"x": 0,
+					"y": 0,
+					"z": 13,
+					"border": "haven/town-screen/buildings-border/TOHVHAL3.png",
+					"area": "haven/town-screen/buildings-area/TZHVHAL3.png"
+				},
+				"capitol": {
+					"animation": "haven/town-screen/buildings/TBHVHAL4.def",
+					"x": 0,
+					"y": 0,
+					"z": 13,
+					"border": "haven/town-screen/buildings-border/TOHVHAL4.png",
+					"area": "haven/town-screen/buildings-area/TZHVHAL4.png"
+				},
+				"marketplace": {
+					"animation": "haven/town-screen/buildings/TBHVMARK.def",
+					"x": 0,
+					"y": 0,
+					"z": 5,
+					"border": "haven/town-screen/buildings-border/TOHVMARK.png",
+					"area": "haven/town-screen/buildings-area/TZHVMARK.png"
+				},
+				"resourceSilo": {
+					"animation": "haven/town-screen/buildings/TBHVSILO.def",
+					"x": 0,
+					"y": 0,
+					"z": 8,
+					"border": "haven/town-screen/buildings-border/TOHVSILO.png",
+					"area": "haven/town-screen/buildings-area/TZHVSILO.png"
+				},
+				"blacksmith": {
+					"animation": "haven/town-screen/buildings/TBHVBLAK.def",
+					"x": 0,
+					"y": 0,
+					"z": 8,
+					"border": "haven/town-screen/buildings-border/TOHVBLAK.png",
+					"area": "haven/town-screen/buildings-area/TZHVBLAK.png"
+				},
+				"special1": {
+					"animation": "haven/town-screen/buildings/TBHVSPEC.def",
+					"x": 0,
+					"y": 0,
+					"z": 16,
+					"border": "haven/town-screen/buildings-border/TOHVSPEC.png",
+					"area": "haven/town-screen/buildings-area/TZHVSPEC.png"
+				},
+				"special2": {
+					"animation": "haven/town-screen/buildings/TBHVSPE2.def",
+					"x": 0,
+					"y": 0,
+					"z": 16,
+					"border": "haven/town-screen/buildings-border/TOHVSPE2.png",
+					"area": "haven/town-screen/buildings-area/TZHVSPE2.png"
+				},
+				"horde4": {
+					"animation": "haven/town-screen/buildings/TBHVHRD1.def",
+					"x": 0,
+					"y": 0,
+					"z": 7,
+					"border": "haven/town-screen/buildings-border/TOHVHRD1.png",
+					"area": "haven/town-screen/buildings-area/TZHVHRD1.png",
+					"hidden": true
+				},
+				"horde4Upg": {
+					"animation": "haven/town-screen/buildings/TBHVHRD2.def",
+					"x": 0,
+					"y": 0,
+					"z": 7,
+					"border": "haven/town-screen/buildings-border/TOHVHRD2.png",
+					"area": "haven/town-screen/buildings-area/TZHVHRD2.png",
+					"hidden": true,
+					"builds": "horde4"
+				},
+				"horde3": {
+					"animation": "haven/town-screen/buildings/TBHVHRD3.def",
+					"x": 0,
+					"y": 0,
+					"z": 7,
+					"border": "haven/town-screen/buildings-border/TOHVHRD3.png",
+					"area": "haven/town-screen/buildings-area/TZHVHRD3.png",
+					"hidden": true
+				},
+				"horde3Upg": {
+					"animation": "haven/town-screen/buildings/TBHVHRD4.def",
+					"x": 0,
+					"y": 0,
+					"z": 7,
+					"border": "haven/town-screen/buildings-border/TOHVHRD4.png",
+					"area": "haven/town-screen/buildings-area/TZHVHRD4.png",
+					"hidden": true,
+					"builds": "horde3"
+				},
+				"grail": {
+					"animation": "haven/town-screen/buildings/TBHVHOLY.def",
+					"x": 252,
+					"y": 0,
+					"z": 6,
+					"border": "haven/town-screen/buildings-border/TOHVHOLY.png",
+					"area": "haven/town-screen/buildings-area/TZHVHOLY.png"
+				},
+				"dwellingLvl1": {
+					"animation": "haven/town-screen/buildings/TBHVdw_0.def",
+					"x": 0,
+					"y": 0,
+					"z": 12,
+					"border": "haven/town-screen/buildings-border/TOHVdw_0.png",
+					"area": "haven/town-screen/buildings-area/TZHVdw_0.png"
+				},
+				"dwellingLvl2": {
+					"animation": "haven/town-screen/buildings/TBHVdw_1.def",
+					"x": 0,
+					"y": 0,
+					"z": 7,
+					"border": "haven/town-screen/buildings-border/TOHVdw_1.png",
+					"area": "haven/town-screen/buildings-area/TZHVdw_1.png"
+				},
+				"dwellingLvl3": {
+					"animation": "haven/town-screen/buildings/TBHVdw_2.def",
+					"x": 0,
+					"y": 0,
+					"z": 2,
+					"border": "haven/town-screen/buildings-border/TOHVdw_2.png",
+					"area": "haven/town-screen/buildings-area/TZHVdw_2.png"
+				},
+				"dwellingLvl4": {
+					"animation": "haven/town-screen/buildings/TBHVdw_3.def",
+					"x": 0,
+					"y": 0,
+					"z": 6,
+					"border": "haven/town-screen/buildings-border/TOHVdw_3.png",
+					"area": "haven/town-screen/buildings-area/TZHVdw_3.png"
+				},
+				"dwellingLvl5": {
+					"animation": "haven/town-screen/buildings/TBHVdw_4.def",
+					"x": 0,
+					"y": 0,
+					"z": 7,
+					"border": "haven/town-screen/buildings-border/TOHVdw_4.png",
+					"area": "haven/town-screen/buildings-area/TZHVdw_4.png"
+				},
+				"dwellingLvl6": {
+					"animation": "haven/town-screen/buildings/TBHVdw_5.def",
+					"x": 0,
+					"y": 0,
+					"z": 7,
+					"border": "haven/town-screen/buildings-border/TOHVdw_5.png",
+					"area": "haven/town-screen/buildings-area/TZHVdw_5.png"
+				},
+				"dwellingLvl6B": {
+					"animation": "haven/town-screen/buildings/TBHVdw_5_2.def",
+					"x": 0,
+					"y": 0,
+					"z": 7,
+					"border": "haven/town-screen/buildings-border/TOHVdw_5_2.png",
+					"area": "haven/town-screen/buildings-area/TZHVdw_5_2.png"
+				},
+				"dwellingLvl7": {
+					"animation": "haven/town-screen/buildings/TBHVdw_6.def",
+					"x": 0,
+					"y": 0,
+					"z": 12,
+					"border": "haven/town-screen/buildings-border/TOHVdw_6.png",
+					"area": "haven/town-screen/buildings-area/TZHVdw_6.png"
+				},
+				"dwellingUpLvl1": {
+					"animation": "haven/town-screen/buildings/TBHVup_0.def",
+					"x": 0,
+					"y": 0,
+					"z": 12,
+					"border": "haven/town-screen/buildings-border/TOHVup_0.png",
+					"area": "haven/town-screen/buildings-area/TZHVup_0.png"
+				},
+				"dwellingUpLvl2": {
+					"animation": "haven/town-screen/buildings/TBHVup_1.def",
+					"x": 0,
+					"y": 0,
+					"z": 7,
+					"border": "haven/town-screen/buildings-border/TOHVup_1.png",
+					"area": "haven/town-screen/buildings-area/TZHVup_1.png"
+				},
+				"dwellingUpLvl3": {
+					"animation": "haven/town-screen/buildings/TBHVup_2.def",
+					"x": 0,
+					"y": 0,
+					"z": 2,
+					"border": "haven/town-screen/buildings-border/TOHVup_2.png",
+					"area": "haven/town-screen/buildings-area/TZHVup_2.png"
+				},
+				"dwellingUpLvl4": {
+					"animation": "haven/town-screen/buildings/TBHVup_3.def",
+					"x": 0,
+					"y": 0,
+					"z": 6,
+					"border": "haven/town-screen/buildings-border/TOHVup_3.png",
+					"area": "haven/town-screen/buildings-area/TZHVup_3.png"
+				},
+				"dwellingUpLvl5": {
+					"animation": "haven/town-screen/buildings/TBHVup_4.def",
+					"x": 0,
+					"y": 0,
+					"z": 7,
+					"border": "haven/town-screen/buildings-border/TOHVup_4.png",
+					"area": "haven/town-screen/buildings-area/TZHVup_4.png"
+				},
+				"dwellingUpLvl6": {
+					"animation": "haven/town-screen/buildings/TBHVup_5.def",
+					"x": 0,
+					"y": 0,
+					"z": 7,
+					"border": "haven/town-screen/buildings-border/TOHVup_5.png",
+					"area": "haven/town-screen/buildings-area/TZHVup_5.png"
+				},
+				"dwellingUpLvl6B": {
+					"animation": "haven/town-screen/buildings/TBHVup_5_2.def",
+					"x": 0,
+					"y": 0,
+					"z": 7,
+					"border": "haven/town-screen/buildings-border/TOHVup_5_2.png",
+					"area": "haven/town-screen/buildings-area/TZHVup_5_2.png"
+				},
+				"dwellingUpLvl7": {
+					"animation": "haven/town-screen/buildings/TBHVup_6.def",
+					"x": 0,
+					"y": 0,
+					"z": 12,
+					"border": "haven/town-screen/buildings-border/TOHVup_6.png",
+					"area": "haven/town-screen/buildings-area/TZHVup_6.png"
+				}
+			}
+		}
+	}
+}

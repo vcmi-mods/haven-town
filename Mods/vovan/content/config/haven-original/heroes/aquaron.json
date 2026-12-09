@@ -1,0 +1,53 @@
+{
+  "aquaron": {
+    "class": "admiral",
+    "texts": {
+      "name": "Aquaron",
+      "biography": "Sea bishop Aquaron is one of the finest organizers of the underwater magical community. He founded a powerful guild of sea bishops devoted to the practical study of Water Magic. His long service at the water altars earned him great respect among his fellow sea bishops, who become a formidable force in battle under his command.",
+      "specialty": {
+        "tooltip": "Creature Bonus: Hydromancers",
+        "name": "Hydromancers",
+        "description": "{Hydromancers}\n\nIncreases the Speed of Hydromancers and their upgrades by 1. Their Attack and Defence receive the native creature specialty bonus, scaling with the hero’s level relative to the creature’s tier."
+      }
+    },
+    "images": {
+      "specialtySmall": "haven-original/heroes/aquaron/spec-small.png",
+      "specialtyLarge": "haven-original/heroes/aquaron/spec-large.png",
+      "large": "haven-original/heroes/aquaron/portrait-large.png",
+      "small": "haven-original/heroes/aquaron/portrait-small.png"
+    },
+    "spellbook": [
+      "magicArrow"
+    ],
+    "army": [
+      {
+        "creature": "triton1",
+        "max": 30,
+        "min": 20
+      },
+      {
+        "creature": "crab1",
+        "max": 10,
+        "min": 5
+      },
+      {
+        "creature": "undine1",
+        "max": 4,
+        "min": 3
+      }
+    ],
+    "skills": [
+      {
+        "level": "basic",
+        "skill": "wisdom"
+      },
+      {
+        "level": "basic",
+        "skill": "waterMagic"
+      }
+    ],
+    "specialty": {
+      "creature": "seabishop1"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "marin": {
+    "class": "admiral",
+    "texts": {
+      "name": "Marin",
+      "biography": "A master of Aquaron’s guild of sea bishops, Marin is an expert in Water Magic and has studied every subtlety of the school. On Aquaron’s recommendation, Raven recruited Marin for his Continental Campaign and granted him the rank of Admiral.",
+      "specialty": {
+        "description": "{Water Magic}\n\nStarts with Advanced Water Magic.",
+        "tooltip": "Water Magic",
+        "name": "Water Magic"
+      }
+    },
+    "images": {
+      "specialtySmall": "haven-original/heroes/marin/spec-small.png",
+      "specialtyLarge": "haven-original/heroes/marin/spec-large.png",
+      "large": "haven-original/heroes/marin/portrait-large.png",
+      "small": "haven-original/heroes/marin/portrait-small.png"
+    },
+    "spellbook": [
+      "bless"
+    ],
+    "army": [
+      {
+        "creature": "triton1",
+        "max": 22,
+        "min": 15
+      },
+      {
+        "creature": "triton1",
+        "max": 22,
+        "min": 15
+      },
+      {
+        "creature": "triton1",
+        "max": 21,
+        "min": 15
+      }
+    ],
+    "skills": [
+      {
+        "level": "advanced",
+        "skill": "waterMagic"
+      }
+    ],
+    "specialty": {}
+  }
+}

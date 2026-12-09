@@ -1,0 +1,51 @@
+{
+	"havC03": {
+		"name": {
+			"plural": "Divers",
+			"singular": "Diver"
+		},
+		"advMapAmount": {
+			"max": 30,
+			"min": 16
+		},
+		"faction": "haven",
+		"aiValue": 192,
+		"attack": 7,
+		"cost": {
+			"gold": 120
+		},
+		"damage": {
+			"max": 4,
+			"min": 2
+		},
+		"defense": 5,
+		"fightValue": 196,
+		"hasDoubleWeek": true,
+		"graphics": {
+			"animation": "haven/battle/Hav03.def",
+			"animationTime": {
+				"attack": 1,
+				"idle": 10,
+				"walk": 1
+			},
+			"map": "haven/map/AVWHAV03.def",
+			"iconSmall": "haven/iconsSmall/Port3S.png",
+			"iconLarge": "haven/iconsBig/port3.png",
+			"timeBetweenFidgets": 1
+		},
+		"growth": 8,
+		"hitPoints": 10,
+		"level": 2,
+		"upgrades": [
+			"havC04"
+		],
+		"sound": {
+			"attack": "PLIZATTK.wav",
+			"defend": "PLIZDFND.wav",
+			"killed": "TROGKILL.wav",
+			"move": "PLIZMOVE.wav",
+			"wince": "BASLWNCE.wav"
+		},
+		"speed": 5
+	}
+}

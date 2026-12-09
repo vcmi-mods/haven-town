@@ -1,0 +1,51 @@
+{
+  "triton1": {
+    "name": {
+      "plural": "Tritons",
+      "singular": "Triton"
+    },
+    "advMapAmount": {
+      "max": 50,
+      "min": 20
+    },
+    "faction": "haven-original",
+    "aiValue": 60,
+    "attack": 3,
+    "cost": {
+      "gold": 50
+    },
+    "damage": {
+      "max": 3,
+      "min": 1
+    },
+    "defense": 3,
+    "fightValue": 44,
+    "graphics": {
+      "animation": "haven-original/battle/triton1.def",
+      "animationTime": {
+        "attack": 1,
+        "idle": 10,
+        "walk": 1
+      },
+      "map": "haven-original/map/triton1mini.def",
+      "iconSmall": "haven-original/iconsSmall/triton1s.png",
+      "iconLarge": "haven-original/iconsBig/triton1l.png",
+      "timeBetweenFidgets": 1
+    },
+    "growth": 14,
+    "hitPoints": 7,
+    "horde": 9,
+    "level": 1,
+    "upgrades": [
+      "triton2"
+    ],
+    "sound": {
+      "attack": "haven-original/tritonatk.wav",
+      "defend": "haven-original/tritonblk.wav",
+      "killed": "haven-original/tritondie.wav",
+      "move": "haven-original/tritonwlk.wav",
+      "wince": "haven-original/tritonhit.wav"
+    },
+    "speed": 4
+  }
+}

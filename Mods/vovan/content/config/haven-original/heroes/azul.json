@@ -1,0 +1,54 @@
+{
+  "azul": {
+    "class": "admiralf",
+    "female": true,
+    "texts": {
+      "name": "Azul",
+      "biography": "Azul is a master of the school of cold magic founded by Leviathan himself. After years of practice, she teaches the secrets of Frost Ring, a spell she casts to perfection. Growing tired of teaching, she asked to join Raven’s Continental Campaign, eager to put her skills to use in real combat.",
+      "specialty": {
+        "tooltip": "Spell Bonus: Frost Ring",
+        "name": "Frost Ring",
+        "description": "{Frost Ring}\n\nCasts Frost Ring with damage increased by 3% for every n hero levels (n is the target creature level)."
+      }
+    },
+    "images": {
+      "specialtySmall": "haven-original/heroes/azul/spec-small.png",
+      "specialtyLarge": "haven-original/heroes/azul/spec-large.png",
+      "large": "haven-original/heroes/azul/portrait-large.png",
+      "small": "haven-original/heroes/azul/portrait-small.png"
+    },
+    "spellbook": [
+      "frostRing"
+    ],
+    "army": [
+      {
+        "creature": "crab1",
+        "max": 10,
+        "min": 5
+      },
+      {
+        "creature": "crab1",
+        "max": 10,
+        "min": 5
+      },
+      {
+        "creature": "crab1",
+        "max": 10,
+        "min": 5
+      }
+    ],
+    "skills": [
+      {
+        "level": "basic",
+        "skill": "wisdom"
+      },
+      {
+        "level": "basic",
+        "skill": "intelligence"
+      }
+    ],
+    "specialty": {
+      "spellScalingPercentage": "frostRing"
+    }
+  }
+}

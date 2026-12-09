@@ -1,0 +1,51 @@
+{
+  "sargas": {
+    "class": "manowar",
+    "texts": {
+      "name": "Sargas",
+      "biography": "Sargas devoted years to studying navigation and scouting, becoming proficient in both. By skilfully applying his knowledge, he successfully controlled many pirate enclaves. Knowing this, Commander-in-Chief Raven invited him on his expedition and placed him in charge of the sea movements of his troops.",
+      "specialty": {
+        "tooltip": "Secondary Skill Bonus: Navigation",
+        "name": "Navigation",
+        "description": "{Navigation}\n\nReceives a 5% per level bonus to the Navigation skill effect."
+      }
+    },
+    "images": {
+      "specialtySmall": "haven-original/heroes/sargas/spec-small.png",
+      "specialtyLarge": "haven-original/heroes/sargas/spec-large.png",
+      "large": "haven-original/heroes/sargas/portrait-large.png",
+      "small": "haven-original/heroes/sargas/portrait-small.png"
+    },
+    "army": [
+      {
+        "creature": "triton1",
+        "max": 30,
+        "min": 20
+      },
+      {
+        "creature": "crab1",
+        "max": 10,
+        "min": 5
+      },
+      {
+        "creature": "crab1",
+        "max": 4,
+        "min": 3
+      }
+    ],
+    "skills": [
+      {
+        "level": "basic",
+        "skill": "navigation"
+      },
+      {
+        "level": "basic",
+        "skill": "intelligence"
+      }
+    ],
+    "specialty": {
+      "secondary": "navigation",
+      "stepSize": 5
+    }
+  }
+}

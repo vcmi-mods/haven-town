@@ -1,0 +1,62 @@
+{
+	"leviathan1": {
+		"name": {
+			"plural": "Sea serps",
+			"singular": "Sea serp"
+		},
+		"advMapAmount": {
+			"max": 10,
+			"min": 4
+		},
+		"faction": "haven-old",
+		"aiValue": 5062,
+		"attack": 18,
+		"cost": {
+			"gold": 2500,
+			"crystal": 1
+		},
+		"damage": {
+			"max": 50,
+			"min": 30
+		},
+		"defense": 18,
+		"fightValue": 4100,
+		"graphics": {
+			"animation": "haven/battle/leviathan1.DEF",
+			"map": "haven/map/leviathan1mini.def",
+			"iconSmall": "haven/iconsSmall/leviathan1s.png",
+			"iconLarge": "haven/iconsBig/leviathan1l.png",
+			"timeBetweenFidgets": 1,
+			"animationTime": {
+				"walk": 0.9,
+				"idle": 10.0,
+				"attack": 1.0
+			}
+		},
+		"growth": 1,
+		"hitPoints": 170,
+		"level": 7,
+		"doubleWide": true,
+		"upgrades": [
+			"leviathan2"
+		],
+		"sound": {
+			"attack": "haven/leviatk.wav",
+			"defend": "haven/levihit.wav",
+			"killed": "haven/levidie.wav",
+			"move": "haven/leviwlk.wav",
+			"wince": "haven/levihitw.wav"
+		},
+		"speed": 7,
+		"abilities": {
+			"dragon": {
+				"type": "DRAGON_NATURE"
+			},
+			"KING1": {
+				"type": "KING",
+				"val": 0,
+				"valueType": "ADDITIVE_VALUE"
+			}
+		}
+	}
+}

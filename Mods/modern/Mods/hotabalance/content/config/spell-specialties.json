@@ -1,0 +1,22 @@
+{
+  "haven-town.modern:havMhero11": {
+    "specialty": {
+      "spellScalingVal": 20
+    }
+  },
+  "haven-town.modern:havMhero16": {
+    "specialty#override": {
+      "bonuses": {
+        "cureSpecialty": {
+          "type": "SPECIALTY_CURE",
+          "val": 10
+        }
+      }
+    },
+    "texts": {
+      "specialty": {
+        "description": "Casts Cure with healing increased by 10% for every (8 − N) hero levels, where N is the target creature tier (1–7)."
+      }
+    }
+  }
+}

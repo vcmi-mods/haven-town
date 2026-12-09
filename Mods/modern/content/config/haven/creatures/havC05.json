@@ -1,0 +1,120 @@
+{
+  "havC05": {
+    "name": {
+      "plural": "Arbalists",
+      "singular": "Arbalist"
+    },
+    "advMapAmount": {
+      "max": 25,
+      "min": 12
+    },
+    "faction": "haven",
+    "aiValue": 221,
+    "attack": 9,
+    "cost": {
+      "gold": 200
+    },
+    "damage": {
+      "max": 5,
+      "min": 3
+    },
+    "defense": 7,
+    "fightValue": 226,
+    "graphics": {
+      "animation": "haven/battle/Hav05.def",
+      "animationTime": {
+        "attack": 1,
+        "idle": 10,
+        "walk": 1
+      },
+      "map": "haven/map/AVWHAV05.def",
+      "iconSmall": "haven/iconsSmall/port5S",
+      "iconLarge": "haven/iconsBig/port5",
+      "timeBetweenFidgets": 1,
+      "missile": {
+        "projectile": "PELFX.DEF",
+        "attackClimaxFrame": 7,
+        "offset": {
+          "upperX": 41,
+          "upperY": -92,
+          "middleX": 58,
+          "middleY": -79,
+          "lowerX": 29,
+          "lowerY": -14
+        },
+        "frameAngles": [
+          90,
+          72,
+          45,
+          27,
+          0,
+          -27,
+          -45,
+          -72,
+          -90,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "growth": 7,
+    "horde": 3,
+    "hitPoints": 15,
+    "level": 3,
+    "shots": 12,
+    "upgrades": [
+      "havC06"
+    ],
+    "sound": {
+      "attack": "haven/CHV3ATTK.wav",
+      "defend": "haven/CHV3DFND.wav",
+      "killed": "haven/CHV3KILL.wav",
+      "move": "haven/CHV3MOVE.wav",
+      "shoot": "haven/CHV3SHOT.wav",
+      "wince": "haven/CHV3WNCE.wav"
+    },
+    "speed": 6,
+    "abilities": {
+      "shooter": {
+        "type": "SHOOTER"
+      },
+      "attackInWater": {
+        "type": "PRIMARY_SKILL",
+        "subtype": "attack",
+        "val": 1,
+        "limiters": [
+          {
+            "type": "CREATURE_TERRAIN_LIMITER",
+            "terrain": "water"
+          }
+        ],
+        "description": "{Aquarian}\n+1 Attack, Defence and Speed on water battlefield terrain.",
+        "icon": "haven/icons/bonuses/aquarian.png"
+      },
+      "defenceInWater": {
+        "type": "PRIMARY_SKILL",
+        "subtype": "defence",
+        "val": 1,
+        "limiters": [
+          {
+            "type": "CREATURE_TERRAIN_LIMITER",
+            "terrain": "water"
+          }
+        ],
+        "hidden": true
+      },
+      "speedInWater": {
+        "type": "STACKS_SPEED",
+        "val": 1,
+        "limiters": [
+          {
+            "type": "CREATURE_TERRAIN_LIMITER",
+            "terrain": "water"
+          }
+        ],
+        "hidden": true
+      }
+    }
+  }
+}

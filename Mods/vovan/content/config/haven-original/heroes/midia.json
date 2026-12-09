@@ -1,0 +1,50 @@
+{
+  "midia": {
+    "class": "admiralf",
+    "female": true,
+    "texts": {
+      "name": "Midia",
+      "biography": "Midia, a pupil of Hydron, the oracle of the depths, mastered a particular aspect of Water Magic: its weakening effects. While studying the many manuscripts of the Storm Library, she penetrated the essence of this part of Hydron’s teachings and became unrivalled in that field of magic.",
+      "specialty": {
+        "tooltip": "Spell Bonus: Weakness",
+        "description": "{Weakness}\n\nCasts Weakness with increased effect, based on the level of the target creature.",
+        "name": "Weakness"
+      }
+    },
+    "images": {
+      "specialtySmall": "haven-original/heroes/midia/spec-small.png",
+      "specialtyLarge": "haven-original/heroes/midia/spec-large.png",
+      "large": "haven-original/heroes/midia/portrait-large.png",
+      "small": "haven-original/heroes/midia/portrait-small.png"
+    },
+    "spellbook": [
+      "weakness"
+    ],
+    "army": [
+      {
+        "creature": "triton1",
+        "max": 30,
+        "min": 20
+      },
+      {
+        "creature": "crab1",
+        "max": 10,
+        "min": 5
+      },
+      {
+        "creature": "crab1",
+        "max": 4,
+        "min": 3
+      }
+    ],
+    "skills": [
+      {
+        "level": "advanced",
+        "skill": "waterMagic"
+      }
+    ],
+    "specialty": {
+      "spellFixedAdditive": "weakness"
+    }
+  }
+}
