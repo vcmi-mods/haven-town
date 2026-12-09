@@ -1,0 +1,51 @@
+{
+  "klastrus": {
+    "class": "manowar",
+    "texts": {
+      "name": "Klastrus",
+      "biography": "Klastrus grew up in the ocean depths, curious about what lay above the water. Despite the ridicule of his peers, he repeatedly tried to reach the shore. A huge wave eventually cast him ashore, where the scorching sun nearly killed him. Undine, leader of Raven’s archers, found him and ordered her followers to save the unfortunate octopus. In time he learned the arts of defensive warfare and travelling by ship. He became known as a commander capable of collecting tribute from coastal pirate enclaves and leading his troops into battle. Raven did not take him on his expedition, but Illyanis, with Undine’s support, did, and never regretted it.",
+      "specialty": {
+        "tooltip": "Secondary Skill Bonus: Armorer",
+        "description": "{Armorer}\n\nReceives a 5% per level bonus to the Armorer skill effect.",
+        "name": "Armorer"
+      }
+    },
+    "images": {
+      "specialtySmall": "haven-original/heroes/klastrus/spec-small.png",
+      "specialtyLarge": "haven-original/heroes/klastrus/spec-large.png",
+      "large": "haven-original/heroes/klastrus/portrait-large.png",
+      "small": "haven-original/heroes/klastrus/portrait-small.png"
+    },
+    "army": [
+      {
+        "creature": "triton1",
+        "max": 30,
+        "min": 20
+      },
+      {
+        "creature": "crab1",
+        "max": 10,
+        "min": 5
+      },
+      {
+        "creature": "undine1",
+        "max": 4,
+        "min": 3
+      }
+    ],
+    "skills": [
+      {
+        "level": "basic",
+        "skill": "armorer"
+      },
+      {
+        "level": "basic",
+        "skill": "navigation"
+      }
+    ],
+    "specialty": {
+      "secondary": "armorer",
+      "stepSize": 5
+    }
+  }
+}

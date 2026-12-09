@@ -1,0 +1,54 @@
+{
+  "stella": {
+    "class": "admiralf",
+    "female": true,
+    "texts": {
+      "name": "Stella",
+      "biography": "Stella spent much time in libraries studying ancient manuscripts recovered from ships lost in whirlpools. She soon became a powerful mage, focusing her studies on Haste. Hearing of her abilities, Raven granted her the rank of Admiral on his expedition.",
+      "specialty": {
+        "tooltip": "Spell Bonus: Haste",
+        "name": "Haste",
+        "description": "{Haste}\n\nCasts Haste with increased effect, based on the level of the target creature."
+      }
+    },
+    "images": {
+      "specialtySmall": "haven-original/heroes/stella/spec-small.png",
+      "specialtyLarge": "haven-original/heroes/stella/spec-large.png",
+      "large": "haven-original/heroes/stella/portrait-large.png",
+      "small": "haven-original/heroes/stella/portrait-small.png"
+    },
+    "spellbook": [
+      "haste"
+    ],
+    "army": [
+      {
+        "creature": "triton1",
+        "max": 30,
+        "min": 20
+      },
+      {
+        "creature": "crab1",
+        "max": 10,
+        "min": 5
+      },
+      {
+        "creature": "undine1",
+        "max": 4,
+        "min": 3
+      }
+    ],
+    "skills": [
+      {
+        "level": "basic",
+        "skill": "wisdom"
+      },
+      {
+        "level": "basic",
+        "skill": "learning"
+      }
+    ],
+    "specialty": {
+      "spellFixedAdditive": "haste"
+    }
+  }
+}

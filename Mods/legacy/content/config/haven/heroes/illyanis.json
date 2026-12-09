@@ -1,0 +1,53 @@
+{
+	"illyanis" : {
+		"class" : "manowarf",
+		"female" : true,
+		"texts" : {
+			"name" : "Illyanis",
+			"biography" : "Illianis is a descendant of wild sirens. With her blood, she is immune to their cries and considers them the best soldiers. The sirens have been known to perform any of her requests faster than the wind. The main features of Illianis are her subtle tactical flair and her ruthlessness to her enemies.",
+			"specialty" : {
+				"tooltip" : "Creature Bonus: Siren",
+				"name" : "Siren",
+				"description" : "Increases Speed of any Siren by 1 and their Attack and defense skills by 5% for every 3 levels (rounded up)."
+			}
+		},
+		"images" : {
+			"specialtySmall" : "haven/heroes/illyanis/spec-small.png",
+			"specialtyLarge" : "haven/heroes/illyanis/spec-large.png",
+			"large" : "haven/heroes/illyanis/portrait-large.png",
+			"small" : "haven/heroes/illyanis/portrait-small.png"
+		},
+		"army" : [
+			{
+				"creature" : "triton1",
+				"max" : 30,
+				"min" : 20
+			},
+			{
+				"creature" : "crab1",
+				"max" : 10,
+				"min" : 5
+			},
+			{
+				"creature" : "undine1",
+				"max" : 4,
+				"min" : 3
+			}
+		],
+
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "tactics"
+			},
+			{
+				"level" : "basic",
+				"skill" : "offence"
+			}
+		],
+
+		"specialty" : {
+			"creature" : "siren1"
+		}
+	}
+}

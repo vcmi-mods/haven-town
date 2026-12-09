@@ -1,0 +1,108 @@
+{
+	"haven-old" : {
+		"town" : {
+			"siege" : {
+				"shooter" : "undine1",
+				"imagePrefix" : "haven/siege/sgfg",
+				"towerIconSmall" : "haven/icons/arrowtowersmall",
+				"towerIconLarge" : "haven/icons/arrowtowerslarge",
+				"gate" : {
+					"arch" : {
+						"x" : 470,
+						"y" : 238
+					},
+					"gate" : {
+						"x" : 399,
+						"y" : 274
+					}
+				},
+				"moat" : {
+					"bank" : {
+						"x" : 407,
+						"y" : 80
+					},
+					"moat" : {
+						"x" : 407,
+						"y" : 80
+					}
+				},
+				"static" : {
+					"background" : {
+						"x" : 600,
+						"y" : 50
+					},
+					"bottom" : {
+						"x" : 509,
+						"y" : 346
+					},
+					"top" : {
+						"x" : 490,
+						"y" : 97
+					}
+				},
+				"towers" : {
+					"bottom" : {
+						"battlement" : {
+							"x" : 608,
+							"y" : 505
+						},
+						"creature" : {
+							"x" : 382,
+							"y" : 288
+						},
+						"tower" : {
+							"x" : 608,
+							"y" : 505
+						}
+					},
+					"keep" : {
+						"battlement" : {
+							"x" : 650,
+							"y" : 140
+						},
+						"creature" : {
+							"x" : 540,
+							"y" : -70
+						},
+						"tower" : {
+							"x" : 650,
+							"y" : 140
+						}
+					},
+					"top" : {
+						"battlement" : {
+							"x" : 576,
+							"y" : 28
+						},
+						"creature" : {
+							"x" : 341,
+							"y" : -180
+						},
+						"tower" : {
+							"x" : 576,
+							"y" : 28
+						}
+					}
+				},
+				"walls" : {
+					"bottom" : {
+						"x" : 509,
+						"y" : 346
+					},
+					"bottomMid" : {
+						"x" : 468,
+						"y" : 299
+					},
+					"upper" : {
+						"x" : 521,
+						"y" : 41
+					},
+					"upperMid" : {
+						"x" : 471,
+						"y" : 147
+					}
+				}
+			}
+		}
+	}
+}

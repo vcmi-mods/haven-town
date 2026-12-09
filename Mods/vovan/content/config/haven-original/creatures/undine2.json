@@ -1,0 +1,81 @@
+{
+  "undine2": {
+    "name": {
+      "plural": "Undine Guardians",
+      "singular": "Undine Guardian"
+    },
+    "advMapAmount": {
+      "max": 20,
+      "min": 12
+    },
+    "faction": "haven-original",
+    "aiValue": 325,
+    "attack": 9,
+    "cost": {
+      "gold": 135
+    },
+    "damage": {
+      "max": 5,
+      "min": 3
+    },
+    "defense": 8,
+    "fightValue": 250,
+    "graphics": {
+      "animation": "haven-original/battle/undine2.def",
+      "animationTime": {
+        "attack": 1,
+        "idle": 10,
+        "walk": 1
+      },
+      "map": "haven-original/map/undine2mini.def",
+      "iconSmall": "haven-original/iconsSmall/undine2s.png",
+      "iconLarge": "haven-original/iconsBig/undine2l.png",
+      "timeBetweenFidgets": 1,
+      "missile": {
+        "projectile": "PELFX.DEF",
+        "attackClimaxFrame": 8,
+        "offset": {
+          "upperX": 41,
+          "upperY": -92,
+          "middleX": 58,
+          "middleY": -79,
+          "lowerX": 29,
+          "lowerY": -14
+        },
+        "frameAngles": [
+          90,
+          72,
+          45,
+          27,
+          0,
+          -27,
+          -45,
+          -72,
+          -90,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "growth": 7,
+    "horde": 6,
+    "hitPoints": 14,
+    "level": 3,
+    "shots": 24,
+    "sound": {
+      "attack": "PIXIATTK.wav",
+      "defend": "PIXIDFND.wav",
+      "killed": "PIXIKILL.wav",
+      "move": "HCRSMOVE.wav",
+      "shoot": "WELFSHOT.wav",
+      "wince": "PIXIWNCE.wav"
+    },
+    "speed": 6,
+    "abilities": {
+      "shooter": {
+        "type": "SHOOTER"
+      }
+    }
+  }
+}

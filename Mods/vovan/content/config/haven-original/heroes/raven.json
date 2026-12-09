@@ -1,0 +1,50 @@
+{
+  "raven": {
+    "class": "manowar",
+    "texts": {
+      "name": "Raven",
+      "biography": "Raven is a strong-willed commander and an accomplished diplomat. As a triton himself, he favours soldiers of his own race, and they respond in kind. Raven faces the difficult task of mastering continental diplomacy.",
+      "specialty": {
+        "tooltip": "Creature Bonus: Tritons",
+        "name": "Tritons",
+        "description": "{Tritons}\n\nIncreases the Speed of Tritons and their upgrades by 1. Their Attack and Defence receive the native creature specialty bonus, scaling with the hero’s level relative to the creature’s tier."
+      }
+    },
+    "images": {
+      "specialtySmall": "haven-original/heroes/raven/spec-small.png",
+      "specialtyLarge": "haven-original/heroes/raven/spec-large.png",
+      "large": "haven-original/heroes/raven/portrait-large.png",
+      "small": "haven-original/heroes/raven/portrait-small.png"
+    },
+    "army": [
+      {
+        "creature": "triton1",
+        "max": 30,
+        "min": 20
+      },
+      {
+        "creature": "crab1",
+        "max": 10,
+        "min": 5
+      },
+      {
+        "creature": "undine1",
+        "max": 4,
+        "min": 3
+      }
+    ],
+    "skills": [
+      {
+        "level": "basic",
+        "skill": "diplomacy"
+      },
+      {
+        "level": "basic",
+        "skill": "leadership"
+      }
+    ],
+    "specialty": {
+      "creature": "triton1"
+    }
+  }
+}

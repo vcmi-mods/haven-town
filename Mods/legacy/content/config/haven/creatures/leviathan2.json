@@ -1,0 +1,68 @@
+{
+	"leviathan2": {
+		"name": {
+			"plural": "Leviathans",
+			"singular": "Leviathan"
+		},
+		"advMapAmount": {
+			"max": 8,
+			"min": 3
+		},
+		"faction": "haven-old",
+		"aiValue": 6377,
+		"attack": 26,
+		"cost": {
+			"gold": 4000,
+			"crystal": 2
+		},
+		"damage": {
+			"max": 50,
+			"min": 30
+		},
+		"defense": 22,
+		"fightValue": 4990,
+		"graphics": {
+			"animation": "haven/battle/leviathan2.def",
+			"map": "haven/map/leviathan2mini.def",
+			"iconSmall": "haven/iconsSmall/leviathan2s.png",
+			"iconLarge": "haven/iconsBig/leviathan2l.png",
+			"timeBetweenFidgets": 1,
+			"animationTime": {
+				"walk": 0.9,
+				"idle": 10.0,
+				"attack": 1.0
+			}
+		},
+		"growth": 1,
+		"hitPoints": 300,
+		"level": 7,
+		"doubleWide": true,
+		"sound": {
+			"attack": "haven/leviatk.wav",
+			"defend": "haven/levihit.wav",
+			"killed": "haven/levidie.wav",
+			"move": "haven/leviwlk.wav",
+			"wince": "haven/levihit.wav"
+		},
+		"speed": 11,
+		"abilities": {
+			"dragon": {
+				"type": "DRAGON_NATURE"
+			},
+			"reduceDefence": {
+				"type": "ENEMY_DEFENCE_REDUCTION",
+				"val": 20
+			},
+			"lifeEater": {
+				"type": "SPELL_BEFORE_ATTACK",
+				"subtype": "spell.seaWrath2",
+				"val": 100
+			},
+			"KING1": {
+				"type": "KING",
+				"val": 0,
+				"valueType": "ADDITIVE_VALUE"
+			}
+		}
+	}
+}

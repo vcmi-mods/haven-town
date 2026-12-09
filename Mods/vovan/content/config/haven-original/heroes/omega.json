@@ -1,0 +1,52 @@
+{
+  "omega": {
+    "class": "manowarf",
+    "female": true,
+    "texts": {
+      "name": "Omega",
+      "biography": "Omega served under Sargas and eventually won his favour through persistence in battle and mastery of Offence. Although the Manowar initially disliked the ambitious siren, he became convinced of her reliability and devotion. He recommended her to Raven, who was seeking commanders for his expedition to the continent.",
+      "specialty": {
+        "tooltip": "Secondary Skill Bonus: offence",
+        "name": "Offence",
+        "description": "{Offence}\n\nReceives a 5% per level bonus to the Offence skill effect."
+      }
+    },
+    "images": {
+      "specialtySmall": "haven-original/heroes/omega/spec-small.png",
+      "specialtyLarge": "haven-original/heroes/omega/spec-large.png",
+      "large": "haven-original/heroes/omega/portrait-large.png",
+      "small": "haven-original/heroes/omega/portrait-small.png"
+    },
+    "army": [
+      {
+        "creature": "triton1",
+        "max": 30,
+        "min": 20
+      },
+      {
+        "creature": "crab1",
+        "max": 10,
+        "min": 5
+      },
+      {
+        "creature": "undine1",
+        "max": 4,
+        "min": 3
+      }
+    ],
+    "skills": [
+      {
+        "level": "basic",
+        "skill": "offence"
+      },
+      {
+        "level": "basic",
+        "skill": "navigation"
+      }
+    ],
+    "specialty": {
+      "secondary": "offence",
+      "stepSize": 5
+    }
+  }
+}

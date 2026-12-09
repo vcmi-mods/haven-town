@@ -1,0 +1,48 @@
+{
+  "crab3": {
+    "name": {
+      "plural": "Spider Crabs",
+      "singular": "Spider Crab"
+    },
+    "advMapAmount": {
+      "max": 25,
+      "min": 16
+    },
+    "faction": "haven-old",
+    "aiValue": 221,
+    "attack": 9,
+    "cost": {
+      "gold": 190
+    },
+    "damage": {
+      "max": 5,
+      "min": 3
+    },
+    "defense": 7,
+    "fightValue": 226,
+    "graphics": {
+      "animation": "haven/battle/crab3.def",
+      "animationTime": {
+        "attack": 1,
+        "idle": 10,
+        "walk": 1
+      },
+      "map": "haven/map/crab3mini.def",
+      "iconSmall": "haven/iconsSmall/crab3s.png",
+      "iconLarge": "haven/iconsBig/crab3l.png",
+      "timeBetweenFidgets": 1
+    },
+    "growth": 10,
+    "doubleWide": true,
+    "hitPoints": 16,
+    "level": 2,
+    "sound": {
+      "attack": "haven/crabatk.wav",
+      "defend": "haven/crabblk.wav",
+      "killed": "haven/crabdie.wav",
+      "move": "haven/crabwlk.wav",
+      "wince": "haven/crabhit.wav"
+    },
+    "speed": 5
+  }
+}

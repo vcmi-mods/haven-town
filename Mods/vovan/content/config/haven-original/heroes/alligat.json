@@ -1,0 +1,50 @@
+{
+  "alligat": {
+    "class": "manowar",
+    "texts": {
+      "name": "Alligat",
+      "biography": "Raven searched for a capable commander for his expedition before attracting the attention of Alligat, a member of the crab race. Although crabs are notoriously difficult to control, Alligat proved remarkably skilled at handling them. Crabs under his command are particularly strong and disciplined. These qualities earned him a place among the future commanders of Raven’s Continental Campaign.",
+      "specialty": {
+        "tooltip": "Creature Bonus: Crabs",
+        "name": "Crabs",
+        "description": "{Crabs}\n\nIncreases the Speed of Crabs and their upgrades by 1. Their Attack and Defence receive the native creature specialty bonus, scaling with the hero’s level relative to the creature’s tier."
+      }
+    },
+    "images": {
+      "specialtySmall": "haven-original/heroes/alligat/spec-small.png",
+      "specialtyLarge": "haven-original/heroes/alligat/spec-large.png",
+      "large": "haven-original/heroes/alligat/portrait-large.png",
+      "small": "haven-original/heroes/alligat/portrait-small.png"
+    },
+    "army": [
+      {
+        "creature": "crab1",
+        "max": 16,
+        "min": 10
+      },
+      {
+        "creature": "crab1",
+        "max": 8,
+        "min": 5
+      },
+      {
+        "creature": "undine1",
+        "max": 4,
+        "min": 3
+      }
+    ],
+    "skills": [
+      {
+        "level": "basic",
+        "skill": "armorer"
+      },
+      {
+        "level": "basic",
+        "skill": "tactics"
+      }
+    ],
+    "specialty": {
+      "creature": "crab1"
+    }
+  }
+}

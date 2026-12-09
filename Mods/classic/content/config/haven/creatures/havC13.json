@@ -1,0 +1,62 @@
+{
+	"havC13": {
+		"name": {
+			"plural": "Leviathans",
+			"singular": "Leviathan"
+		},
+		"advMapAmount": {
+			"max": 10,
+			"min": 4
+		},
+		"faction": "haven",
+		"aiValue": 5062,
+		"attack": 18,
+		"cost": {
+			"gold": 2500,
+			"sulfur": 1
+		},
+		"damage": {
+			"max": 50,
+			"min": 30
+		},
+		"defense": 18,
+		"fightValue": 4100,
+		"graphics": {
+			"animation": "haven/battle/Hav13.def",
+			"map": "haven/map/AVWHAV13.def",
+			"iconSmall": "haven/iconsSmall/port13S.png",
+			"iconLarge": "haven/iconsBig/port13.png",
+			"timeBetweenFidgets": 1,
+			"animationTime": {
+				"walk": 0.9,
+				"idle": 10.0,
+				"attack": 1.0
+			}
+		},
+		"growth": 1,
+		"hitPoints": 170,
+		"level": 7,
+		"doubleWide": true,
+		"upgrades": [
+			"havC14"
+		],
+		"sound": {
+			"attack": "haven/CHV7ATTK.wav",
+			"defend": "haven/CHV7DFND.wav",
+			"killed": "haven/CHV7KILL.wav",
+			"move": "haven/CHV7MOVE.wav",
+			"wince": "haven/CHV7WNCE.wav"
+		},
+		"speed": 7,
+		"abilities": {
+			"dragon": {
+				"type": "DRAGON_NATURE"
+			},
+			"KING1": {
+				"type": "KING",
+				"val": 0,
+				"valueType": "ADDITIVE_VALUE"
+			}
+		}
+	}
+}

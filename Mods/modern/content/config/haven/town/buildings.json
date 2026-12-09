@@ -1,0 +1,645 @@
+{
+  "haven": {
+    "town": {
+      "buildings": {
+        "mageGuild1": {
+          "description": "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
+          "name": "Mage Guild Level 1",
+          "cost": {
+            "wood": 5,
+            "ore": 5,
+            "gold": 2000
+          }
+        },
+        "mageGuild2": {
+          "description": "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
+          "name": "Mage Guild Level 2",
+          "cost": {
+            "wood": 5,
+            "mercury": 4,
+            "ore": 5,
+            "sulfur": 4,
+            "crystal": 4,
+            "gems": 4,
+            "gold": 1000
+          }
+        },
+        "mageGuild3": {
+          "description": "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
+          "name": "Mage Guild Level 3",
+          "cost": {
+            "wood": 5,
+            "mercury": 6,
+            "ore": 5,
+            "sulfur": 6,
+            "crystal": 6,
+            "gems": 6,
+            "gold": 1000
+          }
+        },
+        "mageGuild4": {
+          "description": "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
+          "name": "Mage Guild Level 4",
+          "cost": {
+            "wood": 5,
+            "mercury": 8,
+            "ore": 5,
+            "sulfur": 8,
+            "crystal": 8,
+            "gems": 8,
+            "gold": 1000
+          }
+        },
+        "tavern": {
+          "name": "Tavern",
+          "description": "The Tavern increases increases morale for troops defending the city.",
+          "cost": {
+            "wood": 5,
+            "gold": 500
+          }
+        },
+        "fort": {
+          "name": "Fort",
+          "description": "The Fort provides your town with defensive walls.",
+          "cost": {
+            "wood": 20,
+            "ore": 20,
+            "gold": 5000
+          }
+        },
+        "citadel": {
+          "name": "Citadel",
+          "description": "Including a 50% increase to base creature growth, the Citadel adds a keep, and other terrain obstacles, to a town's defenses.",
+          "cost": {
+            "ore": 5,
+            "gold": 2500
+          }
+        },
+        "castle": {
+          "name": "Castle",
+          "description": "The Castle adds two arrow towers, fortifies your town's defenses, and doubles base creature growth.",
+          "cost": {
+            "wood": 10,
+            "ore": 10,
+            "gold": 5000
+          }
+        },
+        "villageHall": {
+          "name": "Village Hall",
+          "description": "The Village Hall allows you to purchase town structures and earns your kingdom 500 gold per day."
+        },
+        "townHall": {
+          "name": "Town Hall",
+          "description": "The Town Hall allows you to purchase town structures and earns your kingdom 1000 gold per day.",
+          "cost": {
+            "gold": 2500
+          }
+        },
+        "cityHall": {
+          "name": "City Hall",
+          "description": "The City Hall allows you to purchase town structures and earns your kingdom 2000 gold per day.",
+          "cost": {
+            "gold": 5000
+          },
+          "requires": [
+            "allOf",
+            [
+              "mageGuild1"
+            ],
+            [
+              "blacksmith"
+            ],
+            [
+              "marketplace"
+            ]
+          ]
+        },
+        "capitol": {
+          "name": "Capitol",
+          "description": "The Capitol earns your kingdom 4000 gold per day.",
+          "cost": {
+            "gold": 10000
+          }
+        },
+        "marketplace": {
+          "name": "Marketplace",
+          "description": "With the Marketplace, you can buy and sell resources (exchange rates increase with each Marketplace you own).",
+          "cost": {
+            "wood": 5,
+            "gold": 500
+          }
+        },
+        "ship": {
+          "name": "Boat",
+          "description": "Boats are waiting for sailing."
+        },
+        "shipyard": {
+          "name": "Shipyard",
+          "description": "The Shipyard allows you to purchase ships.",
+          "cost": {
+            "wood": 20,
+            "gold": 2000
+          }
+        },
+        "resourceSilo": {
+          "description": "The Resource Silo provides you with an additional +1 sulfur each day.",
+          "name": "Resource Silo",
+          "cost": {
+            "ore": 5,
+            "gold": 5000
+          },
+          "produce": {
+            "sulfur": 1
+          }
+        },
+        "blacksmith": {
+          "description": "The Blacksmith provides your armies with Ballista.",
+          "name": "Blacksmith",
+          "warMachine": "ballista",
+          "cost": {
+            "wood": 5,
+            "gold": 1000
+          }
+        },
+        "special1": {
+          "description": "The Navigation Library adds 50% of base sea movement to all heroes of the town owner.",
+          "name": "Navigation Library",
+          "cost": {
+            "gold": 1000,
+            "ore": 5,
+            "wood": 5
+          },
+          "requires": [
+            "mageGuild1"
+          ],
+          "bonuses": [
+            {
+              "type": "MOVEMENT",
+              "subtype": "heroMovementSea",
+              "val": 50,
+              "valueType": "PERCENT_TO_BASE",
+              "propagator": "PLAYER"
+            }
+          ]
+        },
+        "special2": {
+          "description": "Lighthouse can improve ship movement for all heroes.",
+          "name": "Lighthouse",
+          "cost": {
+            "gold": 1000,
+            "wood": 10
+          },
+          "requires": [
+            "special1"
+          ],
+          "bonuses": [
+            {
+              "propagator": "PLAYER",
+              "type": "MOVEMENT",
+              "subtype": "heroMovementSea",
+              "val": 500
+            }
+          ]
+        },
+        "special3": {
+          "description": "Once per week, stake 1000 gold for a random reward: nothing, resources, an artifact, or a gold prize with an artifact.",
+          "name": "Casino",
+          "cost": {
+            "gold": 1000,
+            "ore": 5,
+            "gems": 2
+          },
+          "requires": [
+            "allOf",
+            [
+              "fort"
+            ],
+            [
+              "marketplace"
+            ]
+          ],
+          "manualHeroVisit": true,
+          "configuration": {
+            "rewards": [
+              {
+                "appearChance": {
+                  "max": 25
+                },
+                "resources": {
+                  "gold": -1000
+                },
+                "limiter": {
+                  "resources": {
+                    "gold": 1000
+                  }
+                },
+                "message": "{Casino}\n\nYou lose 1000 gold and win nothing."
+              },
+              {
+                "appearChance": {
+                  "min": 25,
+                  "max": 50
+                },
+                "resources": [
+                  {
+                    "anyOf": [
+                      "ore",
+                      "mercury",
+                      "gems",
+                      "sulfur",
+                      "crystal"
+                    ],
+                    "min": 1,
+                    "max": 6
+                  },
+                  {
+                    "type": "gold",
+                    "amount": -1000
+                  }
+                ],
+                "limiter": {
+                  "resources": {
+                    "gold": 1000
+                  }
+                },
+                "message": "{Casino}\n\nYou lose 1000 gold but win 1–6 units of a random resource."
+              },
+              {
+                "appearChance": {
+                  "min": 50,
+                  "max": 75
+                },
+                "artifacts": [
+                  {
+                    "class": "TREASURE"
+                  }
+                ],
+                "resources": {
+                  "gold": -1000
+                },
+                "limiter": {
+                  "resources": {
+                    "gold": 1000
+                  }
+                },
+                "message": "{Casino}\n\nYou lose 1000 gold but win a Treasure artifact."
+              },
+              {
+                "appearChance": {
+                  "min": 75,
+                  "max": 95
+                },
+                "artifacts": [
+                  {
+                    "class": "MINOR"
+                  }
+                ],
+                "resources": {
+                  "gold": 2000
+                },
+                "limiter": {
+                  "resources": {
+                    "gold": 1000
+                  }
+                },
+                "message": "{Casino}\n\nYou win a Minor artifact and gain 2000 gold net."
+              },
+              {
+                "appearChance": {
+                  "min": 95,
+                  "max": 100
+                },
+                "artifacts": [
+                  {
+                    "class": "MAJOR"
+                  }
+                ],
+                "resources": {
+                  "gold": 5000
+                },
+                "limiter": {
+                  "resources": {
+                    "gold": 1000
+                  }
+                },
+                "message": "{Casino}\n\nJackpot! You win a Major artifact and gain 5000 gold net."
+              }
+            ],
+            "onSelectMessage": "{Casino}\n\nOnce per week, stake 1000 gold for a random reward: nothing, resources, an artifact, or a gold prize with an artifact.",
+            "onVisitedMessage": "{Casino}\r\n\r\nYou hear the shouts of gamblers in the casino, and they invite you to come and try your luck, but you still think that you should not waste your time on boring gambling.",
+            "onEmptyMessage": "{Casino}\r\n\r\nYou hear the shouts of gamblers in the casino, and they invite you to come and try your luck, but you cannot afford the gambling money. You convince yourself that you should not waste your time on boring gambling.",
+            "visitMode": "once",
+            "resetParameters": {
+              "weeks": 1,
+              "visitors": true,
+              "rewards": true
+            },
+            "selectMode": "selectPlayer"
+          }
+        },
+        "horde4": {
+          "description": "Enchanted Conch increases weekly production of Mermaids by 2 per week.",
+          "name": "Enchanted Conch",
+          "upgrades": "dwellingLvl4",
+          "requires": [
+            "allOf",
+            [
+              "fort"
+            ],
+            [
+              "dwellingLvl4"
+            ]
+          ],
+          "id": 18,
+          "cost": {
+            "gold": 1000
+          }
+        },
+        "horde4Upg": {
+          "description": "Enchanted Conch increases weekly production of Coral Mermaids by 2 per week.",
+          "name": "Enchanted Conch",
+          "requires": [
+            "horde4"
+          ],
+          "upgrades": "dwellingUpLvl4",
+          "id": 19,
+          "mode": "auto"
+        },
+        "horde3": {
+          "description": "Black Sailboat increases weekly production of Arbalists by 3 per week.",
+          "name": "Black Sailboat",
+          "upgrades": "dwellingLvl3",
+          "requires": [
+            "allOf",
+            [
+              "fort"
+            ],
+            [
+              "dwellingLvl3"
+            ]
+          ],
+          "id": 24,
+          "cost": {
+            "gold": 1000
+          }
+        },
+        "horde3Upg": {
+          "description": "Black Sailboat increases weekly production of Elite Arbalists by 3 per week.",
+          "name": "Black Sailboat",
+          "requires": [
+            "horde3"
+          ],
+          "upgrades": "dwellingUpLvl3",
+          "id": 25,
+          "mode": "auto",
+          "cost": {
+            "gold": 1000
+          }
+        },
+        "grail": {
+          "description": "Increases weekly creature growth by 50% and provides 5000 gold per day. All heroes of the town owner gain +200% of base sea movement; their armies deal 10% more melee damage and take 10% less damage.",
+          "name": "Ultramarine Storm",
+          "bonuses": [
+            {
+              "subtype": "heroMovementSea",
+              "type": "MOVEMENT",
+              "val": 200,
+              "valueType": "PERCENT_TO_BASE",
+              "propagator": "PLAYER"
+            },
+            {
+              "type": "GENERAL_DAMAGE_REDUCTION",
+              "subtype": "damageTypeAll",
+              "val": 10,
+              "valueType": "ADDITIVE_VALUE",
+              "propagator": "PLAYER"
+            },
+            {
+              "type": "PERCENTAGE_DAMAGE_BOOST",
+              "subtype": "damageTypeMelee",
+              "val": 10,
+              "valueType": "ADDITIVE_VALUE",
+              "propagator": "PLAYER"
+            }
+          ]
+        },
+        "dwellingLvl1": {
+          "description": "Stockpile allows you to recruit Wererats.",
+          "name": "Stockpile",
+          "cost": {
+            "gold": 1000,
+            "ore": 5,
+            "wood": 5
+          },
+          "requires": [
+            "fort"
+          ]
+        },
+        "dwellingLvl2": {
+          "description": "Reef Aisle allows you to recruit Divers.",
+          "name": "Reef Aisle",
+          "cost": {
+            "gold": 1500,
+            "ore": 10
+          },
+          "requires": [
+            "dwellingLvl1"
+          ]
+        },
+        "dwellingLvl3": {
+          "description": "Harbour Guild allows you to recruit Arbalists.",
+          "name": "Harbour Guild",
+          "cost": {
+            "gold": 2000,
+            "ore": 5,
+            "wood": 5
+          },
+          "requires": [
+            "dwellingLvl1"
+          ]
+        },
+        "dwellingLvl4": {
+          "description": "Coral Reef allows you to recruit Mermaids.",
+          "name": "Coral Reef",
+          "cost": {
+            "gold": 2000,
+            "mercury": 3,
+            "crystal": 3,
+            "gems": 3,
+            "sulfur": 3
+          },
+          "requires": [
+            "dwellingLvl2"
+          ]
+        },
+        "dwellingLvl5": {
+          "description": "Spiritual Spring allows you to recruit Marids.",
+          "name": "Spiritual Spring",
+          "cost": {
+            "gold": 3000,
+            "ore": 5,
+            "mercury": 5
+          },
+          "requires": [
+            "dwellingLvl3"
+          ]
+        },
+        "dwellingLvl6": {
+          "description": "Temple of Tides allows you to recruit Sea Mages.",
+          "name": "Temple of Tides",
+          "cost": {
+            "gold": 4000,
+            "mercury": 3,
+            "crystal": 3,
+            "gems": 3,
+            "sulfur": 3
+          },
+          "requires": [
+            "allOf",
+            [
+              "dwellingLvl4"
+            ],
+            [
+              "mageGuild1"
+            ],
+            [
+              "noneOf",
+              [
+                "dwellingLvl6B"
+              ]
+            ]
+          ]
+        },
+        "dwellingLvl6B": {
+          "description": "Turtle Hatchery allows you to recruit Gaint Turtles.",
+          "name": "Turtle Hatchery",
+          "cost": {
+            "gold": 5000,
+            "ore": 20
+          },
+          "id": 49,
+          "requires": [
+            "allOf",
+            [
+              "dwellingLvl3"
+            ],
+            [
+              "mageGuild1"
+            ],
+            [
+              "noneOf",
+              [
+                "dwellingLvl6"
+              ]
+            ]
+          ]
+        },
+        "dwellingLvl7": {
+          "description": "Abyssal Gate allows you to recruit Leviathan.",
+          "name": "Abyssal Gate",
+          "cost": {
+            "gold": 10000,
+            "wood": 10,
+            "ore": 10,
+            "sulfur": 15
+          },
+          "requires": [
+            "allOf",
+            [
+              "dwellingLvl5"
+            ],
+            [
+              "mageGuild1"
+            ]
+          ]
+        },
+        "dwellingUpLvl1": {
+          "description": "Upg. Stockpile allows you to recruit Wererat Ragers.",
+          "name": "Upg. Stockpile",
+          "cost": {
+            "gold": 1000,
+            "wood": 5,
+            "ore": 5
+          },
+          "upgrades": "dwellingLvl1"
+        },
+        "dwellingUpLvl2": {
+          "description": "Upg. Reef Aisle allows you to recruit Deep Ones.",
+          "name": "Upg. Reef Aisle",
+          "cost": {
+            "gold": 1500,
+            "ore": 5
+          },
+          "upgrades": "dwellingLvl2"
+        },
+        "dwellingUpLvl3": {
+          "description": "Upg. Harbour Guild allows you to recruit Elite Arbalists.",
+          "name": "Upg. Harbour Guild",
+          "cost": {
+            "gold": 1500,
+            "gems": 5,
+            "wood": 10
+          },
+          "upgrades": "dwellingLvl3"
+        },
+        "dwellingUpLvl4": {
+          "description": "Uog. Coral Reef allows you to recruit Coral Mermaids.",
+          "name": "Upg. Coral Reef",
+          "cost": {
+            "mercury": 3,
+            "sulfur": 3,
+            "gems": 3,
+            "gold": 1500,
+            "crystal": 3
+          },
+          "upgrades": "dwellingLvl4"
+        },
+        "dwellingUpLvl5": {
+          "description": "Upg. Spiritual Spring allows you to recruit Marid Sultans.",
+          "name": "Upg. Spiritual Spring",
+          "cost": {
+            "ore": 5,
+            "wood": 5,
+            "gold": 2000,
+            "crystal": 10
+          },
+          "upgrades": "dwellingLvl5"
+        },
+        "dwellingUpLvl6": {
+          "description": "Upg. Temple of Tides allows you to recruit Hydromancers.",
+          "name": "Upg. Temple of Tides",
+          "cost": {
+            "mercury": 3,
+            "sulfur": 3,
+            "gems": 3,
+            "gold": 3000,
+            "crystal": 3
+          },
+          "upgrades": "dwellingLvl6"
+        },
+        "dwellingUpLvl6B": {
+          "description": "Upg. Turtle Hatchery allows you to recruit Dragon Turtles.",
+          "name": "Upg. Turtle Hatchery",
+          "cost": {
+            "gold": 3000,
+            "ore": 5,
+            "sulfur": 10
+          },
+          "id": 56,
+          "upgrades": "dwellingLvl6B"
+        },
+        "dwellingUpLvl7": {
+          "description": "Upg. Abyssal Gate allows you to recruit Imperial Leviathan.",
+          "name": "Upg. Abyssal Gate",
+          "cost": {
+            "ore": 10,
+            "gold": 20000,
+            "wood": 10,
+            "sulfur": 20
+          },
+          "upgrades": "dwellingLvl7"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+	"crab1": {
+		"name": {
+			"plural": "Huge Crabs",
+			"singular": "Huge Crab"
+		},
+		"advMapAmount": {
+			"max": 30,
+			"min": 25
+		},
+		"faction": "haven-old",
+		"aiValue": 221,
+		"attack": 9,
+		"hasDoubleWeek": true,
+		"cost": {
+			"gold": 180
+		},
+		"damage": {
+			"max": 5,
+			"min": 3
+		},
+		"defense": 7,
+		"fightValue": 226,
+		"horde": 6,
+		"graphics": {
+			"animation": "haven/battle/crab1.def",
+			"animationTime": {
+				"attack": 1,
+				"idle": 10,
+				"walk": 1
+			},
+			"map": "haven/map/crab1mini.def",
+			"iconSmall": "haven/iconsSmall/crab1s.png",
+			"iconLarge": "haven/iconsBig/crab1l.png",
+			"timeBetweenFidgets": 1
+		},
+		"growth": 10,
+		"doubleWide": true,
+		"hitPoints": 16,
+		"level": 2,
+		"upgrades": [
+			"crab2"
+		],
+		"sound": {
+			"attack": "haven/crabatk.wav",
+			"defend": "haven/crabblk.wav",
+			"killed": "haven/crabdie.wav",
+			"move": "haven/crabwlk.wav",
+			"wince": "haven/crabhit.wav"
+		},
+		"speed": 4
+	}
+}
