@@ -1,48 +1,48 @@
 {
-	"triton2": {
-		"name": {
-			"plural": "Temple Warriors",
-			"singular": "Temple Warrior"
+	"triton2" : {
+		"name" : {
+			"plural" : "Temple Warriors",
+			"singular" : "Temple Warrior"
 		},
-		"advMapAmount": {
-			"max": 30,
-			"min": 20
+		"advMapAmount" : {
+			"max" : 30,
+			"min" : 20
 		},
-		"faction": "haven-old",
-		"aiValue": 103,
-		"attack": 5,
-		"cost": {
-			"gold": 80
+		"faction" : "haven-old",
+		"aiValue" : 103,
+		"attack" : 5,
+		"cost" : {
+			"gold" : 80
 		},
-		"damage": {
-			"max": 3,
-			"min": 1
+		"damage" : {
+			"max" : 3,
+			"min" : 1
 		},
-		"defense": 5,
-		"fightValue": 114,
-		"graphics": {
-			"animation": "haven/battle/triton2.def",
-			"animationTime": {
-				"attack": 1,
-				"idle": 10,
-				"walk": 1
+		"defense" : 5,
+		"fightValue" : 114,
+		"graphics" : {
+			"animation" : "haven/battle/triton2.def",
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
 			},
-			"map": "haven/map/triton2mini.def",
-			"iconSmall": "haven/iconsSmall/triton2s.png",
-			"iconLarge": "haven/iconsBig/triton2l.png",
-			"timeBetweenFidgets": 1
+			"map" : "haven/map/triton2mini.def",
+			"iconSmall" : "haven/iconsSmall/triton2s.png",
+			"iconLarge" : "haven/iconsBig/triton2l.png",
+			"timeBetweenFidgets" : 1
 		},
-		"growth": 12,
-		"hitPoints": 8,
-		"horde": 10,
-		"level": 1,
-		"sound": {
-			"attack": "haven/tritonatk.wav",
-			"defend": "haven/tritonblk.wav",
-			"killed": "haven/tritondie.wav",
-			"move": "haven/tritonwlk.wav",
-			"wince": "haven/tritonhit.wav"
+		"growth" : 12,
+		"hitPoints" : 8,
+		"horde" : 10,
+		"level" : 1,
+		"sound" : {
+			"attack" : "haven/tritonatk.wav",
+			"defend" : "haven/tritonblk.wav",
+			"killed" : "haven/tritondie.wav",
+			"move" : "haven/tritonwlk.wav",
+			"wince" : "haven/tritonhit.wav"
 		},
-		"speed": 6
+		"speed" : 6
 	}
 }

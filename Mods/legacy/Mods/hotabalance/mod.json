@@ -1,21 +1,21 @@
 {
-  "name": "HotA Balance – spell specialties",
-  "description": "Increases scaling spell specialties to 20% per step.",
-  "version": "1.0",
-  "author": "Haven Legacy Collection",
-  "modType": "Compatibility",
-  "keepDisabled": true,
-  "depends": [
-    "hota.gamebalance"
-  ],
-  "compatibility": {
-    "min": "1.8.0"
-  },
-  "heroes": [
-    "config/spell-specialties.json"
-  ],
-  "polish": {
-    "name": "HotA Balance – specjalizacje zaklęć",
-    "description": "Zwiększa skalowanie specjalizacji zaklęć do 20% na krok."
-  }
+	"name" : "HotA Balance – spell specialties",
+	"description" : "Increases scaling spell specialties to 20% per step.",
+	"version" : "1.0",
+	"author" : "Haven Legacy Collection",
+	"modType" : "Compatibility",
+	"keepDisabled" : true,
+	"depends" : [
+		"hota.gamebalance"
+	],
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"heroes" : [
+		"config/spell-specialties.json"
+	],
+	"polish" : {
+		"name" : "HotA Balance – specjalizacje zaklęć",
+		"description" : "Zwiększa skalowanie specjalizacji zaklęć do 20% na krok."
+	}
 }

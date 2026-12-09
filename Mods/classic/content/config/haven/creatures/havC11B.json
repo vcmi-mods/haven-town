@@ -1,48 +1,48 @@
 {
-	"havC11B": {
-		"name": {
-			"plural": "Sea Mages",
-			"singular": "Sea Mage"
+	"havC11B" : {
+		"name" : {
+			"plural" : "Sea Mages",
+			"singular" : "Sea Mage"
 		},
-		"advMapAmount": {
-			"max": 12,
-			"min": 5
+		"advMapAmount" : {
+			"max" : 12,
+			"min" : 5
 		},
-		"faction": "haven",
-		"aiValue": 1221,
-		"attack": 15,
-		"cost": {
-			"gold": 800
+		"faction" : "haven",
+		"aiValue" : 1221,
+		"attack" : 15,
+		"cost" : {
+			"gold" : 800
 		},
-		"damage": {
-			"max": 20,
-			"min": 15
+		"damage" : {
+			"max" : 20,
+			"min" : 15
 		},
-		"defense": 13,
-		"fightValue": 1046,
-		"graphics": {
-			"animation": "haven/battle/P6Ha.def",
-			"animationTime": {
-				"attack": 1,
-				"idle": 10,
-				"walk": 1
+		"defense" : 13,
+		"fightValue" : 1046,
+		"graphics" : {
+			"animation" : "haven/battle/P6Ha.def",
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
 			},
-			"map": "haven/map/AVWHAV15.def",
-			"iconSmall": "haven/iconsSmall/port15S.png",
-			"iconLarge": "haven/iconsBig/port15.png",
-			"timeBetweenFidgets": 1,
-			"missile": {
-				"projectile": "PICEE.DEF",
-				"attackClimaxFrame": 8,
-				"offset": {
-					"upperX": 41,
-					"upperY": -92,
-					"middleX": 58,
-					"middleY": -79,
-					"lowerX": 29,
-					"lowerY": -14
+			"map" : "haven/map/AVWHAV15.def",
+			"iconSmall" : "haven/iconsSmall/port15S.png",
+			"iconLarge" : "haven/iconsBig/port15.png",
+			"timeBetweenFidgets" : 1,
+			"missile" : {
+				"projectile" : "PICEE.DEF",
+				"attackClimaxFrame" : 8,
+				"offset" : {
+					"upperX" : 41,
+					"upperY" : -92,
+					"middleX" : 58,
+					"middleY" : -79,
+					"lowerX" : 29,
+					"lowerY" : -14
 				},
-				"frameAngles": [
+				"frameAngles" : [
 					90,
 					72,
 					45,
@@ -58,39 +58,39 @@
 				]
 			}
 		},
-		"growth": 2,
-		"hitPoints": 70,
-		"level": 6,
-		"shots": 12,
-		"upgrades": [
+		"growth" : 2,
+		"hitPoints" : 70,
+		"level" : 6,
+		"shots" : 12,
+		"upgrades" : [
 			"havC12B"
 		],
-		"sound": {
-			"attack": "MAGEATTK.wav",
-			"defend": "MAGEWNCE.wav",
-			"killed": "haven/SAYLKILL.wav",
-			"move": "ENCHMOVE.wav",
-			"shoot": "ENCHSHOT.wav",
-			"wince": "haven/SAYLWNCE.wav"
+		"sound" : {
+			"attack" : "MAGEATTK.wav",
+			"defend" : "MAGEWNCE.wav",
+			"killed" : "haven/SAYLKILL.wav",
+			"move" : "ENCHMOVE.wav",
+			"shoot" : "ENCHSHOT.wav",
+			"wince" : "haven/SAYLWNCE.wav"
 		},
-		"speed": 6,
-		"abilities": {
-			"shooter": {
-				"type": "SHOOTER"
+		"speed" : 6,
+		"abilities" : {
+			"shooter" : {
+				"type" : "SHOOTER"
 			},
-			"noPenalty": {
-				"type": "NO_WALL_PENALTY"
+			"noPenalty" : {
+				"type" : "NO_WALL_PENALTY"
 			},
-			"navigationBoost": {
-				"type": "MOVEMENT",
-				"subtype": "heroMovementSea",
-				"val": 300,
-				"propagator": "HERO"
+			"navigationBoost" : {
+				"type" : "MOVEMENT",
+				"subtype" : "heroMovementSea",
+				"val" : 300,
+				"propagator" : "HERO"
 			},
-			"iceIsComing": {
-				"type": "SPELL_LIKE_ATTACK",
-				"subtype": "iceShot",
-				"val": 1
+			"iceIsComing" : {
+				"type" : "SPELL_LIKE_ATTACK",
+				"subtype" : "iceShot",
+				"val" : 1
 			}
 		}
 	}

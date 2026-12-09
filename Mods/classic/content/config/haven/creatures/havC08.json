@@ -1,82 +1,82 @@
 {
-	"havC08": {
-		"name": {
-			"plural": "Coral Mermaids",
-			"singular": "Coral Mermaid"
+	"havC08" : {
+		"name" : {
+			"plural" : "Coral Mermaids",
+			"singular" : "Coral Mermaid"
 		},
-		"faction": "haven",
-		"advMapAmount": {
-			"min": 10,
-			"max": 16
+		"faction" : "haven",
+		"advMapAmount" : {
+			"min" : 10,
+			"max" : 16
 		},
-		"level": 4,
-		"attack": 9,
-		"defense": 12,
-		"damage": {
-			"min": 7,
-			"max": 9
+		"level" : 4,
+		"attack" : 9,
+		"defense" : 12,
+		"damage" : {
+			"min" : 7,
+			"max" : 9
 		},
-		"growth": 4,
-		"horde": 2,
-		"hitPoints": 30,
-		"speed": 6,
-		"fightValue": 477,
-		"aiValue": 486,
-		"cost": {
-			"gold": 370
+		"growth" : 4,
+		"horde" : 2,
+		"hitPoints" : 30,
+		"speed" : 6,
+		"fightValue" : 477,
+		"aiValue" : 486,
+		"cost" : {
+			"gold" : 370
 		},
-		"doubleWide": true,
-		"graphics": {
-			"animation": "haven/battle/Hav08.def",
-			"map": "haven/map/AVWHAV08.def",
-			"iconSmall": "haven/iconsSmall/Port8S.png",
-			"iconLarge": "haven/iconsBig/port8.png",
-			"timeBetweenFidgets": 1,
-			"animationTime": {
-				"walk": 0.9,
-				"attack": 1,
-				"idle": 10
+		"doubleWide" : true,
+		"graphics" : {
+			"animation" : "haven/battle/Hav08.def",
+			"map" : "haven/map/AVWHAV08.def",
+			"iconSmall" : "haven/iconsSmall/Port8S.png",
+			"iconLarge" : "haven/iconsBig/port8.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 0.9,
+				"attack" : 1,
+				"idle" : 10
 			}
 		},
-		"sound": {
-			"attack": "haven/CHV4ATTK.wav",
-			"defend": "haven/CHV4DFND.wav",
-			"killed": "haven/CHV4KILL.wav",
-			"move": "haven/CHV4MOVE.wav",
-			"wince": "haven/CHV4WNCE.wav"
+		"sound" : {
+			"attack" : "haven/CHV4ATTK.wav",
+			"defend" : "haven/CHV4DFND.wav",
+			"killed" : "haven/CHV4KILL.wav",
+			"move" : "haven/CHV4MOVE.wav",
+			"wince" : "haven/CHV4WNCE.wav"
 		},
-		"abilities": {
-			"lucky": {
-				"type": "LUCK",
-				"val": 1,
-				"valueType": "AT_LEAST"
+		"abilities" : {
+			"lucky" : {
+				"type" : "LUCK",
+				"val" : 1,
+				"valueType" : "AT_LEAST"
 			},
-			"castLength": {
-				"type": "CREATURE_ENCHANT_POWER",
-				"val": 6
+			"castLength" : {
+				"type" : "CREATURE_ENCHANT_POWER",
+				"val" : 6
 			},
-			"castsFortune": {
-				"type": "SPELLCASTER",
-				"subtype": "fortune",
-				"val": 2
+			"castsFortune" : {
+				"type" : "SPELLCASTER",
+				"subtype" : "fortune",
+				"val" : 2
 			},
-			"spellpoints": {
-				"type": "CASTS",
-				"val": 3
+			"spellpoints" : {
+				"type" : "CASTS",
+				"val" : 3
 			},
-			"spellpower": {
-				"type": "CREATURE_SPELL_POWER",
-				"val": 200
+			"spellpower" : {
+				"type" : "CREATURE_SPELL_POWER",
+				"val" : 200
 			},
-			"hypnotize": {
-				"addInfo": 0,
-				"subtype": "mermaidSeduce",
-				"type": "SPELL_AFTER_ATTACK",
-				"val": 20
+			"hypnotize" : {
+				"addInfo" : 0,
+				"subtype" : "mermaidSeduce",
+				"type" : "SPELL_AFTER_ATTACK",
+				"val" : 20
 			},
-			"whirlpoolProtection": {
-				"type": "WHIRLPOOL_PROTECTION",
-				"propagator": "HERO"
+			"whirlpoolProtection" : {
+				"type" : "WHIRLPOOL_PROTECTION",
+				"propagator" : "HERO"
 			}
 		}
 	}

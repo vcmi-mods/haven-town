@@ -1,26 +1,26 @@
 {
-	"haven": {
-		"alignment": "neutral",
-		"creatureBackground": {
-			"120px": "haven/back120",
-			"130px": "haven/back130"
+	"haven" : {
+		"alignment" : "neutral",
+		"creatureBackground" : {
+			"120px" : "haven/back120",
+			"130px" : "haven/back130"
 		},
-		"name": "Haven",
-		"nativeTerrain": [
+		"name" : "Haven",
+		"nativeTerrain" : [
 			"sand"
 		],
-		"boat": "boatHaven",
-		"town": {
-			"musicTheme": [
+		"boat" : "boatHaven",
+		"town" : {
+			"musicTheme" : [
 				"music/haven/theme"
 			],
-			"defaultTavern": 5,
-			"tavernVideo": "TAVERN.BIK",
-			"guildBackground": "TPMAGE.bmp",
-			"townBackground": "haven/town-screen/TBHVBACK",
-			"guildWindow": "haven/town-screen/TBHVSPEL",
-			"hallBackground": "haven/town-screen/TPTHBKHV",
-			"hallSlots": [
+			"defaultTavern" : 5,
+			"tavernVideo" : "TAVERN.BIK",
+			"guildBackground" : "TPMAGE.bmp",
+			"townBackground" : "haven/town-screen/TBHVBACK",
+			"guildWindow" : "haven/town-screen/TBHVSPEL",
+			"hallBackground" : "haven/town-screen/TPTHBKHV",
+			"hallSlots" : [
 				[
 					[
 						"villageHall",
@@ -108,7 +108,7 @@
 					]
 				]
 			],
-			"creatures": [
+			"creatures" : [
 				[
 					"havC01",
 					"havC02"
@@ -140,39 +140,39 @@
 					"havC14"
 				]
 			],
-			"moatAbility": "castleMoat",
-			"horde": [
+			"moatAbility" : "castleMoat",
+			"horde" : [
 				3,
 				2
 			],
-			"mageGuild": 4,
-			"primaryResource": "sulfur",
-			"buildingsIcons": "haven/town-hall.def",
-			"icons": {
-				"village": {
-					"normal": {
-						"small": "haven/icons/HAV01S.png",
-						"large": "haven/icons/HAV01.png"
+			"mageGuild" : 4,
+			"primaryResource" : "sulfur",
+			"buildingsIcons" : "haven/town-hall.def",
+			"icons" : {
+				"village" : {
+					"normal" : {
+						"small" : "haven/icons/HAV01S.png",
+						"large" : "haven/icons/HAV01.png"
 					},
-					"built": {
-						"small": "haven/icons/HAV02S.png",
-						"large": "haven/icons/HAV02.png"
+					"built" : {
+						"small" : "haven/icons/HAV02S.png",
+						"large" : "haven/icons/HAV02.png"
 					}
 				},
-				"fort": {
-					"normal": {
-						"small": "haven/icons/HAV03S.png",
-						"large": "haven/icons/HAV03.png"
+				"fort" : {
+					"normal" : {
+						"small" : "haven/icons/HAV03S.png",
+						"large" : "haven/icons/HAV03.png"
 					},
-					"built": {
-						"small": "haven/icons/HAV04S.png",
-						"large": "haven/icons/HAV04.png"
+					"built" : {
+						"small" : "haven/icons/HAV04S.png",
+						"large" : "haven/icons/HAV04.png"
 					}
 				}
 			},
-			"mapObject": {
-				"filters": {
-					"castle": [
+			"mapObject" : {
+				"filters" : {
+					"castle" : [
 						"allOf",
 						[
 							"castle"
@@ -184,7 +184,7 @@
 							]
 						]
 					],
-					"citadel": [
+					"citadel" : [
 						"allOf",
 						[
 							"citadel"
@@ -196,7 +196,7 @@
 							]
 						]
 					],
-					"fort": [
+					"fort" : [
 						"allOf",
 						[
 							"fort"
@@ -209,25 +209,25 @@
 						]
 					]
 				},
-				"templates": {
-					"capitol": {
-						"animation": "haven/adventure-map/HavTown5.def"
+				"templates" : {
+					"capitol" : {
+						"animation" : "haven/adventure-map/HavTown5.def"
 					},
-					"castle": {
-						"animation": "haven/adventure-map/HavTown4.def"
+					"castle" : {
+						"animation" : "haven/adventure-map/HavTown4.def"
 					},
-					"citadel": {
-						"animation": "haven/adventure-map/HavTown3.def"
+					"citadel" : {
+						"animation" : "haven/adventure-map/HavTown3.def"
 					},
-					"fort": {
-						"animation": "haven/adventure-map/HavTown2.def"
+					"fort" : {
+						"animation" : "haven/adventure-map/HavTown2.def"
 					},
-					"village": {
-						"animation": "haven/adventure-map/HavTown1.def"
+					"village" : {
+						"animation" : "haven/adventure-map/HavTown1.def"
 					}
 				}
 			},
-			"names": [
+			"names" : [
 				"Aquaron",
 				"Illiadia",
 				"Atlantia",
@@ -245,27 +245,27 @@
 				"Quadron",
 				"Escathorum"
 			],
-			"tavern": {
-				"knight": 4,
-				"cleric": 4,
-				"ranger": 4,
-				"druid": 4,
-				"alchemist": 4,
-				"wizard": 4,
-				"demoniac": 4,
-				"heretic": 4,
-				"deathknight": 4,
-				"necromancer": 4,
-				"warlock": 4,
-				"overlord": 4,
-				"barbarian": 4,
-				"battlemage": 4,
-				"beastmaster": 4,
-				"witch": 4,
-				"planeswalker": 4,
-				"elementalist": 4,
-				"havAhero": 5,
-				"havMhero": 5
+			"tavern" : {
+				"knight" : 4,
+				"cleric" : 4,
+				"ranger" : 4,
+				"druid" : 4,
+				"alchemist" : 4,
+				"wizard" : 4,
+				"demoniac" : 4,
+				"heretic" : 4,
+				"deathknight" : 4,
+				"necromancer" : 4,
+				"warlock" : 4,
+				"overlord" : 4,
+				"barbarian" : 4,
+				"battlemage" : 4,
+				"beastmaster" : 4,
+				"witch" : 4,
+				"planeswalker" : 4,
+				"elementalist" : 4,
+				"havAhero" : 5,
+				"havMhero" : 5
 			}
 		}
 	}

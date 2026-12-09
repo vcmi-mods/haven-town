@@ -1,536 +1,536 @@
 {
-  "haven-old": {
-    "town": {
-      "buildings": {
-        "mageGuild1": {
-          "description": "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
-          "name": "Mage Guild Level 1",
-          "cost": {
-            "wood": 5,
-            "ore": 5,
-            "gold": 2000
-          }
-        },
-        "mageGuild2": {
-          "description": "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
-          "name": "Mage Guild Level 2",
-          "cost": {
-            "wood": 5,
-            "mercury": 4,
-            "ore": 5,
-            "sulfur": 4,
-            "crystal": 4,
-            "gems": 4,
-            "gold": 1000
-          },
-          "upgrades": "mageGuild1"
-        },
-        "mageGuild3": {
-          "description": "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
-          "name": "Mage Guild Level 3",
-          "cost": {
-            "wood": 5,
-            "mercury": 6,
-            "ore": 5,
-            "sulfur": 6,
-            "crystal": 6,
-            "gems": 6,
-            "gold": 1000
-          },
-          "upgrades": "mageGuild2"
-        },
-        "mageGuild4": {
-          "description": "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
-          "name": "Mage Guild Level 4",
-          "cost": {
-            "wood": 5,
-            "mercury": 8,
-            "ore": 5,
-            "sulfur": 8,
-            "crystal": 8,
-            "gems": 8,
-            "gold": 1000
-          },
-          "upgrades": "mageGuild3"
-        },
-        "mageGuild5": {
-          "description": "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
-          "name": "Mage Guild Level 5",
-          "cost": {
-            "wood": 5,
-            "mercury": 10,
-            "ore": 5,
-            "sulfur": 10,
-            "crystal": 10,
-            "gems": 10,
-            "gold": 1000
-          },
-          "upgrades": "mageGuild4"
-        },
-        "tavern": {
-          "name": "Tavern",
-          "description": "The Tavern increases increases morale for troops defending the city.",
-          "cost": {
-            "wood": 5,
-            "gold": 500
-          }
-        },
-        "fort": {
-          "name": "Fort",
-          "description": "The Fort provides your town with defensive walls.",
-          "cost": {
-            "wood": 20,
-            "ore": 20,
-            "gold": 5000
-          }
-        },
-        "citadel": {
-          "name": "Citadel",
-          "description": "Including a 50% increase to base creature growth, the Citadel adds a keep, and other terrain obstacles, to a town's defenses.",
-          "cost": {
-            "ore": 5,
-            "gold": 2500
-          },
-          "upgrades": "fort"
-        },
-        "castle": {
-          "name": "Castle",
-          "description": "The Castle adds two arrow towers, fortifies your town's defenses, and doubles base creature growth.",
-          "cost": {
-            "wood": 10,
-            "ore": 10,
-            "gold": 5000
-          },
-          "upgrades": "citadel"
-        },
-        "villageHall": {
-          "name": "Village Hall",
-          "description": "The Village Hall allows you to purchase town structures and earns your kingdom 500 gold per day.",
-          "mode": "auto"
-        },
-        "townHall": {
-          "name": "Town Hall",
-          "description": "The Town Hall allows you to purchase town structures and earns your kingdom 1000 gold per day.",
-          "cost": {
-            "gold": 2500
-          },
-          "requires": [
-            "tavern"
-          ],
-          "upgrades": "villageHall"
-        },
-        "cityHall": {
-          "name": "City Hall",
-          "description": "The City Hall allows you to purchase town structures and earns your kingdom 2000 gold per day.",
-          "cost": {
-            "gold": 5000
-          },
-          "requires": [
-            "allOf",
-            [
-              "mageGuild1"
-            ],
-            [
-              "blacksmith"
-            ],
-            [
-              "marketplace"
-            ]
-          ],
-          "upgrades": "townHall"
-        },
-        "capitol": {
-          "name": "Capitol",
-          "description": "The Capitol earns your kingdom 4000 gold per day.",
-          "cost": {
-            "gold": 10000
-          },
-          "requires": [
-            "castle"
-          ],
-          "upgrades": "cityHall"
-        },
-        "marketplace": {
-          "name": "Marketplace",
-          "description": "With the Marketplace, you can buy and sell resources (exchange rates increase with each Marketplace you own).",
-          "cost": {
-            "wood": 5,
-            "gold": 500
-          }
-        },
-        "ship": {
-          "name": "Ship",
-          "description": "Your crew awaits."
-        },
-        "shipyard": {
-          "name": "Shipyard",
-          "description": "The Shipyard allows you to purchase ships.",
-          "cost": {
-            "wood": 20,
-            "gold": 2000
-          }
-        },
-        "resourceSilo": {
-          "description": "The Resource Silo provides you with an additional +1 crystal each day.",
-          "name": "Resource Silo",
-          "cost": {
-            "ore": 5,
-            "gold": 5000
-          },
-          "requires": [
-            "marketplace"
-          ],
-          "produce": {
-            "crystal": 1
-          }
-        },
-        "blacksmith": {
-          "description": "The Blacksmith provides your armies with Ballista.",
-          "name": "Blacksmith",
-          "cost": {
-            "wood": 5,
-            "gold": 1000
-          },
-          "warMachine": "ballista"
-        },
-        "special1": {
-          "description": "Eerie Beacon can improve ship movement for all heroes.",
-          "name": "Eerie Beacon",
-          "cost": {
-            "gold": 1000,
-            "wood": 10
-          },
-          "requires": [
-            "special2"
-          ],
-          "bonuses": [
-            {
-              "type": "MOVEMENT",
-              "subtype": "heroMovementSea",
-              "val": 500,
-              "propagator": "PLAYER"
-            }
-          ]
-        },
-        "horde1": {
-          "description": "The Bathhouse increases weekly production of Undines by 6 per week.",
-          "name": "Bathhouse",
-          "requires": [
-            "allOf",
-            [
-              "fort"
-            ],
-            [
-              "dwellingLvl3"
-            ]
-          ],
-          "upgrades": "dwellingLvl3",
-          "cost": {
-            "wood": 5,
-            "gold": 1000
-          }
-        },
-        "horde1Upg": {
-          "description": "The Bathhouse increases weekly production of Undine Snipers by 6 per week.",
-          "name": "Bathhouse",
-          "requires": [
-            "horde1"
-          ],
-          "upgrades": "dwellingUpLvl3",
-          "mode": "auto",
-          "id": 19
-        },
-        "special2": {
-          "description": "The Navigation Library adds 50% of base sea movement to all heroes of the town owner.",
-          "name": "Navigation Library",
-          "cost": {
-            "gold": 1000,
-            "ore": 5,
-            "wood": 5
-          },
-          "requires": [
-            "mageGuild1"
-          ],
-          "bonuses": [
-            {
-              "type": "MOVEMENT",
-              "subtype": "heroMovementSea",
-              "val": 50,
-              "valueType": "PERCENT_TO_BASE",
-              "propagator": "PLAYER"
-            }
-          ]
-        },
-        "special3": {
-          "name": "Angler",
-          "description": "Angler increases the Attack strenght of any visiting hero by +1.",
-          "cost": {
-            "gold": 2000
-          },
-          "configuration": {
-            "visitMode": "hero",
-            "rewards": [
-              {
-                "message": "@core.genrltxt.584",
-                "primary": {
-                  "attack": 1
-                }
-              }
-            ]
-          }
-        },
-        "grail": {
-          "description": "Increases weekly creature growth by 50% and provides 5000 gold per day. All heroes of the town owner gain +200% of base sea movement; their armies deal 10% more melee damage and take 10% less damage.",
-          "name": "Ghost Ship",
-          "bonuses": [
-            {
-              "subtype": "heroMovementSea",
-              "type": "MOVEMENT",
-              "val": 200,
-              "valueType": "PERCENT_TO_BASE",
-              "propagator": "PLAYER"
-            },
-            {
-              "type": "GENERAL_DAMAGE_REDUCTION",
-              "subtype": "damageTypeAll",
-              "val": 10,
-              "valueType": "ADDITIVE_VALUE",
-              "propagator": "PLAYER"
-            },
-            {
-              "type": "PERCENTAGE_DAMAGE_BOOST",
-              "subtype": "damageTypeMelee",
-              "val": 10,
-              "valueType": "ADDITIVE_VALUE",
-              "propagator": "PLAYER"
-            }
-          ],
-          "mode": "grail"
-        },
-        "extraTownHall": {
-          "requires": [
-            "townHall"
-          ],
-          "mode": "auto"
-        },
-        "extraCityHall": {
-          "requires": [
-            "cityHall"
-          ],
-          "mode": "auto"
-        },
-        "extraCapitol": {
-          "requires": [
-            "capitol"
-          ],
-          "mode": "auto"
-        },
-        "dwellingLvl1": {
-          "description": "Triton Barracks allows you to recruit Tritons.",
-          "name": "Triton Barracks",
-          "cost": {
-            "gold": 1000,
-            "ore": 5,
-            "wood": 5
-          },
-          "requires": [
-            "fort"
-          ]
-        },
-        "dwellingLvl2": {
-          "description": "Crab Nest allows you to recruit Huge Crabs.",
-          "name": "Crab Nest",
-          "cost": {
-            "gold": 1500,
-            "ore": 10
-          },
-          "requires": [
-            "dwellingLvl1"
-          ]
-        },
-        "dwellingLvl3": {
-          "description": "Undine Tower allows you to recruit Undines.",
-          "name": "Undine Tower",
-          "cost": {
-            "gold": 2000,
-            "ore": 5,
-            "wood": 5,
-            "mercury": 5,
-            "gems": 5
-          },
-          "requires": [
-            "dwellingLvl2"
-          ]
-        },
-        "dwellingLvl4": {
-          "description": "Sirens Roost allows you to recruit Sirens.",
-          "name": "Sirens Roost",
-          "cost": {
-            "gold": 2000,
-            "mercury": 3,
-            "wood": 5,
-            "crystal": 3,
-            "gems": 3,
-            "sulfur": 3
-          },
-          "requires": [
-            "allOf",
-            [
-              "marketplace"
-            ],
-            [
-              "fort"
-            ]
-          ]
-        },
-        "dwellingLvl5": {
-          "description": "Shrine of Depths allows you to recruit Octopuses.",
-          "name": "Shrine of Depths",
-          "cost": {
-            "gold": 3000,
-            "ore": 5,
-            "wood": 5,
-            "mercury": 5
-          },
-          "requires": [
-            "dwellingLvl4"
-          ]
-        },
-        "dwellingLvl6": {
-          "description": "Hydron Academy allows you to recruit Hydromancers.",
-          "name": "Hydron Academy",
-          "cost": {
-            "gold": 4000,
-            "ore": 5,
-            "wood": 5,
-            "sulfur": 5,
-            "gems": 5
-          },
-          "requires": [
-            "allOf",
-            [
-              "dwellingLvl5"
-            ],
-            [
-              "mageGuild1"
-            ]
-          ]
-        },
-        "dwellingLvl7": {
-          "description": "Leviathan Temple allows you to recruit Sea Serpents.",
-          "name": "Leviathan Temple",
-          "cost": {
-            "gold": 10000,
-            "wood": 10,
-            "mercury": 10,
-            "ore": 10,
-            "sulfur": 10,
-            "crystal": 10,
-            "gems": 10
-          },
-          "requires": [
-            "allOf",
-            [
-              "dwellingLvl3"
-            ],
-            [
-              "mageGuild1"
-            ],
-            [
-              "special1"
-            ]
-          ]
-        },
-        "dwellingUpLvl1": {
-          "description": "Upg. Triton Barracks allows you to recruit Temple Warriors.",
-          "name": "Upg. Triton Barracks",
-          "cost": {
-            "gold": 1000,
-            "wood": 5,
-            "ore": 5
-          },
-          "upgrades": "dwellingLvl1"
-        },
-        "dwellingUpLvl2": {
-          "description": "Upg. Crab Nest allows you to recruit Armored Crabs.",
-          "name": "Upg. Crab Nest",
-          "cost": {
-            "gold": 1500,
-            "ore": 5,
-            "wood": 5
-          },
-          "upgrades": "dwellingLvl2"
-        },
-        "dwellingUpLvl3": {
-          "description": "Upg. Undine Tower allows you to recruit Undine Snipers.",
-          "name": "Upg. Undine Tower",
-          "cost": {
-            "gold": 1500,
-            "ore": 10,
-            "wood": 5
-          },
-          "requires": [
-            "allOf",
-            [
-              "fort"
-            ],
-            [
-              "dwellingUpLvl1"
-            ]
-          ],
-          "upgrades": "dwellingLvl3"
-        },
-        "dwellingUpLvl4": {
-          "description": "Upg. Sirens Roost allows you to recruit Devil's Sirens.",
-          "name": "Upg. Sirens Roost",
-          "cost": {
-            "mercury": 5,
-            "ore": 5,
-            "gold": 1500,
-            "crystal": 5
-          },
-          "upgrades": "dwellingLvl4"
-        },
-        "dwellingUpLvl5": {
-          "description": "Upg. Shrine of Depths allows you to recruit Krakens.",
-          "name": "Upg. Shrine of Depths",
-          "cost": {
-            "ore": 5,
-            "wood": 5,
-            "gold": 2000,
-            "crystal": 10
-          },
-          "upgrades": "dwellingLvl5"
-        },
-        "dwellingUpLvl6": {
-          "description": "Upg. Hydron Academy allows you to recruit Cryomancers.",
-          "name": "Upg. Hydron Academy",
-          "cost": {
-            "gold": 3000,
-            "wood": 5,
-            "mercury": 6,
-            "ore": 5,
-            "sulfur": 6,
-            "crystal": 6,
-            "gems": 6
-          },
-          "upgrades": "dwellingLvl6"
-        },
-        "dwellingUpLvl7": {
-          "description": "Upg. Leviathan Temple allows you to recruit Leviathans.",
-          "name": "Upg. Leviathan Temple",
-          "cost": {
-            "ore": 10,
-            "gold": 25000,
-            "wood": 10,
-            "sulfur": 20
-          },
-          "upgrades": "dwellingLvl7",
-          "requires": [
-            "mageGuild2"
-          ]
-        }
-      }
-    }
-  }
+	"haven-old" : {
+		"town" : {
+			"buildings" : {
+				"mageGuild1" : {
+					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
+					"name" : "Mage Guild Level 1",
+					"cost" : {
+						"wood" : 5,
+						"ore" : 5,
+						"gold" : 2000
+					}
+				},
+				"mageGuild2" : {
+					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
+					"name" : "Mage Guild Level 2",
+					"cost" : {
+						"wood" : 5,
+						"mercury" : 4,
+						"ore" : 5,
+						"sulfur" : 4,
+						"crystal" : 4,
+						"gems" : 4,
+						"gold" : 1000
+					},
+					"upgrades" : "mageGuild1"
+				},
+				"mageGuild3" : {
+					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
+					"name" : "Mage Guild Level 3",
+					"cost" : {
+						"wood" : 5,
+						"mercury" : 6,
+						"ore" : 5,
+						"sulfur" : 6,
+						"crystal" : 6,
+						"gems" : 6,
+						"gold" : 1000
+					},
+					"upgrades" : "mageGuild2"
+				},
+				"mageGuild4" : {
+					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
+					"name" : "Mage Guild Level 4",
+					"cost" : {
+						"wood" : 5,
+						"mercury" : 8,
+						"ore" : 5,
+						"sulfur" : 8,
+						"crystal" : 8,
+						"gems" : 8,
+						"gold" : 1000
+					},
+					"upgrades" : "mageGuild3"
+				},
+				"mageGuild5" : {
+					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
+					"name" : "Mage Guild Level 5",
+					"cost" : {
+						"wood" : 5,
+						"mercury" : 10,
+						"ore" : 5,
+						"sulfur" : 10,
+						"crystal" : 10,
+						"gems" : 10,
+						"gold" : 1000
+					},
+					"upgrades" : "mageGuild4"
+				},
+				"tavern" : {
+					"name" : "Tavern",
+					"description" : "The Tavern increases increases morale for troops defending the city.",
+					"cost" : {
+						"wood" : 5,
+						"gold" : 500
+					}
+				},
+				"fort" : {
+					"name" : "Fort",
+					"description" : "The Fort provides your town with defensive walls.",
+					"cost" : {
+						"wood" : 20,
+						"ore" : 20,
+						"gold" : 5000
+					}
+				},
+				"citadel" : {
+					"name" : "Citadel",
+					"description" : "Including a 50% increase to base creature growth, the Citadel adds a keep, and other terrain obstacles, to a town's defenses.",
+					"cost" : {
+						"ore" : 5,
+						"gold" : 2500
+					},
+					"upgrades" : "fort"
+				},
+				"castle" : {
+					"name" : "Castle",
+					"description" : "The Castle adds two arrow towers, fortifies your town's defenses, and doubles base creature growth.",
+					"cost" : {
+						"wood" : 10,
+						"ore" : 10,
+						"gold" : 5000
+					},
+					"upgrades" : "citadel"
+				},
+				"villageHall" : {
+					"name" : "Village Hall",
+					"description" : "The Village Hall allows you to purchase town structures and earns your kingdom 500 gold per day.",
+					"mode" : "auto"
+				},
+				"townHall" : {
+					"name" : "Town Hall",
+					"description" : "The Town Hall allows you to purchase town structures and earns your kingdom 1000 gold per day.",
+					"cost" : {
+						"gold" : 2500
+					},
+					"requires" : [
+						"tavern"
+					],
+					"upgrades" : "villageHall"
+				},
+				"cityHall" : {
+					"name" : "City Hall",
+					"description" : "The City Hall allows you to purchase town structures and earns your kingdom 2000 gold per day.",
+					"cost" : {
+						"gold" : 5000
+					},
+					"requires" : [
+						"allOf",
+						[
+							"mageGuild1"
+						],
+						[
+							"blacksmith"
+						],
+						[
+							"marketplace"
+						]
+					],
+					"upgrades" : "townHall"
+				},
+				"capitol" : {
+					"name" : "Capitol",
+					"description" : "The Capitol earns your kingdom 4000 gold per day.",
+					"cost" : {
+						"gold" : 10000
+					},
+					"requires" : [
+						"castle"
+					],
+					"upgrades" : "cityHall"
+				},
+				"marketplace" : {
+					"name" : "Marketplace",
+					"description" : "With the Marketplace, you can buy and sell resources (exchange rates increase with each Marketplace you own).",
+					"cost" : {
+						"wood" : 5,
+						"gold" : 500
+					}
+				},
+				"ship" : {
+					"name" : "Ship",
+					"description" : "Your crew awaits."
+				},
+				"shipyard" : {
+					"name" : "Shipyard",
+					"description" : "The Shipyard allows you to purchase ships.",
+					"cost" : {
+						"wood" : 20,
+						"gold" : 2000
+					}
+				},
+				"resourceSilo" : {
+					"description" : "The Resource Silo provides you with an additional +1 crystal each day.",
+					"name" : "Resource Silo",
+					"cost" : {
+						"ore" : 5,
+						"gold" : 5000
+					},
+					"requires" : [
+						"marketplace"
+					],
+					"produce" : {
+						"crystal" : 1
+					}
+				},
+				"blacksmith" : {
+					"description" : "The Blacksmith provides your armies with Ballista.",
+					"name" : "Blacksmith",
+					"cost" : {
+						"wood" : 5,
+						"gold" : 1000
+					},
+					"warMachine" : "ballista"
+				},
+				"special1" : {
+					"description" : "Eerie Beacon can improve ship movement for all heroes.",
+					"name" : "Eerie Beacon",
+					"cost" : {
+						"gold" : 1000,
+						"wood" : 10
+					},
+					"requires" : [
+						"special2"
+					],
+					"bonuses" : [
+						{
+							"type" : "MOVEMENT",
+							"subtype" : "heroMovementSea",
+							"val" : 500,
+							"propagator" : "PLAYER"
+						}
+					]
+				},
+				"horde1" : {
+					"description" : "The Bathhouse increases weekly production of Undines by 6 per week.",
+					"name" : "Bathhouse",
+					"requires" : [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"dwellingLvl3"
+						]
+					],
+					"upgrades" : "dwellingLvl3",
+					"cost" : {
+						"wood" : 5,
+						"gold" : 1000
+					}
+				},
+				"horde1Upg" : {
+					"description" : "The Bathhouse increases weekly production of Undine Snipers by 6 per week.",
+					"name" : "Bathhouse",
+					"requires" : [
+						"horde1"
+					],
+					"upgrades" : "dwellingUpLvl3",
+					"mode" : "auto",
+					"id" : 19
+				},
+				"special2" : {
+					"description" : "The Navigation Library adds 50% of base sea movement to all heroes of the town owner.",
+					"name" : "Navigation Library",
+					"cost" : {
+						"gold" : 1000,
+						"ore" : 5,
+						"wood" : 5
+					},
+					"requires" : [
+						"mageGuild1"
+					],
+					"bonuses" : [
+						{
+							"type" : "MOVEMENT",
+							"subtype" : "heroMovementSea",
+							"val" : 50,
+							"valueType" : "PERCENT_TO_BASE",
+							"propagator" : "PLAYER"
+						}
+					]
+				},
+				"special3" : {
+					"name" : "Angler",
+					"description" : "Angler increases the Attack strenght of any visiting hero by +1.",
+					"cost" : {
+						"gold" : 2000
+					},
+					"configuration" : {
+						"visitMode" : "hero",
+						"rewards" : [
+							{
+								"message" : "@core.genrltxt.584",
+								"primary" : {
+									"attack" : 1
+								}
+							}
+						]
+					}
+				},
+				"grail" : {
+					"description" : "Increases weekly creature growth by 50% and provides 5000 gold per day. All heroes of the town owner gain +200% of base sea movement; their armies deal 10% more melee damage and take 10% less damage.",
+					"name" : "Ghost Ship",
+					"bonuses" : [
+						{
+							"subtype" : "heroMovementSea",
+							"type" : "MOVEMENT",
+							"val" : 200,
+							"valueType" : "PERCENT_TO_BASE",
+							"propagator" : "PLAYER"
+						},
+						{
+							"type" : "GENERAL_DAMAGE_REDUCTION",
+							"subtype" : "damageTypeAll",
+							"val" : 10,
+							"valueType" : "ADDITIVE_VALUE",
+							"propagator" : "PLAYER"
+						},
+						{
+							"type" : "PERCENTAGE_DAMAGE_BOOST",
+							"subtype" : "damageTypeMelee",
+							"val" : 10,
+							"valueType" : "ADDITIVE_VALUE",
+							"propagator" : "PLAYER"
+						}
+					],
+					"mode" : "grail"
+				},
+				"extraTownHall" : {
+					"requires" : [
+						"townHall"
+					],
+					"mode" : "auto"
+				},
+				"extraCityHall" : {
+					"requires" : [
+						"cityHall"
+					],
+					"mode" : "auto"
+				},
+				"extraCapitol" : {
+					"requires" : [
+						"capitol"
+					],
+					"mode" : "auto"
+				},
+				"dwellingLvl1" : {
+					"description" : "Triton Barracks allows you to recruit Tritons.",
+					"name" : "Triton Barracks",
+					"cost" : {
+						"gold" : 1000,
+						"ore" : 5,
+						"wood" : 5
+					},
+					"requires" : [
+						"fort"
+					]
+				},
+				"dwellingLvl2" : {
+					"description" : "Crab Nest allows you to recruit Huge Crabs.",
+					"name" : "Crab Nest",
+					"cost" : {
+						"gold" : 1500,
+						"ore" : 10
+					},
+					"requires" : [
+						"dwellingLvl1"
+					]
+				},
+				"dwellingLvl3" : {
+					"description" : "Undine Tower allows you to recruit Undines.",
+					"name" : "Undine Tower",
+					"cost" : {
+						"gold" : 2000,
+						"ore" : 5,
+						"wood" : 5,
+						"mercury" : 5,
+						"gems" : 5
+					},
+					"requires" : [
+						"dwellingLvl2"
+					]
+				},
+				"dwellingLvl4" : {
+					"description" : "Sirens Roost allows you to recruit Sirens.",
+					"name" : "Sirens Roost",
+					"cost" : {
+						"gold" : 2000,
+						"mercury" : 3,
+						"wood" : 5,
+						"crystal" : 3,
+						"gems" : 3,
+						"sulfur" : 3
+					},
+					"requires" : [
+						"allOf",
+						[
+							"marketplace"
+						],
+						[
+							"fort"
+						]
+					]
+				},
+				"dwellingLvl5" : {
+					"description" : "Shrine of Depths allows you to recruit Octopuses.",
+					"name" : "Shrine of Depths",
+					"cost" : {
+						"gold" : 3000,
+						"ore" : 5,
+						"wood" : 5,
+						"mercury" : 5
+					},
+					"requires" : [
+						"dwellingLvl4"
+					]
+				},
+				"dwellingLvl6" : {
+					"description" : "Hydron Academy allows you to recruit Hydromancers.",
+					"name" : "Hydron Academy",
+					"cost" : {
+						"gold" : 4000,
+						"ore" : 5,
+						"wood" : 5,
+						"sulfur" : 5,
+						"gems" : 5
+					},
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl5"
+						],
+						[
+							"mageGuild1"
+						]
+					]
+				},
+				"dwellingLvl7" : {
+					"description" : "Leviathan Temple allows you to recruit Sea Serpents.",
+					"name" : "Leviathan Temple",
+					"cost" : {
+						"gold" : 10000,
+						"wood" : 10,
+						"mercury" : 10,
+						"ore" : 10,
+						"sulfur" : 10,
+						"crystal" : 10,
+						"gems" : 10
+					},
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl3"
+						],
+						[
+							"mageGuild1"
+						],
+						[
+							"special1"
+						]
+					]
+				},
+				"dwellingUpLvl1" : {
+					"description" : "Upg. Triton Barracks allows you to recruit Temple Warriors.",
+					"name" : "Upg. Triton Barracks",
+					"cost" : {
+						"gold" : 1000,
+						"wood" : 5,
+						"ore" : 5
+					},
+					"upgrades" : "dwellingLvl1"
+				},
+				"dwellingUpLvl2" : {
+					"description" : "Upg. Crab Nest allows you to recruit Armored Crabs.",
+					"name" : "Upg. Crab Nest",
+					"cost" : {
+						"gold" : 1500,
+						"ore" : 5,
+						"wood" : 5
+					},
+					"upgrades" : "dwellingLvl2"
+				},
+				"dwellingUpLvl3" : {
+					"description" : "Upg. Undine Tower allows you to recruit Undine Snipers.",
+					"name" : "Upg. Undine Tower",
+					"cost" : {
+						"gold" : 1500,
+						"ore" : 10,
+						"wood" : 5
+					},
+					"requires" : [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"dwellingUpLvl1"
+						]
+					],
+					"upgrades" : "dwellingLvl3"
+				},
+				"dwellingUpLvl4" : {
+					"description" : "Upg. Sirens Roost allows you to recruit Devil's Sirens.",
+					"name" : "Upg. Sirens Roost",
+					"cost" : {
+						"mercury" : 5,
+						"ore" : 5,
+						"gold" : 1500,
+						"crystal" : 5
+					},
+					"upgrades" : "dwellingLvl4"
+				},
+				"dwellingUpLvl5" : {
+					"description" : "Upg. Shrine of Depths allows you to recruit Krakens.",
+					"name" : "Upg. Shrine of Depths",
+					"cost" : {
+						"ore" : 5,
+						"wood" : 5,
+						"gold" : 2000,
+						"crystal" : 10
+					},
+					"upgrades" : "dwellingLvl5"
+				},
+				"dwellingUpLvl6" : {
+					"description" : "Upg. Hydron Academy allows you to recruit Cryomancers.",
+					"name" : "Upg. Hydron Academy",
+					"cost" : {
+						"gold" : 3000,
+						"wood" : 5,
+						"mercury" : 6,
+						"ore" : 5,
+						"sulfur" : 6,
+						"crystal" : 6,
+						"gems" : 6
+					},
+					"upgrades" : "dwellingLvl6"
+				},
+				"dwellingUpLvl7" : {
+					"description" : "Upg. Leviathan Temple allows you to recruit Leviathans.",
+					"name" : "Upg. Leviathan Temple",
+					"cost" : {
+						"ore" : 10,
+						"gold" : 25000,
+						"wood" : 10,
+						"sulfur" : 20
+					},
+					"upgrades" : "dwellingLvl7",
+					"requires" : [
+						"mageGuild2"
+					]
+				}
+			}
+		}
+	}
 }

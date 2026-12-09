@@ -1,52 +1,52 @@
 {
-	"omega": {
-		"class": "manowarf",
-		"female": true,
-		"texts": {
-			"name": "Omega",
-			"biography": "Omega served under Sargas and after a while gained his favor with his persistence in battle and mastery of the Attack skill. Although at first the Manowar did not very much like the ambitious siren, but in the end was convinced of her reliability and devotion, so he recommended her to Raven, who was looking for commanders for his mission on the continent.",
-			"specialty": {
-				"tooltip": "Secondary Skill Bonus: offence",
-				"name": "Offence",
-				"description": "Receives a 5% per level bonus to offence skill percentage."
+	"omega" : {
+		"class" : "manowarf",
+		"female" : true,
+		"texts" : {
+			"name" : "Omega",
+			"biography" : "Omega served under Sargas and after a while gained his favor with his persistence in battle and mastery of the Attack skill. Although at first the Manowar did not very much like the ambitious siren, but in the end was convinced of her reliability and devotion, so he recommended her to Raven, who was looking for commanders for his mission on the continent.",
+			"specialty" : {
+				"tooltip" : "Secondary Skill Bonus: offence",
+				"name" : "Offence",
+				"description" : "Receives a 5% per level bonus to offence skill percentage."
 			}
 		},
-		"images": {
-			"specialtySmall": "haven/heroes/omega/spec-small.png",
-			"specialtyLarge": "haven/heroes/omega/spec-large.png",
-			"large": "haven/heroes/omega/portrait-large.png",
-			"small": "haven/heroes/omega/portrait-small.png"
+		"images" : {
+			"specialtySmall" : "haven/heroes/omega/spec-small.png",
+			"specialtyLarge" : "haven/heroes/omega/spec-large.png",
+			"large" : "haven/heroes/omega/portrait-large.png",
+			"small" : "haven/heroes/omega/portrait-small.png"
 		},
-		"army": [
+		"army" : [
 			{
-				"creature": "triton1",
-				"max": 30,
-				"min": 20
+				"creature" : "triton1",
+				"max" : 30,
+				"min" : 20
 			},
 			{
-				"creature": "crab1",
-				"max": 10,
-				"min": 5
+				"creature" : "crab1",
+				"max" : 10,
+				"min" : 5
 			},
 			{
-				"creature": "undine1",
-				"max": 4,
-				"min": 3
+				"creature" : "undine1",
+				"max" : 4,
+				"min" : 3
 			}
 		],
-		"skills": [
+		"skills" : [
 			{
-				"level": "basic",
-				"skill": "offence"
+				"level" : "basic",
+				"skill" : "offence"
 			},
 			{
-				"level": "basic",
-				"skill": "navigation"
+				"level" : "basic",
+				"skill" : "navigation"
 			}
 		],
-		"specialty": {
-			"secondary": "offence",
-			"stepSize": 5
+		"specialty" : {
+			"secondary" : "offence",
+			"stepSize" : 5
 		}
 	}
 }

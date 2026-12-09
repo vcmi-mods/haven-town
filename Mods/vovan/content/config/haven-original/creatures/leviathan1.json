@@ -1,61 +1,61 @@
 {
-  "leviathan1": {
-    "name": {
-      "plural": "Leviathans",
-      "singular": "Leviathan"
-    },
-    "advMapAmount": {
-      "max": 10,
-      "min": 4
-    },
-    "faction": "haven-original",
-    "aiValue": 3950,
-    "attack": 21,
-    "cost": {
-      "gold": 2100,
-      "crystal": 1
-    },
-    "damage": {
-      "max": 54,
-      "min": 29
-    },
-    "defense": 14,
-    "fightValue": 3160,
-    "graphics": {
-      "animation": "haven-original/battle/leviathan1.DEF",
-      "map": "haven-original/map/leviathan1mini.def",
-      "iconSmall": "haven-original/iconsSmall/leviathan1s.png",
-      "iconLarge": "haven-original/iconsBig/leviathan1l.png",
-      "timeBetweenFidgets": 1,
-      "animationTime": {
-        "walk": 0.9,
-        "idle": 10.0,
-        "attack": 1.0
-      }
-    },
-    "growth": 1,
-    "hitPoints": 210,
-    "level": 7,
-    "doubleWide": true,
-    "upgrades": [
-      "leviathan2"
-    ],
-    "sound": {
-      "attack": "haven-original/leviatk.wav",
-      "defend": "haven-original/levihit.wav",
-      "killed": "haven-original/levidie.wav",
-      "move": "haven-original/leviwlk.wav",
-      "wince": "haven-original/levihitw.wav"
-    },
-    "speed": 8,
-    "abilities": {
-      "dragon": {
-        "type": "DRAGON_NATURE"
-      },
-      "KING1": {
-        "type": "KING",
-        "val": 0
-      }
-    }
-  }
+	"leviathan1" : {
+		"name" : {
+			"plural" : "Leviathans",
+			"singular" : "Leviathan"
+		},
+		"advMapAmount" : {
+			"max" : 10,
+			"min" : 4
+		},
+		"faction" : "haven-original",
+		"aiValue" : 3950,
+		"attack" : 21,
+		"cost" : {
+			"gold" : 2100,
+			"crystal" : 1
+		},
+		"damage" : {
+			"max" : 54,
+			"min" : 29
+		},
+		"defense" : 14,
+		"fightValue" : 3160,
+		"graphics" : {
+			"animation" : "haven-original/battle/leviathan1.DEF",
+			"map" : "haven-original/map/leviathan1mini.def",
+			"iconSmall" : "haven-original/iconsSmall/leviathan1s.png",
+			"iconLarge" : "haven-original/iconsBig/leviathan1l.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 0.9,
+				"idle" : 10.0,
+				"attack" : 1.0
+			}
+		},
+		"growth" : 1,
+		"hitPoints" : 210,
+		"level" : 7,
+		"doubleWide" : true,
+		"upgrades" : [
+			"leviathan2"
+		],
+		"sound" : {
+			"attack" : "haven-original/leviatk.wav",
+			"defend" : "haven-original/levihit.wav",
+			"killed" : "haven-original/levidie.wav",
+			"move" : "haven-original/leviwlk.wav",
+			"wince" : "haven-original/levihitw.wav"
+		},
+		"speed" : 8,
+		"abilities" : {
+			"dragon" : {
+				"type" : "DRAGON_NATURE"
+			},
+			"KING1" : {
+				"type" : "KING",
+				"val" : 0
+			}
+		}
+	}
 }

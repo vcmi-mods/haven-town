@@ -1,85 +1,85 @@
 {
-  "havC02": {
-    "name": {
-      "plural": "Wererat Ragers",
-      "singular": "Wererat Rager"
-    },
-    "advMapAmount": {
-      "max": 30,
-      "min": 20
-    },
-    "faction": "haven",
-    "aiValue": 112,
-    "attack": 6,
-    "cost": {
-      "gold": 70
-    },
-    "damage": {
-      "max": 3,
-      "min": 2
-    },
-    "defense": 4,
-    "fightValue": 114,
-    "graphics": {
-      "animation": "haven/battle/Hav02.def",
-      "animationTime": {
-        "attack": 1,
-        "idle": 10,
-        "walk": 1
-      },
-      "map": "haven/map/AVWHAV02.def",
-      "iconSmall": "haven/iconsSmall/port2S",
-      "iconLarge": "haven/iconsBig/port2",
-      "timeBetweenFidgets": 1
-    },
-    "growth": 14,
-    "hitPoints": 8,
-    "level": 1,
-    "sound": {
-      "attack": "haven/CHV1ATTK.wav",
-      "defend": "haven/CHV1DFND.wav",
-      "killed": "haven/CHV1KILL.wav",
-      "move": "haven/CHV1MOVE.wav",
-      "wince": "haven/CHV1WNCE.wav"
-    },
-    "speed": 6,
-    "abilities": {
-      "attackInWater": {
-        "type": "PRIMARY_SKILL",
-        "subtype": "attack",
-        "val": 1,
-        "limiters": [
-          {
-            "type": "CREATURE_TERRAIN_LIMITER",
-            "terrain": "water"
-          }
-        ],
-        "description": "{Aquarian}\n+1 Attack, Defence and Speed on water battlefield terrain.",
-        "icon": "haven/icons/bonuses/aquarian.png"
-      },
-      "defenceInWater": {
-        "type": "PRIMARY_SKILL",
-        "subtype": "defence",
-        "val": 1,
-        "limiters": [
-          {
-            "type": "CREATURE_TERRAIN_LIMITER",
-            "terrain": "water"
-          }
-        ],
-        "hidden": true
-      },
-      "speedInWater": {
-        "type": "STACKS_SPEED",
-        "val": 1,
-        "limiters": [
-          {
-            "type": "CREATURE_TERRAIN_LIMITER",
-            "terrain": "water"
-          }
-        ],
-        "hidden": true
-      }
-    }
-  }
+	"havC02" : {
+		"name" : {
+			"plural" : "Wererat Ragers",
+			"singular" : "Wererat Rager"
+		},
+		"advMapAmount" : {
+			"max" : 30,
+			"min" : 20
+		},
+		"faction" : "haven",
+		"aiValue" : 112,
+		"attack" : 6,
+		"cost" : {
+			"gold" : 70
+		},
+		"damage" : {
+			"max" : 3,
+			"min" : 2
+		},
+		"defense" : 4,
+		"fightValue" : 114,
+		"graphics" : {
+			"animation" : "haven/battle/Hav02.def",
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
+			"map" : "haven/map/AVWHAV02.def",
+			"iconSmall" : "haven/iconsSmall/port2S",
+			"iconLarge" : "haven/iconsBig/port2",
+			"timeBetweenFidgets" : 1
+		},
+		"growth" : 14,
+		"hitPoints" : 8,
+		"level" : 1,
+		"sound" : {
+			"attack" : "haven/CHV1ATTK.wav",
+			"defend" : "haven/CHV1DFND.wav",
+			"killed" : "haven/CHV1KILL.wav",
+			"move" : "haven/CHV1MOVE.wav",
+			"wince" : "haven/CHV1WNCE.wav"
+		},
+		"speed" : 6,
+		"abilities" : {
+			"attackInWater" : {
+				"type" : "PRIMARY_SKILL",
+				"subtype" : "attack",
+				"val" : 1,
+				"limiters" : [
+					{
+						"type" : "CREATURE_TERRAIN_LIMITER",
+						"terrain" : "water"
+					}
+				],
+				"description" : "{Aquarian}\n+1 Attack, Defence and Speed on water battlefield terrain.",
+				"icon" : "haven/icons/bonuses/aquarian.png"
+			},
+			"defenceInWater" : {
+				"type" : "PRIMARY_SKILL",
+				"subtype" : "defence",
+				"val" : 1,
+				"limiters" : [
+					{
+						"type" : "CREATURE_TERRAIN_LIMITER",
+						"terrain" : "water"
+					}
+				],
+				"hidden" : true
+			},
+			"speedInWater" : {
+				"type" : "STACKS_SPEED",
+				"val" : 1,
+				"limiters" : [
+					{
+						"type" : "CREATURE_TERRAIN_LIMITER",
+						"terrain" : "water"
+					}
+				],
+				"hidden" : true
+			}
+		}
+	}
 }

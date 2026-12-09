@@ -1,48 +1,48 @@
 {
-	"havC06": {
-		"name": {
-			"plural": "Elite Arbalists",
-			"singular": "Elite Arbalist"
+	"havC06" : {
+		"name" : {
+			"plural" : "Elite Arbalists",
+			"singular" : "Elite Arbalist"
 		},
-		"advMapAmount": {
-			"max": 20,
-			"min": 12
+		"advMapAmount" : {
+			"max" : 20,
+			"min" : 12
 		},
-		"faction": "haven",
-		"aiValue": 281,
-		"attack": 10,
-		"cost": {
-			"gold": 240
+		"faction" : "haven",
+		"aiValue" : 281,
+		"attack" : 10,
+		"cost" : {
+			"gold" : 240
 		},
-		"damage": {
-			"max": 6,
-			"min": 4
+		"damage" : {
+			"max" : 6,
+			"min" : 4
 		},
-		"defense": 7,
-		"fightValue": 287,
-		"graphics": {
-			"animation": "haven/battle/Hav06.def",
-			"animationTime": {
-				"attack": 1,
-				"idle": 10,
-				"walk": 1
+		"defense" : 7,
+		"fightValue" : 287,
+		"graphics" : {
+			"animation" : "haven/battle/Hav06.def",
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
 			},
-			"map": "haven/map/AVWHAV06.def",
-			"iconSmall": "haven/iconsSmall/Port6S.png",
-			"iconLarge": "haven/iconsBig/port6.png",
-			"timeBetweenFidgets": 1,
-			"missile": {
-				"projectile": "PELFX.DEF",
-				"attackClimaxFrame": 8,
-				"offset": {
-					"upperX": 41,
-					"upperY": -92,
-					"middleX": 58,
-					"middleY": -79,
-					"lowerX": 29,
-					"lowerY": -14
+			"map" : "haven/map/AVWHAV06.def",
+			"iconSmall" : "haven/iconsSmall/Port6S.png",
+			"iconLarge" : "haven/iconsBig/port6.png",
+			"timeBetweenFidgets" : 1,
+			"missile" : {
+				"projectile" : "PELFX.DEF",
+				"attackClimaxFrame" : 8,
+				"offset" : {
+					"upperX" : 41,
+					"upperY" : -92,
+					"middleX" : 58,
+					"middleY" : -79,
+					"lowerX" : 29,
+					"lowerY" : -14
 				},
-				"frameAngles": [
+				"frameAngles" : [
 					90,
 					72,
 					45,
@@ -58,37 +58,37 @@
 				]
 			}
 		},
-		"growth": 7,
-		"horde": 3,
-		"hitPoints": 15,
-		"level": 3,
-		"shots": 24,
-		"sound": {
-			"attack": "haven/CHV3ATTK.wav",
-			"defend": "haven/CHV3DFND.wav",
-			"killed": "haven/CHV3KILL.wav",
-			"move": "haven/CHV3MOVE.wav",
-			"shoot": "haven/CHV3SHOT.wav",
-			"wince": "haven/CHV3WNCE.wav"
+		"growth" : 7,
+		"horde" : 3,
+		"hitPoints" : 15,
+		"level" : 3,
+		"shots" : 24,
+		"sound" : {
+			"attack" : "haven/CHV3ATTK.wav",
+			"defend" : "haven/CHV3DFND.wav",
+			"killed" : "haven/CHV3KILL.wav",
+			"move" : "haven/CHV3MOVE.wav",
+			"shoot" : "haven/CHV3SHOT.wav",
+			"wince" : "haven/CHV3WNCE.wav"
 		},
-		"speed": 7,
-		"abilities": {
-			"shooter": {
-				"type": "SHOOTER"
+		"speed" : 7,
+		"abilities" : {
+			"shooter" : {
+				"type" : "SHOOTER"
 			},
-			"reduceDefence": {
-				"type": "ENEMY_DEFENCE_REDUCTION",
-				"val": 30
+			"reduceDefence" : {
+				"type" : "ENEMY_DEFENCE_REDUCTION",
+				"val" : 30
 			},
-			"caster": {
-				"type": "SPELL_AFTER_ATTACK",
-				"addInfo": [
+			"caster" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"addInfo" : [
 					1,
 					1,
 					-1
 				],
-				"subtype": "smokeShell",
-				"val": 30
+				"subtype" : "smokeShell",
+				"val" : 30
 			}
 		}
 	}

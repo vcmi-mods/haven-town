@@ -1,51 +1,51 @@
 {
-  "illyanis": {
-    "class": "manowarf",
-    "female": true,
-    "texts": {
-      "name": "Illyanis",
-      "biography": "Illyanis descends from wild sirens. Her heritage makes her immune to their cries, and she considers them the finest soldiers. Sirens are known to fulfil her requests faster than the wind. Illyanis is distinguished by her keen tactical instinct and ruthlessness toward her enemies.",
-      "specialty": {
-        "tooltip": "Creature Bonus: Sirens",
-        "name": "Sirens",
-        "description": "{Sirens}\n\nIncreases the Speed of Sirens and their upgrades by 1. Their Attack and Defence receive the native creature specialty bonus, scaling with the hero’s level relative to the creature’s tier."
-      }
-    },
-    "images": {
-      "specialtySmall": "haven-original/heroes/illyanis/spec-small.png",
-      "specialtyLarge": "haven-original/heroes/illyanis/spec-large.png",
-      "large": "haven-original/heroes/illyanis/portrait-large.png",
-      "small": "haven-original/heroes/illyanis/portrait-small.png"
-    },
-    "army": [
-      {
-        "creature": "triton1",
-        "max": 30,
-        "min": 20
-      },
-      {
-        "creature": "crab1",
-        "max": 10,
-        "min": 5
-      },
-      {
-        "creature": "undine1",
-        "max": 4,
-        "min": 3
-      }
-    ],
-    "skills": [
-      {
-        "level": "basic",
-        "skill": "tactics"
-      },
-      {
-        "level": "basic",
-        "skill": "offence"
-      }
-    ],
-    "specialty": {
-      "creature": "siren1"
-    }
-  }
+	"illyanis" : {
+		"class" : "manowarf",
+		"female" : true,
+		"texts" : {
+			"name" : "Illyanis",
+			"biography" : "Illyanis descends from wild sirens. Her heritage makes her immune to their cries, and she considers them the finest soldiers. Sirens are known to fulfil her requests faster than the wind. Illyanis is distinguished by her keen tactical instinct and ruthlessness toward her enemies.",
+			"specialty" : {
+				"tooltip" : "Creature Bonus: Sirens",
+				"name" : "Sirens",
+				"description" : "{Sirens}\n\nIncreases the Speed of Sirens and their upgrades by 1. Their Attack and Defence receive the native creature specialty bonus, scaling with the hero’s level relative to the creature’s tier."
+			}
+		},
+		"images" : {
+			"specialtySmall" : "haven-original/heroes/illyanis/spec-small.png",
+			"specialtyLarge" : "haven-original/heroes/illyanis/spec-large.png",
+			"large" : "haven-original/heroes/illyanis/portrait-large.png",
+			"small" : "haven-original/heroes/illyanis/portrait-small.png"
+		},
+		"army" : [
+			{
+				"creature" : "triton1",
+				"max" : 30,
+				"min" : 20
+			},
+			{
+				"creature" : "crab1",
+				"max" : 10,
+				"min" : 5
+			},
+			{
+				"creature" : "undine1",
+				"max" : 4,
+				"min" : 3
+			}
+		],
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "tactics"
+			},
+			{
+				"level" : "basic",
+				"skill" : "offence"
+			}
+		],
+		"specialty" : {
+			"creature" : "siren1"
+		}
+	}
 }

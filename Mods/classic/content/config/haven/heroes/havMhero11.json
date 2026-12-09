@@ -1,54 +1,54 @@
 {
-	"havMhero11": {
-		"class": "havMhero",
-		"female": false,
-		"texts": {
-			"name": "Raymond",
-			"biography": "Raymond has an unconventional attitude of life. Compared with being a pirate, he like to find some different sea creatures. Some one said he is the first one who found the Sea Serpent in a stormy cove.",
-			"specialty": {
-				"tooltip": "No description",
-				"name": "Lightning Bolt",
-				"description": "Casts Lightning Bolt with increased effect, based on hero level compared to the level of the target unit (the bonus is greater when used on weaker units)."
+	"havMhero11" : {
+		"class" : "havMhero",
+		"female" : false,
+		"texts" : {
+			"name" : "Raymond",
+			"biography" : "Raymond has an unconventional attitude of life. Compared with being a pirate, he like to find some different sea creatures. Some one said he is the first one who found the Sea Serpent in a stormy cove.",
+			"specialty" : {
+				"tooltip" : "No description",
+				"name" : "Lightning Bolt",
+				"description" : "Casts Lightning Bolt with increased effect, based on hero level compared to the level of the target unit (the bonus is greater when used on weaker units)."
 			}
 		},
-		"images": {
-			"specialtySmall": "haven/heroes/havHero11/skill11S.png",
-			"specialtyLarge": "haven/heroes/havHero11/skill11.png",
-			"large": "haven/heroes/havHero11/hero11.png",
-			"small": "haven/heroes/havHero11/hero11S.png"
+		"images" : {
+			"specialtySmall" : "haven/heroes/havHero11/skill11S.png",
+			"specialtyLarge" : "haven/heroes/havHero11/skill11.png",
+			"large" : "haven/heroes/havHero11/hero11.png",
+			"small" : "haven/heroes/havHero11/hero11S.png"
 		},
-		"spellbook": [
+		"spellbook" : [
 			"lightningBolt"
 		],
-		"army": [
+		"army" : [
 			{
-				"creature": "havC01",
-				"max": 30,
-				"min": 20
+				"creature" : "havC01",
+				"max" : 30,
+				"min" : 20
 			},
 			{
-				"creature": "havC03",
-				"max": 10,
-				"min": 8
+				"creature" : "havC03",
+				"max" : 10,
+				"min" : 8
 			},
 			{
-				"creature": "havC05",
-				"max": 6,
-				"min": 4
+				"creature" : "havC05",
+				"max" : 6,
+				"min" : 4
 			}
 		],
-		"skills": [
+		"skills" : [
 			{
-				"level": "basic",
-				"skill": "waterMagic"
+				"level" : "basic",
+				"skill" : "waterMagic"
 			},
 			{
-				"level": "basic",
-				"skill": "airMagic"
+				"level" : "basic",
+				"skill" : "airMagic"
 			}
 		],
-		"specialty": {
-			"spellScalingPercentage": "lightningBolt"
+		"specialty" : {
+			"spellScalingPercentage" : "lightningBolt"
 		}
 	}
 }

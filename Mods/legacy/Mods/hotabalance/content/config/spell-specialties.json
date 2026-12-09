@@ -1,31 +1,31 @@
 {
-	"haven-town.legacy:azul": {
-		"specialty": {
-			"spellScalingVal": 20
+	"haven-town.legacy:azul" : {
+		"specialty" : {
+			"spellScalingVal" : 20
 		},
-		"texts": {
-			"specialty": {
-				"description": "Casts Frost Ring with damage increased by 20% for every n hero levels (n - target creature level)."
+		"texts" : {
+			"specialty" : {
+				"description" : "Casts Frost Ring with damage increased by 20% for every n hero levels (n - target creature level)."
 			}
 		}
 	},
-	"haven-town.legacy:aurora": {
-		"specialty": {
-			"spellScalingVal": 20
+	"haven-town.legacy:aurora" : {
+		"specialty" : {
+			"spellScalingVal" : 20
 		},
-		"texts": {
-			"specialty": {
-				"description": "Casts Ice Bolt with damage increased by 20% for every n hero levels (n - target creature level)"
+		"texts" : {
+			"specialty" : {
+				"description" : "Casts Ice Bolt with damage increased by 20% for every n hero levels (n - target creature level)"
 			}
 		}
 	},
-	"haven-town.legacy:sabrin": {
-		"specialty": {
-			"spellScalingVal": 20
+	"haven-town.legacy:sabrin" : {
+		"specialty" : {
+			"spellScalingVal" : 20
 		},
-		"texts": {
-			"specialty": {
-				"description": "Casts Lightning Bolt with damage increased by 20% for every n hero levels (n - target creature level)"
+		"texts" : {
+			"specialty" : {
+				"description" : "Casts Lightning Bolt with damage increased by 20% for every n hero levels (n - target creature level)"
 			}
 		}
 	}

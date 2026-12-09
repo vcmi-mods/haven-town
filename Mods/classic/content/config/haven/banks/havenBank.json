@@ -1,188 +1,188 @@
 {
-	"core:creatureBank": {
-		"types": {
-			"fhavenBank01": {
-				"name": "Pirate Keep",
-				"templates": {
-					"base": {
-						"animation": "haven/adventure-map/havenbank.def",
-						"visitableFrom": [
+	"core:creatureBank" : {
+		"types" : {
+			"fhavenBank01" : {
+				"name" : "Pirate Keep",
+				"templates" : {
+					"base" : {
+						"animation" : "haven/adventure-map/havenbank.def",
+						"visitableFrom" : [
 							"+++",
 							"+++",
 							"+++"
 						],
-						"mask": [
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VVA"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"sand"
 						]
 					}
 				},
-				"rmg": {
-					"value": 1500,
-					"rarity": 40
+				"rmg" : {
+					"value" : 1500,
+					"rarity" : 40
 				},
-				"sounds": {
-					"ambient": [
+				"sounds" : {
+					"ambient" : [
 						"LOOPCAMP"
 					]
 				},
-				"guardsLayout": "creatureBankNarrow",
-				"onGuardedMessage": 32,
-				"onVisitedMessage": 33,
-				"visitMode": "once",
-				"selectMode": "selectFirst",
-				"rewards": [
+				"guardsLayout" : "creatureBankNarrow",
+				"onGuardedMessage" : 32,
+				"onVisitedMessage" : 33,
+				"visitMode" : "once",
+				"selectMode" : "selectFirst",
+				"rewards" : [
 					{
-						"message": 34,
-						"appearChance": {
-							"min": 0,
-							"max": 30
+						"message" : 34,
+						"appearChance" : {
+							"min" : 0,
+							"max" : 30
 						},
-						"guards": [
+						"guards" : [
 							{
-								"amount": 4,
-								"type": "havC05"
+								"amount" : 4,
+								"type" : "havC05"
 							},
 							{
-								"amount": 4,
-								"type": "havC05"
+								"amount" : 4,
+								"type" : "havC05"
 							},
 							{
-								"amount": 4,
-								"type": "havC05",
-								"upgradeChance": 50
+								"amount" : 4,
+								"type" : "havC05",
+								"upgradeChance" : 50
 							},
 							{
-								"amount": 4,
-								"type": "havC05"
+								"amount" : 4,
+								"type" : "havC05"
 							},
 							{
-								"amount": 4,
-								"type": "havC05"
+								"amount" : 4,
+								"type" : "havC05"
 							}
 						],
-						"resources": {
-							"gold": 3000
+						"resources" : {
+							"gold" : 3000
 						}
 					},
 					{
-						"message": 34,
-						"appearChance": {
-							"min": 30,
-							"max": 60
+						"message" : 34,
+						"appearChance" : {
+							"min" : 30,
+							"max" : 60
 						},
-						"guards": [
+						"guards" : [
 							{
-								"amount": 6,
-								"type": "havC05"
+								"amount" : 6,
+								"type" : "havC05"
 							},
 							{
-								"amount": 6,
-								"type": "havC05"
+								"amount" : 6,
+								"type" : "havC05"
 							},
 							{
-								"amount": 6,
-								"type": "havC05",
-								"upgradeChance": 50
+								"amount" : 6,
+								"type" : "havC05",
+								"upgradeChance" : 50
 							},
 							{
-								"amount": 6,
-								"type": "havC05"
+								"amount" : 6,
+								"type" : "havC05"
 							},
 							{
-								"amount": 6,
-								"type": "havC05"
+								"amount" : 6,
+								"type" : "havC05"
 							}
 						],
-						"resources": {
-							"wood": 5,
-							"gold": 3000
+						"resources" : {
+							"wood" : 5,
+							"gold" : 3000
 						},
-						"artifacts": [
+						"artifacts" : [
 							{
-								"class": "TREASURE"
+								"class" : "TREASURE"
 							}
 						]
 					},
 					{
-						"message": 34,
-						"appearChance": {
-							"min": 60,
-							"max": 90
+						"message" : 34,
+						"appearChance" : {
+							"min" : 60,
+							"max" : 90
 						},
-						"guards": [
+						"guards" : [
 							{
-								"amount": 8,
-								"type": "havC05"
+								"amount" : 8,
+								"type" : "havC05"
 							},
 							{
-								"amount": 8,
-								"type": "havC05"
+								"amount" : 8,
+								"type" : "havC05"
 							},
 							{
-								"amount": 8,
-								"type": "havC05",
-								"upgradeChance": 50
+								"amount" : 8,
+								"type" : "havC05",
+								"upgradeChance" : 50
 							},
 							{
-								"amount": 8,
-								"type": "havC05"
+								"amount" : 8,
+								"type" : "havC05"
 							},
 							{
-								"amount": 8,
-								"type": "havC05"
+								"amount" : 8,
+								"type" : "havC05"
 							}
 						],
-						"resources": {
-							"wood": 7,
-							"gold": 4000
+						"resources" : {
+							"wood" : 7,
+							"gold" : 4000
 						},
-						"artifacts": [
+						"artifacts" : [
 							{
-								"class": "TREASURE"
+								"class" : "TREASURE"
 							}
 						]
 					},
 					{
-						"message": 34,
-						"appearChance": {
-							"min": 90,
-							"max": 100
+						"message" : 34,
+						"appearChance" : {
+							"min" : 90,
+							"max" : 100
 						},
-						"guards": [
+						"guards" : [
 							{
-								"amount": 12,
-								"type": "havC05"
+								"amount" : 12,
+								"type" : "havC05"
 							},
 							{
-								"amount": 12,
-								"type": "havC05"
+								"amount" : 12,
+								"type" : "havC05"
 							},
 							{
-								"amount": 12,
-								"type": "havC05",
-								"upgradeChance": 50
+								"amount" : 12,
+								"type" : "havC05",
+								"upgradeChance" : 50
 							},
 							{
-								"amount": 12,
-								"type": "havC05"
+								"amount" : 12,
+								"type" : "havC05"
 							},
 							{
-								"amount": 12,
-								"type": "havC05"
+								"amount" : 12,
+								"type" : "havC05"
 							}
 						],
-						"resources": {
-							"wood": 10,
-							"gold": 6000
+						"resources" : {
+							"wood" : 10,
+							"gold" : 6000
 						},
-						"artifacts": [
+						"artifacts" : [
 							{
-								"class": "MINOR"
+								"class" : "MINOR"
 							}
 						]
 					}

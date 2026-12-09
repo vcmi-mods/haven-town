@@ -1,51 +1,51 @@
 {
-  "gallas": {
-    "class": "manowar",
-    "texts": {
-      "name": "Gallas",
-      "biography": "Gallas was once an elf named Galius, a prominent commander under Gelu who had no quarrel with him. While crossing the ocean with a message for the elves of Enroth, his ship sank in a storm. Illyanis, returning from a routine patrol, rescued him. When the pirates learned who Galius was, Illyanis allowed him to remain on condition that he practise his archery. In time, the former elven commander grew so fond of the coastal people’s ways that he adopted them as his own. The Mermaids and Undines with whom he trained called him Gallas in their dialect. Under that name he became one of the commanders of the Continental Campaign.",
-      "specialty": {
-        "tooltip": "Secondary Skill Bonus: Archery",
-        "name": "Archery",
-        "description": "{Archery}\n\nReceives a 5% per level bonus to the Archery skill effect."
-      }
-    },
-    "images": {
-      "specialtySmall": "haven-original/heroes/gallas/spec-small.png",
-      "specialtyLarge": "haven-original/heroes/gallas/spec-large.png",
-      "large": "haven-original/heroes/gallas/portrait-large.png",
-      "small": "haven-original/heroes/gallas/portrait-small.png"
-    },
-    "army": [
-      {
-        "creature": "triton1",
-        "max": 30,
-        "min": 20
-      },
-      {
-        "creature": "crab1",
-        "max": 10,
-        "min": 5
-      },
-      {
-        "creature": "undine1",
-        "max": 4,
-        "min": 3
-      }
-    ],
-    "skills": [
-      {
-        "level": "basic",
-        "skill": "logistics"
-      },
-      {
-        "level": "basic",
-        "skill": "archery"
-      }
-    ],
-    "specialty": {
-      "secondary": "archery",
-      "stepSize": 5
-    }
-  }
+	"gallas" : {
+		"class" : "manowar",
+		"texts" : {
+			"name" : "Gallas",
+			"biography" : "Gallas was once an elf named Galius, a prominent commander under Gelu who had no quarrel with him. While crossing the ocean with a message for the elves of Enroth, his ship sank in a storm. Illyanis, returning from a routine patrol, rescued him. When the pirates learned who Galius was, Illyanis allowed him to remain on condition that he practise his archery. In time, the former elven commander grew so fond of the coastal people’s ways that he adopted them as his own. The Mermaids and Undines with whom he trained called him Gallas in their dialect. Under that name he became one of the commanders of the Continental Campaign.",
+			"specialty" : {
+				"tooltip" : "Secondary Skill Bonus: Archery",
+				"name" : "Archery",
+				"description" : "{Archery}\n\nReceives a 5% per level bonus to the Archery skill effect."
+			}
+		},
+		"images" : {
+			"specialtySmall" : "haven-original/heroes/gallas/spec-small.png",
+			"specialtyLarge" : "haven-original/heroes/gallas/spec-large.png",
+			"large" : "haven-original/heroes/gallas/portrait-large.png",
+			"small" : "haven-original/heroes/gallas/portrait-small.png"
+		},
+		"army" : [
+			{
+				"creature" : "triton1",
+				"max" : 30,
+				"min" : 20
+			},
+			{
+				"creature" : "crab1",
+				"max" : 10,
+				"min" : 5
+			},
+			{
+				"creature" : "undine1",
+				"max" : 4,
+				"min" : 3
+			}
+		],
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "logistics"
+			},
+			{
+				"level" : "basic",
+				"skill" : "archery"
+			}
+		],
+		"specialty" : {
+			"secondary" : "archery",
+			"stepSize" : 5
+		}
+	}
 }

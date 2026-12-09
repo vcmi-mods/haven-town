@@ -1,48 +1,48 @@
 {
-	"havYachtswoman": {
-		"name": {
-			"plural": "Yachtswomen",
-			"singular": "Yachtswoman"
+	"havYachtswoman" : {
+		"name" : {
+			"plural" : "Yachtswomen",
+			"singular" : "Yachtswoman"
 		},
-		"advMapAmount": {
-			"min": 16,
-			"max": 25
+		"advMapAmount" : {
+			"min" : 16,
+			"max" : 25
 		},
-		"faction": "haven",
-		"special": true,
-		"aiValue": 156,
-		"attack": 5,
-		"damage": {
-			"max": 12,
-			"min": 6
+		"faction" : "haven",
+		"special" : true,
+		"aiValue" : 156,
+		"attack" : 5,
+		"damage" : {
+			"max" : 12,
+			"min" : 6
 		},
-		"defense": 5,
-		"fightValue": 130,
-		"cost": {
-			"gold": 140
+		"defense" : 5,
+		"fightValue" : 130,
+		"cost" : {
+			"gold" : 140
 		},
-		"graphics": {
-			"animation": "haven/battle/yachtswoman",
-			"iconSmall": "haven/iconsSmall/cmdr",
-			"iconLarge": "haven/iconsBig/cmdr.png",
-			"timeBetweenFidgets": 1,
-			"animationTime": {
-				"walk": 1.0,
-				"idle": 10.0,
-				"attack": 1.0
+		"graphics" : {
+			"animation" : "haven/battle/yachtswoman",
+			"iconSmall" : "haven/iconsSmall/cmdr",
+			"iconLarge" : "haven/iconsBig/cmdr.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1.0,
+				"idle" : 10.0,
+				"attack" : 1.0
 			},
-			"missile": {
-				"projectile": "PORCHX",
-				"attackClimaxFrame": 6,
-				"offset": {
-					"lowerX": 42,
-					"lowerY": -83,
-					"middleX": 42,
-					"middleY": -83,
-					"upperX": 42,
-					"upperY": -83
+			"missile" : {
+				"projectile" : "PORCHX",
+				"attackClimaxFrame" : 6,
+				"offset" : {
+					"lowerX" : 42,
+					"lowerY" : -83,
+					"middleX" : 42,
+					"middleY" : -83,
+					"upperX" : 42,
+					"upperY" : -83
 				},
-				"frameAngles": [
+				"frameAngles" : [
 					90,
 					72,
 					45,
@@ -58,42 +58,42 @@
 				]
 			}
 		},
-		"growth": 9,
-		"hasDoubleWeek": false,
-		"hitPoints": 40,
-		"level": 0,
-		"shots": 24,
-		"sound": {
-			"attack": "haven/swattack",
-			"defend": "haven/swdefend",
-			"killed": "haven/CHV3KILL",
-			"move": "haven/CHV3MOVE",
-			"shoot": "haven/swshoot",
-			"wince": "haven/CHV3WNCE"
+		"growth" : 9,
+		"hasDoubleWeek" : false,
+		"hitPoints" : 40,
+		"level" : 0,
+		"shots" : 24,
+		"sound" : {
+			"attack" : "haven/swattack",
+			"defend" : "haven/swdefend",
+			"killed" : "haven/CHV3KILL",
+			"move" : "haven/CHV3MOVE",
+			"shoot" : "haven/swshoot",
+			"wince" : "haven/CHV3WNCE"
 		},
-		"speed": 4,
-		"abilities": {
-			"magicResistance": {
-				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "any",
-				"val": 5
+		"speed" : 4,
+		"abilities" : {
+			"magicResistance" : {
+				"type" : "SPELL_DAMAGE_REDUCTION",
+				"subtype" : "any",
+				"val" : 5
 			},
-			"castsAmount": {
-				"type": "CASTS",
-				"val": 1
+			"castsAmount" : {
+				"type" : "CASTS",
+				"val" : 1
 			},
-			"enchant": {
-				"type": "CREATURE_ENCHANT_POWER",
-				"val": 1
+			"enchant" : {
+				"type" : "CREATURE_ENCHANT_POWER",
+				"val" : 1
 			},
-			"spellpower": {
-				"type": "CREATURE_SPELL_POWER",
-				"val": 100
+			"spellpower" : {
+				"type" : "CREATURE_SPELL_POWER",
+				"val" : 100
 			},
-			"canCast": {
-				"type": "SPELLCASTER",
-				"subtype": "bless",
-				"val": 3
+			"canCast" : {
+				"type" : "SPELLCASTER",
+				"subtype" : "bless",
+				"val" : 3
 			}
 		}
 	}

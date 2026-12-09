@@ -1,50 +1,50 @@
 {
-  "name": "HotA Balance – spell specialties",
-  "description": "Adapts scaling damage specialties to 20% and Cure to the HotA healing formula.",
-  "version": "1.0",
-  "author": "Haven Legacy Collection",
-  "modType": "Compatibility",
-  "keepDisabled": true,
-  "depends": [
-    "hota.gamebalance",
-    "hota.gamebalance.heroes"
-  ],
-  "compatibility": {
-    "min": "1.8.0"
-  },
-  "heroes": [
-    "config/spell-specialties.json"
-  ],
-  "polish": {
-    "name": "HotA Balance – specjalizacje zaklęć",
-    "description": "Dostosowuje specjalizacje obrażeń do 20%, a Uleczenie do formuły HotA.",
-    "translations": [
-      "translation/polish.json"
-    ]
-  },
-  "english": {
-    "translations": [
-      "translation/english.json"
-    ]
-  },
-  "chinese": {
-    "translations": [
-      "translation/chinese.json"
-    ]
-  },
-  "czech": {
-    "translations": [
-      "translation/czech.json"
-    ]
-  },
-  "german": {
-    "translations": [
-      "translation/german.json"
-    ]
-  },
-  "russian": {
-    "translations": [
-      "translation/russian.json"
-    ]
-  }
+	"name" : "HotA Balance – spell specialties",
+	"description" : "Adapts scaling damage specialties to 20% and Cure to the HotA healing formula.",
+	"version" : "1.0",
+	"author" : "Haven Legacy Collection",
+	"modType" : "Compatibility",
+	"keepDisabled" : true,
+	"depends" : [
+		"hota.gamebalance",
+		"hota.gamebalance.heroes"
+	],
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"heroes" : [
+		"config/spell-specialties.json"
+	],
+	"polish" : {
+		"name" : "HotA Balance – specjalizacje zaklęć",
+		"description" : "Dostosowuje specjalizacje obrażeń do 20%, a Uleczenie do formuły HotA.",
+		"translations" : [
+			"translation/polish.json"
+		]
+	},
+	"english" : {
+		"translations" : [
+			"translation/english.json"
+		]
+	},
+	"chinese" : {
+		"translations" : [
+			"translation/chinese.json"
+		]
+	},
+	"czech" : {
+		"translations" : [
+			"translation/czech.json"
+		]
+	},
+	"german" : {
+		"translations" : [
+			"translation/german.json"
+		]
+	},
+	"russian" : {
+		"translations" : [
+			"translation/russian.json"
+		]
+	}
 }

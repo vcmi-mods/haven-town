@@ -1,55 +1,55 @@
 {
-  "siren1": {
-    "name": {
-      "plural": "Sirens",
-      "singular": "Siren"
-    },
-    "advMapAmount": {
-      "max": 20,
-      "min": 10
-    },
-    "faction": "haven-original",
-    "aiValue": 500,
-    "attack": 10,
-    "cost": {
-      "gold": 280
-    },
-    "damage": {
-      "max": 7,
-      "min": 6
-    },
-    "defense": 9,
-    "fightValue": 500,
-    "graphics": {
-      "animation": "haven-original/battle/siren1.def",
-      "animationTime": {
-        "attack": 1,
-        "idle": 10,
-        "walk": 1
-      },
-      "map": "haven-original/map/siren1mini.def",
-      "iconSmall": "haven-original/iconsSmall/siren1s.png",
-      "iconLarge": "haven-original/iconsBig/siren1l.png",
-      "timeBetweenFidgets": 1
-    },
-    "growth": 4,
-    "hitPoints": 28,
-    "level": 4,
-    "upgrades": [
-      "siren2"
-    ],
-    "sound": {
-      "attack": "haven-original/sirenkiss.wav",
-      "defend": "haven-original/sirenhit.wav",
-      "killed": "haven-original/sirendie.wav",
-      "move": "HARPMOVE.wav",
-      "wince": "haven-original/sirenhit.wav"
-    },
-    "speed": 6,
-    "abilities": {
-      "canFly": {
-        "type": "FLYING"
-      }
-    }
-  }
+	"siren1" : {
+		"name" : {
+			"plural" : "Sirens",
+			"singular" : "Siren"
+		},
+		"advMapAmount" : {
+			"max" : 20,
+			"min" : 10
+		},
+		"faction" : "haven-original",
+		"aiValue" : 500,
+		"attack" : 10,
+		"cost" : {
+			"gold" : 280
+		},
+		"damage" : {
+			"max" : 7,
+			"min" : 6
+		},
+		"defense" : 9,
+		"fightValue" : 500,
+		"graphics" : {
+			"animation" : "haven-original/battle/siren1.def",
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
+			"map" : "haven-original/map/siren1mini.def",
+			"iconSmall" : "haven-original/iconsSmall/siren1s.png",
+			"iconLarge" : "haven-original/iconsBig/siren1l.png",
+			"timeBetweenFidgets" : 1
+		},
+		"growth" : 4,
+		"hitPoints" : 28,
+		"level" : 4,
+		"upgrades" : [
+			"siren2"
+		],
+		"sound" : {
+			"attack" : "haven-original/sirenkiss.wav",
+			"defend" : "haven-original/sirenhit.wav",
+			"killed" : "haven-original/sirendie.wav",
+			"move" : "HARPMOVE.wav",
+			"wince" : "haven-original/sirenhit.wav"
+		},
+		"speed" : 6,
+		"abilities" : {
+			"canFly" : {
+				"type" : "FLYING"
+			}
+		}
+	}
 }

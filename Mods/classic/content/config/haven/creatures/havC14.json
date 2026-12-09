@@ -1,67 +1,67 @@
 {
-	"havC14": {
-		"name": {
-			"plural": "Imperial Leviathans",
-			"singular": "Imperial Leviathan"
+	"havC14" : {
+		"name" : {
+			"plural" : "Imperial Leviathans",
+			"singular" : "Imperial Leviathan"
 		},
-		"advMapAmount": {
-			"max": 8,
-			"min": 3
+		"advMapAmount" : {
+			"max" : 8,
+			"min" : 3
 		},
-		"faction": "haven",
-		"aiValue": 6377,
-		"attack": 26,
-		"cost": {
-			"gold": 4000,
-			"sulfur": 2
+		"faction" : "haven",
+		"aiValue" : 6377,
+		"attack" : 26,
+		"cost" : {
+			"gold" : 4000,
+			"sulfur" : 2
 		},
-		"damage": {
-			"max": 50,
-			"min": 30
+		"damage" : {
+			"max" : 50,
+			"min" : 30
 		},
-		"defense": 22,
-		"fightValue": 4990,
-		"graphics": {
-			"animation": "haven/battle/Hav14.def",
-			"map": "haven/map/AVWHAV14.def",
-			"iconSmall": "haven/iconsSmall/Port14S.png",
-			"iconLarge": "haven/iconsBig/port14.png",
-			"timeBetweenFidgets": 1,
-			"animationTime": {
-				"walk": 0.9,
-				"idle": 10.0,
-				"attack": 1.0
+		"defense" : 22,
+		"fightValue" : 4990,
+		"graphics" : {
+			"animation" : "haven/battle/Hav14.def",
+			"map" : "haven/map/AVWHAV14.def",
+			"iconSmall" : "haven/iconsSmall/Port14S.png",
+			"iconLarge" : "haven/iconsBig/port14.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 0.9,
+				"idle" : 10.0,
+				"attack" : 1.0
 			}
 		},
-		"growth": 1,
-		"hitPoints": 300,
-		"level": 7,
-		"doubleWide": true,
-		"sound": {
-			"attack": "haven/CHV7ATTK.wav",
-			"defend": "haven/CHV7DFND.wav",
-			"killed": "haven/CHV7KILL.wav",
-			"move": "haven/CHV7MOVE.wav",
-			"wince": "haven/CHV7WNCE.wav"
+		"growth" : 1,
+		"hitPoints" : 300,
+		"level" : 7,
+		"doubleWide" : true,
+		"sound" : {
+			"attack" : "haven/CHV7ATTK.wav",
+			"defend" : "haven/CHV7DFND.wav",
+			"killed" : "haven/CHV7KILL.wav",
+			"move" : "haven/CHV7MOVE.wav",
+			"wince" : "haven/CHV7WNCE.wav"
 		},
-		"speed": 11,
-		"abilities": {
-			"dragon": {
-				"type": "DRAGON_NATURE"
+		"speed" : 11,
+		"abilities" : {
+			"dragon" : {
+				"type" : "DRAGON_NATURE"
 			},
-			"reduceDefence": {
-				"type": "ENEMY_DEFENCE_REDUCTION",
-				"val": 20
+			"reduceDefence" : {
+				"type" : "ENEMY_DEFENCE_REDUCTION",
+				"val" : 20
 			},
-			"lifeEater": {
-				"type": "SPELL_BEFORE_ATTACK",
-				"subtype": "seaWrath",
-				"val": 100
+			"lifeEater" : {
+				"type" : "SPELL_BEFORE_ATTACK",
+				"subtype" : "seaWrath",
+				"val" : 100
 			},
-			"KING1": {
-				"type": "KING",
-				"val": 0,
-				"valueType": "ADDITIVE_VALUE"
+			"KING1" : {
+				"type" : "KING",
+				"val" : 0,
+				"valueType" : "ADDITIVE_VALUE"
 			}
 		}
 	}

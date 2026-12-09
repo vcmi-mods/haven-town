@@ -1,59 +1,59 @@
 {
-  "triton1": {
-    "description": "No special combat ability."
-  },
-  "triton2": {
-    "description": "No special combat ability."
-  },
-  "undine1": {
-    "description": "Shooter."
-  },
-  "undine2": {
-    "description": "Shooter."
-  },
-  "octo1": {
-    "description": "Luck has a minimum of +1 when luck is available. Protects the hero’s army from whirlpool losses.\n\nCasts Advanced Fortune twice per battle, lasting 6 turns."
-  },
-  "octo2": {
-    "description": "Luck has a minimum of +1 when luck is available. Protects the hero’s army from whirlpool losses.\n\nCasts Advanced Fortune three times per battle, lasting 6 turns.\n\nSeduce: 20% chance after an attack to control a susceptible enemy stack until it is attacked or for 2 turns, whichever comes first. Undead, non-living and mind-immune targets are excluded."
-  },
-  "crab1": {
-    "description": "No special combat ability."
-  },
-  "crab2": {
-    "description": "One additional attack."
-  },
-  "crab3": {
-    "description": "No special combat ability."
-  },
-  "havYachtswoman": {
-    "description": "Commander. Develops separately from regular troops; requires the commander module.\n\nShooter.\n\n5% magic resistance.\n\nOne cast of Expert Bless per battle; base enchantment duration 1 turn."
-  },
-  "havVodoley": {
-    "description": "Commander. Develops separately from regular troops; requires the commander module.\n\nShooter.\n\nIgnores 30% of the target’s Defence.\n\nEnemies cannot retaliate against its attacks.\n\nTakes 30% less melee damage."
-  },
-  "siren1": {
-    "description": "Flies over battlefield obstacles."
-  },
-  "siren2": {
-    "description": "Flies over battlefield obstacles.\n\nFour casts of Advanced Bloodlust per battle, lasting 3 turns."
-  },
-  "lizard1": {
-    "description": "Immune to Water Magic, with 100% reduction of water spell damage."
-  },
-  "lizard2": {
-    "description": "Immune to Water Magic, with 100% reduction of water spell damage.\n\n30% chance to cast Frost Ring after an attack. Its area effect can hit other troops."
-  },
-  "seabishop1": {
-    "description": "Shooter.\n\nTeleports when moving in combat."
-  },
-  "seabishop2": {
-    "description": "Shooter.\n\nTeleports when moving in combat."
-  },
-  "leviathan1": {
-    "description": "Dragon nature. Can be targeted by Slayer. Does not fly."
-  },
-  "leviathan2": {
-    "description": "Dragon nature. Can be targeted by Slayer. Does not fly.\n\nIgnores 20% of the target’s Defence.\n\nSea Wrath: before attacks, casts a cumulative +5% Attack and Defence buff on eligible friendly upgraded leviathans in the target area. Lasts until the end of combat."
-  }
+	"triton1" : {
+		"description" : "No special combat ability."
+	},
+	"triton2" : {
+		"description" : "No special combat ability."
+	},
+	"undine1" : {
+		"description" : "Shooter."
+	},
+	"undine2" : {
+		"description" : "Shooter."
+	},
+	"octo1" : {
+		"description" : "Luck has a minimum of +1 when luck is available. Protects the hero’s army from whirlpool losses.\n\nCasts Advanced Fortune twice per battle, lasting 6 turns."
+	},
+	"octo2" : {
+		"description" : "Luck has a minimum of +1 when luck is available. Protects the hero’s army from whirlpool losses.\n\nCasts Advanced Fortune three times per battle, lasting 6 turns.\n\nSeduce: 20% chance after an attack to control a susceptible enemy stack until it is attacked or for 2 turns, whichever comes first. Undead, non-living and mind-immune targets are excluded."
+	},
+	"crab1" : {
+		"description" : "No special combat ability."
+	},
+	"crab2" : {
+		"description" : "One additional attack."
+	},
+	"crab3" : {
+		"description" : "No special combat ability."
+	},
+	"havYachtswoman" : {
+		"description" : "Commander. Develops separately from regular troops; requires the commander module.\n\nShooter.\n\n5% magic resistance.\n\nOne cast of Expert Bless per battle; base enchantment duration 1 turn."
+	},
+	"havVodoley" : {
+		"description" : "Commander. Develops separately from regular troops; requires the commander module.\n\nShooter.\n\nIgnores 30% of the target’s Defence.\n\nEnemies cannot retaliate against its attacks.\n\nTakes 30% less melee damage."
+	},
+	"siren1" : {
+		"description" : "Flies over battlefield obstacles."
+	},
+	"siren2" : {
+		"description" : "Flies over battlefield obstacles.\n\nFour casts of Advanced Bloodlust per battle, lasting 3 turns."
+	},
+	"lizard1" : {
+		"description" : "Immune to Water Magic, with 100% reduction of water spell damage."
+	},
+	"lizard2" : {
+		"description" : "Immune to Water Magic, with 100% reduction of water spell damage.\n\n30% chance to cast Frost Ring after an attack. Its area effect can hit other troops."
+	},
+	"seabishop1" : {
+		"description" : "Shooter.\n\nTeleports when moving in combat."
+	},
+	"seabishop2" : {
+		"description" : "Shooter.\n\nTeleports when moving in combat."
+	},
+	"leviathan1" : {
+		"description" : "Dragon nature. Can be targeted by Slayer. Does not fly."
+	},
+	"leviathan2" : {
+		"description" : "Dragon nature. Can be targeted by Slayer. Does not fly.\n\nIgnores 20% of the target’s Defence.\n\nSea Wrath: before attacks, casts a cumulative +5% Attack and Defence buff on eligible friendly upgraded leviathans in the target area. Lasts until the end of combat."
+	}
 }

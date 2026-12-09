@@ -1,54 +1,54 @@
 {
-  "maridis": {
-    "class": "admiral",
-    "texts": {
-      "name": "Maridis",
-      "biography": "Maridis, one of Hydron’s four pupils and a founder of his library, has mastered the art of restoring mana. His greatest wish is to find the magical key to unlimited mana, created by Leviathan and called the Pearl of the Ocean. He learned of its existence from his teacher and has pursued it ever since. If he succeeds, his mana will never run out.",
-      "specialty": {
-        "tooltip": "Bonus to Mysticism",
-        "description": "{Mysticism}\n\nReceives a 5% per level bonus to the Mysticism skill effect.",
-        "name": "Mysticism"
-      }
-    },
-    "images": {
-      "specialtySmall": "haven-original/heroes/maridis/spec-small.png",
-      "specialtyLarge": "haven-original/heroes/maridis/spec-large.png",
-      "large": "haven-original/heroes/maridis/portrait-large.png",
-      "small": "haven-original/heroes/maridis/portrait-small.png"
-    },
-    "spellbook": [
-      "bless"
-    ],
-    "army": [
-      {
-        "creature": "triton1",
-        "max": 30,
-        "min": 20
-      },
-      {
-        "creature": "crab1",
-        "max": 10,
-        "min": 5
-      },
-      {
-        "creature": "undine1",
-        "max": 4,
-        "min": 3
-      }
-    ],
-    "skills": [
-      {
-        "level": "basic",
-        "skill": "mysticism"
-      },
-      {
-        "level": "basic",
-        "skill": "waterMagic"
-      }
-    ],
-    "specialty": {
-      "secondary": "mysticism",
-      "stepSize": 5
-    }
-  }
+	"maridis" : {
+		"class" : "admiral",
+		"texts" : {
+			"name" : "Maridis",
+			"biography" : "Maridis, one of Hydron’s four pupils and a founder of his library, has mastered the art of restoring mana. His greatest wish is to find the magical key to unlimited mana, created by Leviathan and called the Pearl of the Ocean. He learned of its existence from his teacher and has pursued it ever since. If he succeeds, his mana will never run out.",
+			"specialty" : {
+				"tooltip" : "Bonus to Mysticism",
+				"description" : "{Mysticism}\n\nReceives a 5% per level bonus to the Mysticism skill effect.",
+				"name" : "Mysticism"
+			}
+		},
+		"images" : {
+			"specialtySmall" : "haven-original/heroes/maridis/spec-small.png",
+			"specialtyLarge" : "haven-original/heroes/maridis/spec-large.png",
+			"large" : "haven-original/heroes/maridis/portrait-large.png",
+			"small" : "haven-original/heroes/maridis/portrait-small.png"
+		},
+		"spellbook" : [
+			"bless"
+		],
+		"army" : [
+			{
+				"creature" : "triton1",
+				"max" : 30,
+				"min" : 20
+			},
+			{
+				"creature" : "crab1",
+				"max" : 10,
+				"min" : 5
+			},
+			{
+				"creature" : "undine1",
+				"max" : 4,
+				"min" : 3
+			}
+		],
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "mysticism"
+			},
+			{
+				"level" : "basic",
+				"skill" : "waterMagic"
+			}
+		],
+		"specialty" : {
+			"secondary" : "mysticism",
+			"stepSize" : 5
+		}
+	}
 }

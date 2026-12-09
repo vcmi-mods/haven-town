@@ -1,32 +1,32 @@
 {
-  "haven-town.vovan:azul": {
-    "specialty": {
-      "spellScalingVal": 20
-    },
-    "texts": {
-      "specialty": {
-        "description": "{Frost Ring}\n\nCasts Frost Ring with damage increased by 20% for every n hero levels (n is the target creature level)."
-      }
-    }
-  },
-  "haven-town.vovan:aurora": {
-    "specialty": {
-      "spellScalingVal": 20
-    },
-    "texts": {
-      "specialty": {
-        "description": "{Ice Bolt}\n\nCasts Ice Bolt with damage increased by 20% for every n hero levels (n is the target creature level)."
-      }
-    }
-  },
-  "haven-town.vovan:sabrin": {
-    "specialty": {
-      "spellScalingVal": 20
-    },
-    "texts": {
-      "specialty": {
-        "description": "{Lightning Bolt}\n\nCasts Lightning Bolt with damage increased by 20% for every n hero levels (n is the target creature level)."
-      }
-    }
-  }
+	"haven-town.vovan:azul" : {
+		"specialty" : {
+			"spellScalingVal" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "{Frost Ring}\n\nCasts Frost Ring with damage increased by 20% for every n hero levels (n is the target creature level)."
+			}
+		}
+	},
+	"haven-town.vovan:aurora" : {
+		"specialty" : {
+			"spellScalingVal" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "{Ice Bolt}\n\nCasts Ice Bolt with damage increased by 20% for every n hero levels (n is the target creature level)."
+			}
+		}
+	},
+	"haven-town.vovan:sabrin" : {
+		"specialty" : {
+			"spellScalingVal" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "{Lightning Bolt}\n\nCasts Lightning Bolt with damage increased by 20% for every n hero levels (n is the target creature level)."
+			}
+		}
+	}
 }

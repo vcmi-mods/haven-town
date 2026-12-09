@@ -1,79 +1,79 @@
 {
-  "smokeShell": {
-    "type": "ability",
-    "name": "Precise Marking",
-    "school": {
-      "air": false,
-      "earth": false,
-      "fire": false,
-      "water": false
-    },
-    "targetType": "CREATURE",
-    "level": 1,
-    "power": 10,
-    "defaultGainChance": 0,
-    "gainChance": {},
-    "animation": {
-      "affect": [
-        "haven/spells/mark"
-      ]
-    },
-    "flags": {
-      "negative": true,
-      "nonMagical": true
-    },
-    "counters": {
-      "spell.airShield": true
-    },
-    "targetCondition": {},
-    "sounds": {
-      "cast": "HHAGSHOT"
-    },
-    "graphics": {
-      "iconEffect": "haven/spells/havspell3"
-    },
-    "levels": {
-      "base": {
-        "range": "0",
-        "power": 10,
-        "targetModifier": {
-          "smart": true
-        },
-        "battleEffects": {
-          "timed": {
-            "type": "core:timed",
-            "bonus": {
-              "primarySkill": {
-                "type": "GENERAL_DAMAGE_REDUCTION",
-                "val": -50,
-                "subtype": "damageTypeRanged",
-                "duration": [
-                  "N_TURNS"
-                ],
-                "turns": 3
-              }
-            }
-          }
-        },
-        "description": "Target takes 50% more ranged damage for 3 turns. Counters Air Shield."
-      },
-      "none": {
-        "cost": 0
-      },
-      "basic": {
-        "cost": 0
-      },
-      "advanced": {
-        "cost": 0
-      },
-      "expert": {
-        "cost": 0
-      }
-    }
-  },
-  "core:airShield": {
-    "counters": {
-      "spell.smokeShell": true
-    }
-  }
+	"smokeShell" : {
+		"type" : "ability",
+		"name" : "Precise Marking",
+		"school" : {
+			"air" : false,
+			"earth" : false,
+			"fire" : false,
+			"water" : false
+		},
+		"targetType" : "CREATURE",
+		"level" : 1,
+		"power" : 10,
+		"defaultGainChance" : 0,
+		"gainChance" : {},
+		"animation" : {
+			"affect" : [
+				"haven/spells/mark"
+			]
+		},
+		"flags" : {
+			"negative" : true,
+			"nonMagical" : true
+		},
+		"counters" : {
+			"spell.airShield" : true
+		},
+		"targetCondition" : {},
+		"sounds" : {
+			"cast" : "HHAGSHOT"
+		},
+		"graphics" : {
+			"iconEffect" : "haven/spells/havspell3"
+		},
+		"levels" : {
+			"base" : {
+				"range" : "0",
+				"power" : 10,
+				"targetModifier" : {
+					"smart" : true
+				},
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"primarySkill" : {
+								"type" : "GENERAL_DAMAGE_REDUCTION",
+								"val" : -50,
+								"subtype" : "damageTypeRanged",
+								"duration" : [
+									"N_TURNS"
+								],
+								"turns" : 3
+							}
+						}
+					}
+				},
+				"description" : "Target takes 50% more ranged damage for 3 turns. Counters Air Shield."
+			},
+			"none" : {
+				"cost" : 0
+			},
+			"basic" : {
+				"cost" : 0
+			},
+			"advanced" : {
+				"cost" : 0
+			},
+			"expert" : {
+				"cost" : 0
+			}
+		}
+	},
+	"core:airShield" : {
+		"counters" : {
+			"spell.smokeShell" : true
+		}
+	}
 }

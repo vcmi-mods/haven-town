@@ -1,31 +1,59 @@
 {
-  "name": "Haven – Legacy Collection",
-  "description": "Choose exactly one edition. Modern is enabled on first activation. Older editions are optional replacements.",
-  "author": "Ganymed, Necronix, Deo, acidchalk, Ben Yan, Vovan16.98; see edition credits",
-  "version": "1.58.0",
-  "modType": "Town",
-  "compatibility": {
-    "min": "1.8.0"
-  },
-  "conflicts": [
-    "haven-old",
-    "haven-vovan",
-    "haven-original"
-  ],
-  "polish": {
-    "name": "Haven – Kolekcja historyczna",
-    "description": "Wybierz jedną edycję. Modern jest domyślnie aktywny; starsze edycje zastępują Modern."
-  },
-  "changelog": {
-    "1.58.0": [
-      "Four mutually exclusive historical editions: Modern (default), Classic, Legacy and Vovan.",
-      "VCMI 1.8 compatibility, lossless BMP-to-PNG migration, historical asset restoration.",
-      "Optional HotA Balance compatibility and integrated rank tables (active only when the engine Stack Experience module is enabled).",
-      "Creature encyclopedia and corrected ability descriptions; approved hero, town and creature balance changes.",
-      "English source localization for Vovan; original Russian texts in separate translation JSON."
-    ]
-  },
-  "scripts": [
-    "config/havenRankFear.json"
-  ]
+	"name" : "Haven – Legacy Collection",
+	"description" : "Choose exactly one edition. Modern is enabled on first activation. Older editions are optional replacements.",
+	"author" : "Ganymed, Necronix, Deo, acidchalk, Ben Yan, Vovan16.98; see edition credits",
+	"version" : "1.58.0",
+	"modType" : "Town",
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"conflicts" : [
+		"haven-old",
+		"haven-vovan",
+		"haven-original"
+	],
+	"polish" : {
+		"name" : "Haven – Kolekcja historyczna",
+		"description" : "Wybierz jedną edycję. Modern jest domyślnie aktywny; starsze edycje zastępują Modern.",
+		"translations" : [
+			"translation/polish.json"
+		]
+	},
+	"changelog" : {
+		"1.58.0" : [
+			"Four mutually exclusive historical editions: Modern (default), Classic, Legacy and Vovan.",
+			"VCMI 1.8 compatibility, lossless BMP-to-PNG migration, historical asset restoration.",
+			"Optional HotA Balance compatibility and integrated rank tables (active only when the engine Stack Experience module is enabled).",
+			"Creature encyclopedia and corrected ability descriptions; approved hero, town and creature balance changes.",
+			"English source localization for Vovan; original Russian texts in separate translation JSON."
+		]
+	},
+	"scripts" : [
+		"config/havenRankFear.json"
+	],
+	"chinese" : {
+		"translations" : [
+			"translation/chinese.json"
+		]
+	},
+	"czech" : {
+		"translations" : [
+			"translation/czech.json"
+		]
+	},
+	"french" : {
+		"translations" : [
+			"translation/french.json"
+		]
+	},
+	"german" : {
+		"translations" : [
+			"translation/german.json"
+		]
+	},
+	"russian" : {
+		"translations" : [
+			"translation/russian.json"
+		]
+	}
 }

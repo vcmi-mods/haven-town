@@ -1,26 +1,26 @@
 {
-	"haven-old": {
-		"alignment": "evil",
-		"creatureBackground": {
-			"120px": "haven/creature-bg-120px",
-			"130px": "haven/creature-bg-130px"
+	"haven-old" : {
+		"alignment" : "evil",
+		"creatureBackground" : {
+			"120px" : "haven/creature-bg-120px",
+			"130px" : "haven/creature-bg-130px"
 		},
-		"name": "Haven",
-		"nativeTerrain": [
+		"name" : "Haven",
+		"nativeTerrain" : [
 			"swamp"
 		],
-		"boat": "boatHaven-old",
-		"town": {
-			"musicTheme": [
+		"boat" : "boatHaven-old",
+		"town" : {
+			"musicTheme" : [
 				"music/haven/theme"
 			],
-			"defaultTavern": 5,
-			"tavernVideo": "TAVERN.BIK",
-			"guildBackground": "TPMAGE.bmp",
-			"townBackground": "haven/town-screen/background",
-			"guildWindow": "haven/town-screen/mage-guild",
-			"hallBackground": "TPTHBKTW",
-			"hallSlots": [
+			"defaultTavern" : 5,
+			"tavernVideo" : "TAVERN.BIK",
+			"guildBackground" : "TPMAGE.bmp",
+			"townBackground" : "haven/town-screen/background",
+			"guildWindow" : "haven/town-screen/mage-guild",
+			"hallBackground" : "TPTHBKTW",
+			"hallSlots" : [
 				[
 					[
 						"villageHall",
@@ -104,7 +104,7 @@
 					]
 				]
 			],
-			"creatures": [
+			"creatures" : [
 				[
 					"triton1",
 					"triton2"
@@ -134,39 +134,39 @@
 					"leviathan2"
 				]
 			],
-			"moatAbility": "castleMoat",
-			"horde": [
+			"moatAbility" : "castleMoat",
+			"horde" : [
 				2,
 				3
 			],
-			"mageGuild": 5,
-			"primaryResource": "crystal",
-			"buildingsIcons": "haven/town-hall.def",
-			"icons": {
-				"village": {
-					"normal": {
-						"small": "haven/icons/hall-small.png",
-						"large": "haven/icons/hall-big.png"
+			"mageGuild" : 5,
+			"primaryResource" : "crystal",
+			"buildingsIcons" : "haven/town-hall.def",
+			"icons" : {
+				"village" : {
+					"normal" : {
+						"small" : "haven/icons/hall-small.png",
+						"large" : "haven/icons/hall-big.png"
 					},
-					"built": {
-						"small": "haven/icons/hall-builded-small.png",
-						"large": "haven/icons/hall-builded-big.png"
+					"built" : {
+						"small" : "haven/icons/hall-builded-small.png",
+						"large" : "haven/icons/hall-builded-big.png"
 					}
 				},
-				"fort": {
-					"normal": {
-						"small": "haven/icons/fort-small.png",
-						"large": "haven/icons/fort-big.png"
+				"fort" : {
+					"normal" : {
+						"small" : "haven/icons/fort-small.png",
+						"large" : "haven/icons/fort-big.png"
 					},
-					"built": {
-						"small": "haven/icons/fort-builded-small.png",
-						"large": "haven/icons/fort-builded-big.png"
+					"built" : {
+						"small" : "haven/icons/fort-builded-small.png",
+						"large" : "haven/icons/fort-builded-big.png"
 					}
 				}
 			},
-			"mapObject": {
-				"filters": {
-					"castle": [
+			"mapObject" : {
+				"filters" : {
+					"castle" : [
 						"allOf",
 						[
 							"castle"
@@ -178,7 +178,7 @@
 							]
 						]
 					],
-					"citadel": [
+					"citadel" : [
 						"allOf",
 						[
 							"citadel"
@@ -190,7 +190,7 @@
 							]
 						]
 					],
-					"fort": [
+					"fort" : [
 						"allOf",
 						[
 							"fort"
@@ -203,25 +203,25 @@
 						]
 					]
 				},
-				"templates": {
-					"capitol": {
-						"animation": "haven/adventure-map/town-capitol.def"
+				"templates" : {
+					"capitol" : {
+						"animation" : "haven/adventure-map/town-capitol.def"
 					},
-					"castle": {
-						"animation": "haven/adventure-map/town-castle.def"
+					"castle" : {
+						"animation" : "haven/adventure-map/town-castle.def"
 					},
-					"citadel": {
-						"animation": "haven/adventure-map/town-citadel.def"
+					"citadel" : {
+						"animation" : "haven/adventure-map/town-citadel.def"
 					},
-					"fort": {
-						"animation": "haven/adventure-map/town-citadel.def"
+					"fort" : {
+						"animation" : "haven/adventure-map/town-citadel.def"
 					},
-					"village": {
-						"animation": "haven/adventure-map/town-village.def"
+					"village" : {
+						"animation" : "haven/adventure-map/town-village.def"
 					}
 				}
 			},
-			"names": [
+			"names" : [
 				"Aquaron",
 				"Illiadia",
 				"Atlantia",
@@ -239,27 +239,27 @@
 				"Quadron",
 				"Escathorum"
 			],
-			"tavern": {
-				"knight": 4,
-				"cleric": 4,
-				"ranger": 4,
-				"druid": 4,
-				"alchemist": 4,
-				"wizard": 4,
-				"demoniac": 4,
-				"heretic": 4,
-				"deathknight": 4,
-				"necromancer": 4,
-				"warlock": 4,
-				"overlord": 4,
-				"barbarian": 4,
-				"battlemage": 4,
-				"beastmaster": 4,
-				"witch": 4,
-				"planeswalker": 4,
-				"elementalist": 4,
-				"manowar": 5,
-				"admiral": 5
+			"tavern" : {
+				"knight" : 4,
+				"cleric" : 4,
+				"ranger" : 4,
+				"druid" : 4,
+				"alchemist" : 4,
+				"wizard" : 4,
+				"demoniac" : 4,
+				"heretic" : 4,
+				"deathknight" : 4,
+				"necromancer" : 4,
+				"warlock" : 4,
+				"overlord" : 4,
+				"barbarian" : 4,
+				"battlemage" : 4,
+				"beastmaster" : 4,
+				"witch" : 4,
+				"planeswalker" : 4,
+				"elementalist" : 4,
+				"manowar" : 5,
+				"admiral" : 5
 			}
 		}
 	}

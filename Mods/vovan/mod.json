@@ -1,110 +1,110 @@
 {
-  "name": "Vovan 1.1",
-  "description": "Haven Town (original)",
-  "author": "Vovan16.98, Ganymed, Necronix, Deo. VCMI port acidchalk.",
-  "contact": "",
-  "version": "1.1",
-  "modType": "Town",
-  "changelog": {
-    "1.1": [
-      "VCMI 1.8 JSON migration: Updated bonus value types: INDEPENDENT_MAX -> AT_LEAST.",
-      "Migrated Omega's Offence specialty to a targeted melee damage bonus."
-    ],
-    "1.0": [
-      "Initial release"
-    ]
-  },
-  "factions": [
-    "config/haven-original/town/buildings.json",
-    "config/haven-original/town/faction.json",
-    "config/haven-original/town/siege.json",
-    "config/haven-original/town/spells.json",
-    "config/haven-original/town/structures.json",
-    "config/haven-original/town/puzzle.json"
-  ],
-  "creatures": [
-    "config/haven-original/creatures/triton1.json",
-    "config/haven-original/creatures/triton2.json",
-    "config/haven-original/creatures/undine1.json",
-    "config/haven-original/creatures/undine2.json",
-    "config/haven-original/creatures/octo1.json",
-    "config/haven-original/creatures/octo2.json",
-    "config/haven-original/creatures/crab1.json",
-    "config/haven-original/creatures/crab2.json",
-    "config/haven-original/creatures/crab3.json",
-    "config/haven-original/creatures/yachtswoman.json",
-    "config/haven-original/creatures/vodoley.json",
-    "config/haven-original/creatures/siren1.json",
-    "config/haven-original/creatures/siren2.json",
-    "config/haven-original/creatures/lizard1.json",
-    "config/haven-original/creatures/lizard2.json",
-    "config/haven-original/creatures/seabishop1.json",
-    "config/haven-original/creatures/seabishop2.json",
-    "config/haven-original/creatures/leviathan1.json",
-    "config/haven-original/creatures/leviathan2.json",
-    "config/haven-original/creatures/wiki.json",
-    "config/stackExperience.json"
-  ],
-  "heroClasses": [
-    "config/haven-original/heroes/manowar.json",
-    "config/haven-original/heroes/manowarf.json",
-    "config/haven-original/heroes/admiral.json",
-    "config/haven-original/heroes/admiralf.json"
-  ],
-  "heroes": [
-    "config/haven-original/heroes/sargas.json",
-    "config/haven-original/heroes/alligat.json",
-    "config/haven-original/heroes/klastrus.json",
-    "config/haven-original/heroes/undine.json",
-    "config/haven-original/heroes/omega.json",
-    "config/haven-original/heroes/gallas.json",
-    "config/haven-original/heroes/raven.json",
-    "config/haven-original/heroes/illyanis.json",
-    "config/haven-original/heroes/azul.json",
-    "config/haven-original/heroes/aquaron.json",
-    "config/haven-original/heroes/maridis.json",
-    "config/haven-original/heroes/marin.json",
-    "config/haven-original/heroes/aurora.json",
-    "config/haven-original/heroes/stella.json",
-    "config/haven-original/heroes/sabrin.json",
-    "config/haven-original/heroes/midia.json"
-  ],
-  "objects": [
-    "config/haven-original/dwellings",
-    "config/haven-original/boats"
-  ],
-  "spells": [
-    "config/haven-original/spells/mermaidSeduce.json",
-    "config/haven-original/spells/seaWrath.json",
-    "config/haven-original/spells/moat.json"
-  ],
-  "compatibility": {
-    "min": "1.8.0"
-  },
-  "keepDisabled": true,
-  "conflicts": [
-    "haven-town.modern",
-    "haven-town.classic",
-    "haven-town.legacy"
-  ],
-  "english": {
-    "name": "Vovan 1.1",
-    "description": "Historical Haven edition by Vovan16.98."
-  },
-  "polish": {
-    "translations": [
-      "translation/wiki-polish.json",
-      "translation/stackExperience-polish.json"
-    ],
-    "name": "Vovan 1.1",
-    "description": "Historyczna edycja Haven autorstwa Vovan16.98."
-  },
-  "language": "english",
-  "russian": {
-    "name": "Vovan 1.1",
-    "description": "Историческая версия Гавани от Vovan16.98.",
-    "translations": [
-      "translation/russian.json"
-    ]
-  }
+	"name" : "Vovan 1.1",
+	"description" : "Haven Town (original)",
+	"author" : "Vovan16.98, Ganymed, Necronix, Deo. VCMI port acidchalk.",
+	"contact" : "",
+	"version" : "1.1",
+	"modType" : "Town",
+	"changelog" : {
+		"1.1" : [
+			"VCMI 1.8 JSON migration: Updated bonus value types: INDEPENDENT_MAX -> AT_LEAST.",
+			"Migrated Omega's Offence specialty to a targeted melee damage bonus."
+		],
+		"1.0" : [
+			"Initial release"
+		]
+	},
+	"factions" : [
+		"config/haven-original/town/buildings.json",
+		"config/haven-original/town/faction.json",
+		"config/haven-original/town/siege.json",
+		"config/haven-original/town/spells.json",
+		"config/haven-original/town/structures.json",
+		"config/haven-original/town/puzzle.json"
+	],
+	"creatures" : [
+		"config/haven-original/creatures/triton1.json",
+		"config/haven-original/creatures/triton2.json",
+		"config/haven-original/creatures/undine1.json",
+		"config/haven-original/creatures/undine2.json",
+		"config/haven-original/creatures/octo1.json",
+		"config/haven-original/creatures/octo2.json",
+		"config/haven-original/creatures/crab1.json",
+		"config/haven-original/creatures/crab2.json",
+		"config/haven-original/creatures/crab3.json",
+		"config/haven-original/creatures/yachtswoman.json",
+		"config/haven-original/creatures/vodoley.json",
+		"config/haven-original/creatures/siren1.json",
+		"config/haven-original/creatures/siren2.json",
+		"config/haven-original/creatures/lizard1.json",
+		"config/haven-original/creatures/lizard2.json",
+		"config/haven-original/creatures/seabishop1.json",
+		"config/haven-original/creatures/seabishop2.json",
+		"config/haven-original/creatures/leviathan1.json",
+		"config/haven-original/creatures/leviathan2.json",
+		"config/haven-original/creatures/wiki.json",
+		"config/stackExperience.json"
+	],
+	"heroClasses" : [
+		"config/haven-original/heroes/manowar.json",
+		"config/haven-original/heroes/manowarf.json",
+		"config/haven-original/heroes/admiral.json",
+		"config/haven-original/heroes/admiralf.json"
+	],
+	"heroes" : [
+		"config/haven-original/heroes/sargas.json",
+		"config/haven-original/heroes/alligat.json",
+		"config/haven-original/heroes/klastrus.json",
+		"config/haven-original/heroes/undine.json",
+		"config/haven-original/heroes/omega.json",
+		"config/haven-original/heroes/gallas.json",
+		"config/haven-original/heroes/raven.json",
+		"config/haven-original/heroes/illyanis.json",
+		"config/haven-original/heroes/azul.json",
+		"config/haven-original/heroes/aquaron.json",
+		"config/haven-original/heroes/maridis.json",
+		"config/haven-original/heroes/marin.json",
+		"config/haven-original/heroes/aurora.json",
+		"config/haven-original/heroes/stella.json",
+		"config/haven-original/heroes/sabrin.json",
+		"config/haven-original/heroes/midia.json"
+	],
+	"objects" : [
+		"config/haven-original/dwellings",
+		"config/haven-original/boats"
+	],
+	"spells" : [
+		"config/haven-original/spells/mermaidSeduce.json",
+		"config/haven-original/spells/seaWrath.json",
+		"config/haven-original/spells/moat.json"
+	],
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"keepDisabled" : true,
+	"conflicts" : [
+		"haven-town.modern",
+		"haven-town.classic",
+		"haven-town.legacy"
+	],
+	"english" : {
+		"name" : "Vovan 1.1",
+		"description" : "Historical Haven edition by Vovan16.98."
+	},
+	"polish" : {
+		"translations" : [
+			"translation/wiki-polish.json",
+			"translation/stackExperience-polish.json"
+		],
+		"name" : "Vovan 1.1",
+		"description" : "Historyczna edycja Haven autorstwa Vovan16.98."
+	},
+	"language" : "english",
+	"russian" : {
+		"name" : "Vovan 1.1",
+		"description" : "Историческая версия Гавани от Vovan16.98.",
+		"translations" : [
+			"translation/russian.json"
+		]
+	}
 }

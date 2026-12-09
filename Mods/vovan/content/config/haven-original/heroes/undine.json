@@ -1,51 +1,51 @@
 {
-  "undine": {
-    "class": "manowarf",
-    "female": true,
-    "texts": {
-      "name": "The Charming Undine",
-      "biography": "The Charming Undine is one of Gallas’s finest pupils. She mastered not only archery but also the art of military command. Her authority among the other Undines became unquestioned, and they always display excellent morale under her command. Her sharp mind and natural cunning made her an indispensable scout. Illyanis did not need to look far for someone to fill that role in her Continental Campaign.",
-      "specialty": {
-        "tooltip": "Creature Bonus: Undines",
-        "name": "Undines",
-        "description": "{Undines}\n\nIncreases the Speed of Undines and their upgrades by 1. Their Attack and Defence receive the native creature specialty bonus, scaling with the hero’s level relative to the creature’s tier."
-      }
-    },
-    "images": {
-      "specialtySmall": "haven-original/heroes/undine/spec-small.png",
-      "specialtyLarge": "haven-original/heroes/undine/spec-large.png",
-      "large": "haven-original/heroes/undine/portrait-large.png",
-      "small": "haven-original/heroes/undine/portrait-small.png"
-    },
-    "army": [
-      {
-        "creature": "triton1",
-        "max": 30,
-        "min": 20
-      },
-      {
-        "creature": "crab1",
-        "max": 10,
-        "min": 5
-      },
-      {
-        "creature": "crab1",
-        "max": 4,
-        "min": 3
-      }
-    ],
-    "skills": [
-      {
-        "level": "basic",
-        "skill": "leadership"
-      },
-      {
-        "level": "basic",
-        "skill": "intelligence"
-      }
-    ],
-    "specialty": {
-      "creature": "undine1"
-    }
-  }
+	"undine" : {
+		"class" : "manowarf",
+		"female" : true,
+		"texts" : {
+			"name" : "The Charming Undine",
+			"biography" : "The Charming Undine is one of Gallas’s finest pupils. She mastered not only archery but also the art of military command. Her authority among the other Undines became unquestioned, and they always display excellent morale under her command. Her sharp mind and natural cunning made her an indispensable scout. Illyanis did not need to look far for someone to fill that role in her Continental Campaign.",
+			"specialty" : {
+				"tooltip" : "Creature Bonus: Undines",
+				"name" : "Undines",
+				"description" : "{Undines}\n\nIncreases the Speed of Undines and their upgrades by 1. Their Attack and Defence receive the native creature specialty bonus, scaling with the hero’s level relative to the creature’s tier."
+			}
+		},
+		"images" : {
+			"specialtySmall" : "haven-original/heroes/undine/spec-small.png",
+			"specialtyLarge" : "haven-original/heroes/undine/spec-large.png",
+			"large" : "haven-original/heroes/undine/portrait-large.png",
+			"small" : "haven-original/heroes/undine/portrait-small.png"
+		},
+		"army" : [
+			{
+				"creature" : "triton1",
+				"max" : 30,
+				"min" : 20
+			},
+			{
+				"creature" : "crab1",
+				"max" : 10,
+				"min" : 5
+			},
+			{
+				"creature" : "crab1",
+				"max" : 4,
+				"min" : 3
+			}
+		],
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "leadership"
+			},
+			{
+				"level" : "basic",
+				"skill" : "intelligence"
+			}
+		],
+		"specialty" : {
+			"creature" : "undine1"
+		}
+	}
 }

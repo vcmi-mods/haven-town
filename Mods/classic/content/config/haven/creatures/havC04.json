@@ -1,53 +1,53 @@
 {
-	"havC04": {
-		"name": {
-			"plural": "Deep Ones",
-			"singular": "Deep One"
+	"havC04" : {
+		"name" : {
+			"plural" : "Deep Ones",
+			"singular" : "Deep One"
 		},
-		"advMapAmount": {
-			"max": 25,
-			"min": 16
+		"advMapAmount" : {
+			"max" : 25,
+			"min" : 16
 		},
-		"faction": "haven",
-		"aiValue": 220,
-		"attack": 8,
-		"cost": {
-			"gold": 160
+		"faction" : "haven",
+		"aiValue" : 220,
+		"attack" : 8,
+		"cost" : {
+			"gold" : 160
 		},
-		"damage": {
-			"max": 4,
-			"min": 3
+		"damage" : {
+			"max" : 4,
+			"min" : 3
 		},
-		"defense": 6,
-		"fightValue": 226,
-		"graphics": {
-			"animation": "haven/battle/Hav04.def",
-			"animationTime": {
-				"attack": 1,
-				"idle": 10,
-				"walk": 1
+		"defense" : 6,
+		"fightValue" : 226,
+		"graphics" : {
+			"animation" : "haven/battle/Hav04.def",
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
 			},
-			"map": "haven/map/AVWHAV04.def",
-			"iconSmall": "haven/iconsSmall/Port4S.png",
-			"iconLarge": "haven/iconsBig/port4.png",
-			"timeBetweenFidgets": 1
+			"map" : "haven/map/AVWHAV04.def",
+			"iconSmall" : "haven/iconsSmall/Port4S.png",
+			"iconLarge" : "haven/iconsBig/port4.png",
+			"timeBetweenFidgets" : 1
 		},
-		"growth": 8,
-		"hitPoints": 14,
-		"level": 2,
-		"abilities": {
-			"extraRetaliation": {
-				"type": "ADDITIONAL_RETALIATION",
-				"val": 1
+		"growth" : 8,
+		"hitPoints" : 14,
+		"level" : 2,
+		"abilities" : {
+			"extraRetaliation" : {
+				"type" : "ADDITIONAL_RETALIATION",
+				"val" : 1
 			}
 		},
-		"sound": {
-			"attack": "PLIZATTK.wav",
-			"defend": "PLIZDFND.wav",
-			"killed": "TROGKILL.wav",
-			"move": "PLIZMOVE.wav",
-			"wince": "BASLWNCE.wav"
+		"sound" : {
+			"attack" : "PLIZATTK.wav",
+			"defend" : "PLIZDFND.wav",
+			"killed" : "TROGKILL.wav",
+			"move" : "PLIZMOVE.wav",
+			"wince" : "BASLWNCE.wav"
 		},
-		"speed": 6
+		"speed" : 6
 	}
 }

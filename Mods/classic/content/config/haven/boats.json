@@ -1,10 +1,10 @@
 {
-	"core:boat": {
-		"types": {
-			"boatHaven": {
-				"actualAnimation": "haven/boats/AB04_.def",
-				"overlayAnimation": "ABM01_.def",
-				"flagAnimations": [
+	"core:boat" : {
+		"types" : {
+			"boatHaven" : {
+				"actualAnimation" : "haven/boats/AB04_.def",
+				"overlayAnimation" : "ABM01_.def",
+				"flagAnimations" : [
 					"ABF01L",
 					"ABF01G",
 					"ABF01R",
@@ -14,14 +14,14 @@
 					"ABF01W",
 					"ABF01K"
 				],
-				"templates": {
-					"default": {
-						"animation": "haven/boats/AVXBOAT4",
-						"mask": [
+				"templates" : {
+					"default" : {
+						"animation" : "haven/boats/AVXBOAT4",
+						"mask" : [
 							"VVV",
 							"VAV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					}

@@ -1,19 +1,19 @@
 {
-	"chestHaven01": {
-		"name": "Pirate Treasure",
-		"handler": "configurable",
-		"types": {
-			"seaBarrel": {
-				"name": "Pirate Treasure",
-				"rmg": {
-					"value": 800,
-					"rarity": 100
+	"chestHaven01" : {
+		"name" : "Pirate Treasure",
+		"handler" : "configurable",
+		"types" : {
+			"seaBarrel" : {
+				"name" : "Pirate Treasure",
+				"rmg" : {
+					"value" : 800,
+					"rarity" : 100
 				},
-				"sounds": {
-					"visit": [
+				"sounds" : {
+					"visit" : [
 						"GENIE"
 					],
-					"removal": [
+					"removal" : [
 						"PICKUP01",
 						"PICKUP02",
 						"PICKUP03",
@@ -23,58 +23,58 @@
 						"PICKUP07"
 					]
 				},
-				"blockedVisitable": true,
-				"rewards": [
+				"blockedVisitable" : true,
+				"rewards" : [
 					{
-						"appearChance": {
-							"max": 20
+						"appearChance" : {
+							"max" : 20
 						},
-						"message": "{Pirate Treasure}\r\n\r\nYou open the chest and find there is nothing in it.",
-						"removeObject": true
+						"message" : "{Pirate Treasure}\r\n\r\nYou open the chest and find there is nothing in it.",
+						"removeObject" : true
 					},
 					{
-						"appearChance": {
-							"min": 20,
-							"max": 30
+						"appearChance" : {
+							"min" : 20,
+							"max" : 30
 						},
-						"message": "{Pirate Treasure}\r\n\r\nYou open the chest and find some treasures which were left by pirates.",
-						"removeObject": true,
-						"artifacts": [
+						"message" : "{Pirate Treasure}\r\n\r\nYou open the chest and find some treasures which were left by pirates.",
+						"removeObject" : true,
+						"artifacts" : [
 							{
-								"class": "MINOR"
+								"class" : "MINOR"
 							}
 						],
-						"resources": {
-							"gold": 1500
+						"resources" : {
+							"gold" : 1500
 						}
 					},
 					{
-						"appearChance": {
-							"min": 30
+						"appearChance" : {
+							"min" : 30
 						},
-						"message": "{Pirate Treasure}\r\n\r\nYou open the chest and find some treasures which were left by pirates.",
-						"removeObject": true,
-						"artifacts": [
+						"message" : "{Pirate Treasure}\r\n\r\nYou open the chest and find some treasures which were left by pirates.",
+						"removeObject" : true,
+						"artifacts" : [
 							{
-								"class": "TREASURE"
+								"class" : "TREASURE"
 							}
 						],
-						"resources": {
-							"gold": 1500
+						"resources" : {
+							"gold" : 1500
 						}
 					}
 				],
-				"visitMode": "unlimited",
-				"selectMode": "selectRandom",
-				"templates": {
-					"AVAbrrlw": {
-						"animation": "haven/adventure-map/chestHaven01.def",
-						"visitableFrom": [
+				"visitMode" : "unlimited",
+				"selectMode" : "selectRandom",
+				"templates" : {
+					"AVAbrrlw" : {
+						"animation" : "haven/adventure-map/chestHaven01.def",
+						"visitableFrom" : [
 							"+++",
 							"+++",
 							"+++"
 						],
-						"mask": [
+						"mask" : [
 							"A"
 						]
 					}

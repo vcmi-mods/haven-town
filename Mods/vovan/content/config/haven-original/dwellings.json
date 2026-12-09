@@ -1,166 +1,166 @@
 {
-  "core:creatureGeneratorCommon": {
-    "types": {
-      "havTritonBarracks": {
-        "name": "Triton Barracks",
-        "creatures": [
-          [
-            "triton1"
-          ]
-        ],
-        "templates": {
-          "default": {
-            "animation": "haven-original/adventure-map/dwel1.def",
-            "mask": [
-              "VVV",
-              "VBV",
-              "BAV"
-            ]
-          }
-        }
-      },
-      "havCrabNest": {
-        "name": "Crab Nest",
-        "creatures": [
-          [
-            "crab1"
-          ]
-        ],
-        "templates": {
-          "default": {
-            "animation": "haven-original/adventure-map/dwel2.def",
-            "mask": [
-              "BBV",
-              "BAV"
-            ]
-          }
-        }
-      },
-      "havSpiderCrabNest": {
-        "name": "Spider Crab Nest",
-        "creatures": [
-          [
-            "crab3"
-          ]
-        ],
-        "templates": {
-          "default": {
-            "animation": "haven-original/adventure-map/dwelling-8.def",
-            "mask": [
-              "VBA"
-            ]
-          }
-        }
-      },
-      "havUndineTower": {
-        "name": "Undine Tower",
-        "creatures": [
-          [
-            "undine1"
-          ]
-        ],
-        "templates": {
-          "default": {
-            "animation": "haven-original/adventure-map/dwel3.def",
-            "mask": [
-              "VVV",
-              "VBV",
-              "VAV"
-            ]
-          }
-        }
-      },
-      "havSirensRoost": {
-        "name": "Sirens Roost",
-        "creatures": [
-          [
-            "siren1"
-          ]
-        ],
-        "templates": {
-          "default": {
-            "animation": "haven-original/adventure-map/dwel4.def",
-            "mask": [
-              "VVV",
-              "VBV",
-              "VAV"
-            ]
-          }
-        }
-      },
-      "havLizardVod": {
-        "name": "Sea Whirlpool",
-        "creatures": [
-          [
-            "lizard1"
-          ]
-        ],
-        "templates": {
-          "default": {
-            "animation": "haven-original/adventure-map/dwel4alt.def",
-            "mask": [
-              "VVV",
-              "VVV",
-              "VBA"
-            ]
-          }
-        }
-      },
-      "havShrineofDepths": {
-        "name": "Shrine of Depths",
-        "creatures": [
-          [
-            "octo1"
-          ]
-        ],
-        "guards": true,
-        "templates": {
-          "default": {
-            "animation": "haven-original/adventure-map/dwel5.def",
-            "mask": [
-              "BBV",
-              "VAV"
-            ]
-          }
-        }
-      },
-      "havHydronAcademy": {
-        "name": "Hydron Academy",
-        "creatures": [
-          [
-            "seabishop1"
-          ]
-        ],
-        "guards": true,
-        "templates": {
-          "default": {
-            "animation": "haven-original/adventure-map/dwel6.def",
-            "mask": [
-              "VVV",
-              "VAB"
-            ]
-          }
-        }
-      },
-      "havLeviathanTemple": {
-        "name": "Leviathan Temple",
-        "creatures": [
-          [
-            "leviathan1"
-          ]
-        ],
-        "guards": true,
-        "templates": {
-          "default": {
-            "animation": "haven-original/adventure-map/dwel7.def",
-            "mask": [
-              "VVV",
-              "BBV",
-              "BAV"
-            ]
-          }
-        }
-      }
-    }
-  }
+	"core:creatureGeneratorCommon" : {
+		"types" : {
+			"havTritonBarracks" : {
+				"name" : "Triton Barracks",
+				"creatures" : [
+					[
+						"triton1"
+					]
+				],
+				"templates" : {
+					"default" : {
+						"animation" : "haven-original/adventure-map/dwel1.def",
+						"mask" : [
+							"VVV",
+							"VBV",
+							"BAV"
+						]
+					}
+				}
+			},
+			"havCrabNest" : {
+				"name" : "Crab Nest",
+				"creatures" : [
+					[
+						"crab1"
+					]
+				],
+				"templates" : {
+					"default" : {
+						"animation" : "haven-original/adventure-map/dwel2.def",
+						"mask" : [
+							"BBV",
+							"BAV"
+						]
+					}
+				}
+			},
+			"havSpiderCrabNest" : {
+				"name" : "Spider Crab Nest",
+				"creatures" : [
+					[
+						"crab3"
+					]
+				],
+				"templates" : {
+					"default" : {
+						"animation" : "haven-original/adventure-map/dwelling-8.def",
+						"mask" : [
+							"VBA"
+						]
+					}
+				}
+			},
+			"havUndineTower" : {
+				"name" : "Undine Tower",
+				"creatures" : [
+					[
+						"undine1"
+					]
+				],
+				"templates" : {
+					"default" : {
+						"animation" : "haven-original/adventure-map/dwel3.def",
+						"mask" : [
+							"VVV",
+							"VBV",
+							"VAV"
+						]
+					}
+				}
+			},
+			"havSirensRoost" : {
+				"name" : "Sirens Roost",
+				"creatures" : [
+					[
+						"siren1"
+					]
+				],
+				"templates" : {
+					"default" : {
+						"animation" : "haven-original/adventure-map/dwel4.def",
+						"mask" : [
+							"VVV",
+							"VBV",
+							"VAV"
+						]
+					}
+				}
+			},
+			"havLizardVod" : {
+				"name" : "Sea Whirlpool",
+				"creatures" : [
+					[
+						"lizard1"
+					]
+				],
+				"templates" : {
+					"default" : {
+						"animation" : "haven-original/adventure-map/dwel4alt.def",
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VBA"
+						]
+					}
+				}
+			},
+			"havShrineofDepths" : {
+				"name" : "Shrine of Depths",
+				"creatures" : [
+					[
+						"octo1"
+					]
+				],
+				"guards" : true,
+				"templates" : {
+					"default" : {
+						"animation" : "haven-original/adventure-map/dwel5.def",
+						"mask" : [
+							"BBV",
+							"VAV"
+						]
+					}
+				}
+			},
+			"havHydronAcademy" : {
+				"name" : "Hydron Academy",
+				"creatures" : [
+					[
+						"seabishop1"
+					]
+				],
+				"guards" : true,
+				"templates" : {
+					"default" : {
+						"animation" : "haven-original/adventure-map/dwel6.def",
+						"mask" : [
+							"VVV",
+							"VAB"
+						]
+					}
+				}
+			},
+			"havLeviathanTemple" : {
+				"name" : "Leviathan Temple",
+				"creatures" : [
+					[
+						"leviathan1"
+					]
+				],
+				"guards" : true,
+				"templates" : {
+					"default" : {
+						"animation" : "haven-original/adventure-map/dwel7.def",
+						"mask" : [
+							"VVV",
+							"BBV",
+							"BAV"
+						]
+					}
+				}
+			}
+		}
+	}
 }

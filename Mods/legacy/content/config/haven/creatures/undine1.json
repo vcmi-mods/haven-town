@@ -1,48 +1,48 @@
 {
-	"undine1": {
-		"name": {
-			"plural": "Undine",
-			"singular": "Undine"
+	"undine1" : {
+		"name" : {
+			"plural" : "Undine",
+			"singular" : "Undine"
 		},
-		"advMapAmount": {
-			"max": 25,
-			"min": 12
+		"advMapAmount" : {
+			"max" : 25,
+			"min" : 12
 		},
-		"faction": "haven-old",
-		"aiValue": 192,
-		"attack": 6,
-		"cost": {
-			"gold": 110
+		"faction" : "haven-old",
+		"aiValue" : 192,
+		"attack" : 6,
+		"cost" : {
+			"gold" : 110
 		},
-		"damage": {
-			"max": 4,
-			"min": 1
+		"damage" : {
+			"max" : 4,
+			"min" : 1
 		},
-		"defense": 4,
-		"fightValue": 196,
-		"graphics": {
-			"animation": "haven/battle/undine1.def",
-			"animationTime": {
-				"attack": 1,
-				"idle": 10,
-				"walk": 1
+		"defense" : 4,
+		"fightValue" : 196,
+		"graphics" : {
+			"animation" : "haven/battle/undine1.def",
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
 			},
-			"map": "haven/map/undine1mini.def",
-			"iconSmall": "haven/iconsSmall/undine1s.png",
-			"iconLarge": "haven/iconsBig/undine1l.png",
-			"timeBetweenFidgets": 1,
-			"missile": {
-				"projectile": "PELFX.DEF",
-				"attackClimaxFrame": 8,
-				"offset": {
-					"upperX": 41,
-					"upperY": -92,
-					"middleX": 58,
-					"middleY": -79,
-					"lowerX": 29,
-					"lowerY": -14
+			"map" : "haven/map/undine1mini.def",
+			"iconSmall" : "haven/iconsSmall/undine1s.png",
+			"iconLarge" : "haven/iconsBig/undine1l.png",
+			"timeBetweenFidgets" : 1,
+			"missile" : {
+				"projectile" : "PELFX.DEF",
+				"attackClimaxFrame" : 8,
+				"offset" : {
+					"upperX" : 41,
+					"upperY" : -92,
+					"middleX" : 58,
+					"middleY" : -79,
+					"lowerX" : 29,
+					"lowerY" : -14
 				},
-				"frameAngles": [
+				"frameAngles" : [
 					90,
 					72,
 					45,
@@ -58,26 +58,26 @@
 				]
 			}
 		},
-		"growth": 6,
-		"horde": 6,
-		"hitPoints": 16,
-		"level": 3,
-		"shots": 16,
-		"upgrades": [
+		"growth" : 6,
+		"horde" : 6,
+		"hitPoints" : 16,
+		"level" : 3,
+		"shots" : 16,
+		"upgrades" : [
 			"undine2"
 		],
-		"sound": {
-			"attack": "PIXIATTK.wav",
-			"defend": "PIXIDFND.wav",
-			"killed": "PIXIKILL.wav",
-			"move": "HCRSMOVE.wav",
-			"shoot": "WELFSHOT.wav",
-			"wince": "PIXIWNCE.wav"
+		"sound" : {
+			"attack" : "PIXIATTK.wav",
+			"defend" : "PIXIDFND.wav",
+			"killed" : "PIXIKILL.wav",
+			"move" : "HCRSMOVE.wav",
+			"shoot" : "WELFSHOT.wav",
+			"wince" : "PIXIWNCE.wav"
 		},
-		"speed": 4,
-		"abilities": {
-			"shooter": {
-				"type": "SHOOTER"
+		"speed" : 4,
+		"abilities" : {
+			"shooter" : {
+				"type" : "SHOOTER"
 			}
 		}
 	}

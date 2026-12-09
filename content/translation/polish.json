@@ -1,0 +1,18 @@
+{
+	"mod.name": "Haven – Kolekcja historyczna",
+	"mod.description": "Wybierz jedną edycję. Modern jest domyślnie aktywny; starsze edycje zastępują Modern.",
+	"mod.classic.name": "Przystań – Classic 1.43",
+	"mod.classic.description": "Dodaje miasto stworzeń morskich - Przystań",
+	"mod.classic.hotabalance.name": "HotA Balance – specjalizacje zaklęć",
+	"mod.classic.hotabalance.description": "Dostosowuje specjalizacje obrażeń do 20%, a Uleczenie do formuły HotA.",
+	"mod.legacy.hotabalance.name": "HotA Balance – specjalizacje zaklęć",
+	"mod.legacy.hotabalance.description": "Zwiększa skalowanie specjalizacji zaklęć do 20% na krok.",
+	"mod.modern.name": "Przystań – Modern 1.57",
+	"mod.modern.description": "Dodaje miasto stworzeń morskich - Przystań",
+	"mod.modern.hotabalance.name": "HotA Balance – specjalizacje zaklęć",
+	"mod.modern.hotabalance.description": "Dostosowuje specjalizacje obrażeń do 20%, a Uleczenie do formuły HotA.",
+	"mod.vovan.name": "Vovan 1.1",
+	"mod.vovan.description": "Historyczna edycja Haven autorstwa Vovan16.98.",
+	"mod.vovan.hotabalance.name": "HotA Balance – specjalizacje zaklęć",
+	"mod.vovan.hotabalance.description": "Zwiększa skalowanie specjalizacji zaklęć do 20% na krok."
+}

@@ -1,53 +1,53 @@
 {
-  "havC01": {
-    "description": "Aquarian: +1 Attack, Defence and Speed on water battlefield terrain."
-  },
-  "havC02": {
-    "description": "Aquarian: +1 Attack, Defence and Speed on water battlefield terrain."
-  },
-  "havC03": {
-    "description": "Aquarian: +1 Attack, Defence and Speed on water battlefield terrain."
-  },
-  "havC04": {
-    "description": "Aquarian: +1 Attack, Defence and Speed on water battlefield terrain.\n\nOne additional retaliation per round."
-  },
-  "havC05": {
-    "description": "Aquarian: +1 Attack, Defence and Speed on water battlefield terrain.\n\nShooter."
-  },
-  "havC06": {
-    "description": "Aquarian: +1 Attack, Defence and Speed on water battlefield terrain.\n\nShooter.\n\nIgnores 30% of the target’s Defence.\n\nPrecise Marking: one manual cast per battle. The marked enemy takes 50% more ranged damage for 3 turns. Air Shield and Precise Marking counter each other."
-  },
-  "havC07": {
-    "description": "Aquarian: +1 Attack, Defence and Speed on water battlefield terrain.\n\nLuck has a minimum of +1 when luck is available. Protects the hero’s army from whirlpool losses.\n\nCasts Advanced Fortune twice per battle, lasting 6 turns."
-  },
-  "havC08": {
-    "description": "Aquarian: +1 Attack, Defence and Speed on water battlefield terrain.\n\nLuck has a minimum of +1 when luck is available. Protects the hero’s army from whirlpool losses.\n\nCasts Advanced Fortune three times per battle, lasting 6 turns.\n\nSeduce: 20% chance after an attack to control a susceptible enemy stack until it is attacked or for 2 turns, whichever comes first. Undead, non-living and mind-immune targets are excluded.\n\nModern also explicitly excludes mechanical creatures and gargoyles."
-  },
-  "havC09": {
-    "description": "Aquarian: +1 Attack, Defence and Speed on water battlefield terrain.\n\nFlies over battlefield obstacles.\n\n100% reduction of damage from Water Magic spells. This is not immunity to all Water Magic effects."
-  },
-  "havC10": {
-    "description": "Aquarian: +1 Attack, Defence and Speed on water battlefield terrain.\n\nFlies over battlefield obstacles.\n\n100% reduction of damage from Water Magic spells. This is not immunity to all Water Magic effects.\n\nEnemies cannot retaliate against its attacks."
-  },
-  "havC11": {
-    "description": "Aquarian: +1 Attack, Defence and Speed on water battlefield terrain.\n\nTakes 30% less melee damage."
-  },
-  "havC12": {
-    "description": "Aquarian: +1 Attack, Defence and Speed on water battlefield terrain.\n\nTakes 50% less melee damage.\n\nBreath attack also hits the hex behind the target, including friendly troops."
-  },
-  "havC11B": {
-    "description": "Aquarian: +1 Attack, Defence and Speed on water battlefield terrain.\n\nShooter.\n\nNo ranged damage penalty for intervening siege walls.\n\nRanged attacks use the Ice Bolt spell-like attack.\n\nGrants the hero +300 sea movement points."
-  },
-  "havC12B": {
-    "description": "Aquarian: +1 Attack, Defence and Speed on water battlefield terrain.\n\nShooter.\n\nNo ranged damage penalty for intervening siege walls.\n\nRanged attacks use the Ice Bolt spell-like attack.\n\nGrants the hero +500 sea movement points.\n\nWater Vulnerability: 20% chance after attack under its trigger conditions. Affected enemies lose 3 Defence for 2 turns and take 50% more water spell damage for 4 turns.\n\nOn sand or water, automatically casts Power of Tides with a 3-turn interval and 2 casts. The spell grants maximum damage and +2 Speed for 3 turns to eligible allies."
-  },
-  "havC13": {
-    "description": "Aquarian: +1 Attack, Defence and Speed on water battlefield terrain.\n\nDragon nature. Can be targeted by Slayer. Does not fly."
-  },
-  "havC14": {
-    "description": "Aquarian: +1 Attack, Defence and Speed on water battlefield terrain.\n\nDragon nature. Can be targeted by Slayer. Does not fly.\n\nIgnores 20% of the target’s Defence.\n\nSea Wrath: before attacks, casts a cumulative +5% Attack and Defence buff on eligible friendly upgraded leviathans in the target area. Lasts until the end of combat."
-  },
-  "havYachtswoman": {
-    "description": "Aquarian: +1 Attack, Defence and Speed on water battlefield terrain.\n\nCommander. Develops separately from regular troops; requires the commander module.\n\nTakes 5% less spell damage.\n\nOne cast of Expert Bless per battle; base enchantment duration 1 turn."
-  }
+	"havC01" : {
+		"description" : "Aquarian: +1 Attack, Defence and Speed on water battlefield terrain."
+	},
+	"havC02" : {
+		"description" : "Aquarian: +1 Attack, Defence and Speed on water battlefield terrain."
+	},
+	"havC03" : {
+		"description" : "Aquarian: +1 Attack, Defence and Speed on water battlefield terrain."
+	},
+	"havC04" : {
+		"description" : "Aquarian: +1 Attack, Defence and Speed on water battlefield terrain.\n\nOne additional retaliation per round."
+	},
+	"havC05" : {
+		"description" : "Aquarian: +1 Attack, Defence and Speed on water battlefield terrain.\n\nShooter."
+	},
+	"havC06" : {
+		"description" : "Aquarian: +1 Attack, Defence and Speed on water battlefield terrain.\n\nShooter.\n\nIgnores 30% of the target’s Defence.\n\nPrecise Marking: one manual cast per battle. The marked enemy takes 50% more ranged damage for 3 turns. Air Shield and Precise Marking counter each other."
+	},
+	"havC07" : {
+		"description" : "Aquarian: +1 Attack, Defence and Speed on water battlefield terrain.\n\nLuck has a minimum of +1 when luck is available. Protects the hero’s army from whirlpool losses.\n\nCasts Advanced Fortune twice per battle, lasting 6 turns."
+	},
+	"havC08" : {
+		"description" : "Aquarian: +1 Attack, Defence and Speed on water battlefield terrain.\n\nLuck has a minimum of +1 when luck is available. Protects the hero’s army from whirlpool losses.\n\nCasts Advanced Fortune three times per battle, lasting 6 turns.\n\nSeduce: 20% chance after an attack to control a susceptible enemy stack until it is attacked or for 2 turns, whichever comes first. Undead, non-living and mind-immune targets are excluded.\n\nModern also explicitly excludes mechanical creatures and gargoyles."
+	},
+	"havC09" : {
+		"description" : "Aquarian: +1 Attack, Defence and Speed on water battlefield terrain.\n\nFlies over battlefield obstacles.\n\n100% reduction of damage from Water Magic spells. This is not immunity to all Water Magic effects."
+	},
+	"havC10" : {
+		"description" : "Aquarian: +1 Attack, Defence and Speed on water battlefield terrain.\n\nFlies over battlefield obstacles.\n\n100% reduction of damage from Water Magic spells. This is not immunity to all Water Magic effects.\n\nEnemies cannot retaliate against its attacks."
+	},
+	"havC11" : {
+		"description" : "Aquarian: +1 Attack, Defence and Speed on water battlefield terrain.\n\nTakes 30% less melee damage."
+	},
+	"havC12" : {
+		"description" : "Aquarian: +1 Attack, Defence and Speed on water battlefield terrain.\n\nTakes 50% less melee damage.\n\nBreath attack also hits the hex behind the target, including friendly troops."
+	},
+	"havC11B" : {
+		"description" : "Aquarian: +1 Attack, Defence and Speed on water battlefield terrain.\n\nShooter.\n\nNo ranged damage penalty for intervening siege walls.\n\nRanged attacks use the Ice Bolt spell-like attack.\n\nGrants the hero +300 sea movement points."
+	},
+	"havC12B" : {
+		"description" : "Aquarian: +1 Attack, Defence and Speed on water battlefield terrain.\n\nShooter.\n\nNo ranged damage penalty for intervening siege walls.\n\nRanged attacks use the Ice Bolt spell-like attack.\n\nGrants the hero +500 sea movement points.\n\nWater Vulnerability: 20% chance after attack under its trigger conditions. Affected enemies lose 3 Defence for 2 turns and take 50% more water spell damage for 4 turns.\n\nOn sand or water, automatically casts Power of Tides with a 3-turn interval and 2 casts. The spell grants maximum damage and +2 Speed for 3 turns to eligible allies."
+	},
+	"havC13" : {
+		"description" : "Aquarian: +1 Attack, Defence and Speed on water battlefield terrain.\n\nDragon nature. Can be targeted by Slayer. Does not fly."
+	},
+	"havC14" : {
+		"description" : "Aquarian: +1 Attack, Defence and Speed on water battlefield terrain.\n\nDragon nature. Can be targeted by Slayer. Does not fly.\n\nIgnores 20% of the target’s Defence.\n\nSea Wrath: before attacks, casts a cumulative +5% Attack and Defence buff on eligible friendly upgraded leviathans in the target area. Lasts until the end of combat."
+	},
+	"havYachtswoman" : {
+		"description" : "Aquarian: +1 Attack, Defence and Speed on water battlefield terrain.\n\nCommander. Develops separately from regular troops; requires the commander module.\n\nTakes 5% less spell damage.\n\nOne cast of Expert Bless per battle; base enchantment duration 1 turn."
+	}
 }

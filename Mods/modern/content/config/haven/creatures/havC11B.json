@@ -1,135 +1,135 @@
 {
-  "havC11B": {
-    "name": {
-      "plural": "Sea Mages",
-      "singular": "Sea Mage"
-    },
-    "advMapAmount": {
-      "max": 12,
-      "min": 5
-    },
-    "faction": "haven",
-    "aiValue": 1221,
-    "attack": 15,
-    "cost": {
-      "gold": 800
-    },
-    "damage": {
-      "max": 20,
-      "min": 15
-    },
-    "defense": 13,
-    "fightValue": 1046,
-    "graphics": {
-      "animation": "haven/battle/P6Ha.def",
-      "animationTime": {
-        "attack": 1,
-        "idle": 10,
-        "walk": 1
-      },
-      "map": "haven/map/AVWHAV15.def",
-      "iconSmall": "haven/iconsSmall/port15S",
-      "iconLarge": "haven/iconsBig/port15",
-      "timeBetweenFidgets": 1,
-      "missile": {
-        "projectile": "PICEE.DEF",
-        "attackClimaxFrame": 8,
-        "offset": {
-          "upperX": 41,
-          "upperY": -92,
-          "middleX": 58,
-          "middleY": -79,
-          "lowerX": 29,
-          "lowerY": -14
-        },
-        "frameAngles": [
-          90,
-          72,
-          45,
-          27,
-          0,
-          -27,
-          -45,
-          -72,
-          -90,
-          0,
-          0,
-          0
-        ]
-      }
-    },
-    "growth": 2,
-    "hitPoints": 70,
-    "level": 6,
-    "shots": 12,
-    "upgrades": [
-      "havC12B"
-    ],
-    "sound": {
-      "attack": "MAGEATTK.wav",
-      "defend": "MAGEWNCE.wav",
-      "killed": "haven/SAYLKILL.wav",
-      "move": "ENCHMOVE.wav",
-      "shoot": "ENCHSHOT.wav",
-      "wince": "haven/SAYLWNCE.wav"
-    },
-    "speed": 6,
-    "abilities": {
-      "shooter": {
-        "type": "SHOOTER"
-      },
-      "noPenalty": {
-        "type": "NO_WALL_PENALTY"
-      },
-      "navigationBoost": {
-        "type": "MOVEMENT",
-        "subtype": "heroMovementSea",
-        "val": 300,
-        "propagator": "HERO",
-        "description": "{Navigator}\nGrants the hero +300 sea movement points.",
-        "icon": "haven/icons/bonuses/e_whirl.png"
-      },
-      "iceIsComing": {
-        "type": "SPELL_LIKE_ATTACK",
-        "subtype": "iceShot",
-        "val": 1
-      },
-      "attackInWater": {
-        "type": "PRIMARY_SKILL",
-        "subtype": "attack",
-        "val": 1,
-        "limiters": [
-          {
-            "type": "CREATURE_TERRAIN_LIMITER",
-            "terrain": "water"
-          }
-        ],
-        "description": "{Aquarian}\n+1 Attack, Defence and Speed on water battlefield terrain.",
-        "icon": "haven/icons/bonuses/aquarian.png"
-      },
-      "defenceInWater": {
-        "type": "PRIMARY_SKILL",
-        "subtype": "defence",
-        "val": 1,
-        "limiters": [
-          {
-            "type": "CREATURE_TERRAIN_LIMITER",
-            "terrain": "water"
-          }
-        ],
-        "hidden": true
-      },
-      "speedInWater": {
-        "type": "STACKS_SPEED",
-        "val": 1,
-        "limiters": [
-          {
-            "type": "CREATURE_TERRAIN_LIMITER",
-            "terrain": "water"
-          }
-        ],
-        "hidden": true
-      }
-    }
-  }
+	"havC11B" : {
+		"name" : {
+			"plural" : "Sea Mages",
+			"singular" : "Sea Mage"
+		},
+		"advMapAmount" : {
+			"max" : 12,
+			"min" : 5
+		},
+		"faction" : "haven",
+		"aiValue" : 1221,
+		"attack" : 15,
+		"cost" : {
+			"gold" : 800
+		},
+		"damage" : {
+			"max" : 20,
+			"min" : 15
+		},
+		"defense" : 13,
+		"fightValue" : 1046,
+		"graphics" : {
+			"animation" : "haven/battle/P6Ha.def",
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
+			"map" : "haven/map/AVWHAV15.def",
+			"iconSmall" : "haven/iconsSmall/port15S",
+			"iconLarge" : "haven/iconsBig/port15",
+			"timeBetweenFidgets" : 1,
+			"missile" : {
+				"projectile" : "PICEE.DEF",
+				"attackClimaxFrame" : 8,
+				"offset" : {
+					"upperX" : 41,
+					"upperY" : -92,
+					"middleX" : 58,
+					"middleY" : -79,
+					"lowerX" : 29,
+					"lowerY" : -14
+				},
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
+			}
+		},
+		"growth" : 2,
+		"hitPoints" : 70,
+		"level" : 6,
+		"shots" : 12,
+		"upgrades" : [
+			"havC12B"
+		],
+		"sound" : {
+			"attack" : "MAGEATTK.wav",
+			"defend" : "MAGEWNCE.wav",
+			"killed" : "haven/SAYLKILL.wav",
+			"move" : "ENCHMOVE.wav",
+			"shoot" : "ENCHSHOT.wav",
+			"wince" : "haven/SAYLWNCE.wav"
+		},
+		"speed" : 6,
+		"abilities" : {
+			"shooter" : {
+				"type" : "SHOOTER"
+			},
+			"noPenalty" : {
+				"type" : "NO_WALL_PENALTY"
+			},
+			"navigationBoost" : {
+				"type" : "MOVEMENT",
+				"subtype" : "heroMovementSea",
+				"val" : 300,
+				"propagator" : "HERO",
+				"description" : "{Navigator}\nGrants the hero +300 sea movement points.",
+				"icon" : "haven/icons/bonuses/e_whirl.png"
+			},
+			"iceIsComing" : {
+				"type" : "SPELL_LIKE_ATTACK",
+				"subtype" : "iceShot",
+				"val" : 1
+			},
+			"attackInWater" : {
+				"type" : "PRIMARY_SKILL",
+				"subtype" : "attack",
+				"val" : 1,
+				"limiters" : [
+					{
+						"type" : "CREATURE_TERRAIN_LIMITER",
+						"terrain" : "water"
+					}
+				],
+				"description" : "{Aquarian}\n+1 Attack, Defence and Speed on water battlefield terrain.",
+				"icon" : "haven/icons/bonuses/aquarian.png"
+			},
+			"defenceInWater" : {
+				"type" : "PRIMARY_SKILL",
+				"subtype" : "defence",
+				"val" : 1,
+				"limiters" : [
+					{
+						"type" : "CREATURE_TERRAIN_LIMITER",
+						"terrain" : "water"
+					}
+				],
+				"hidden" : true
+			},
+			"speedInWater" : {
+				"type" : "STACKS_SPEED",
+				"val" : 1,
+				"limiters" : [
+					{
+						"type" : "CREATURE_TERRAIN_LIMITER",
+						"terrain" : "water"
+					}
+				],
+				"hidden" : true
+			}
+		}
+	}
 }

@@ -1,65 +1,65 @@
 {
-  "siren2": {
-    "name": {
-      "plural": "Devil's Sirens",
-      "singular": "Devil's Siren"
-    },
-    "advMapAmount": {
-      "max": 16,
-      "min": 10
-    },
-    "faction": "haven-original",
-    "aiValue": 515,
-    "attack": 10,
-    "cost": {
-      "gold": 330
-    },
-    "damage": {
-      "max": 8,
-      "min": 7
-    },
-    "defense": 9,
-    "fightValue": 515,
-    "graphics": {
-      "animation": "haven-original/battle/siren2.def",
-      "animationTime": {
-        "attack": 1,
-        "idle": 10,
-        "walk": 1
-      },
-      "map": "haven-original/map/siren2mini.def",
-      "iconSmall": "haven-original/iconsSmall/siren2s.png",
-      "iconLarge": "haven-original/iconsBig/siren2l.png",
-      "timeBetweenFidgets": 1
-    },
-    "growth": 4,
-    "hitPoints": 29,
-    "level": 4,
-    "sound": {
-      "attack": "haven-original/sirenkiss.wav",
-      "defend": "haven-original/sirenhit.wav",
-      "killed": "haven-original/sirendie.wav",
-      "move": "HARPMOVE.wav",
-      "wince": "haven-original/sirenhit.wav"
-    },
-    "speed": 9,
-    "abilities": {
-      "canFly": {
-        "type": "FLYING"
-      },
-      "castsBloodlust": {
-        "type": "SPELLCASTER",
-        "subtype": "spell.bloodlust",
-        "val": 2
-      },
-      "castsCount": {
-        "type": "CASTS",
-        "val": 4
-      },
-      "castLength": {
-        "type": "CREATURE_ENCHANT_POWER",
-        "val": 3
-      }
-    }
-  }
+	"siren2" : {
+		"name" : {
+			"plural" : "Devil's Sirens",
+			"singular" : "Devil's Siren"
+		},
+		"advMapAmount" : {
+			"max" : 16,
+			"min" : 10
+		},
+		"faction" : "haven-original",
+		"aiValue" : 515,
+		"attack" : 10,
+		"cost" : {
+			"gold" : 330
+		},
+		"damage" : {
+			"max" : 8,
+			"min" : 7
+		},
+		"defense" : 9,
+		"fightValue" : 515,
+		"graphics" : {
+			"animation" : "haven-original/battle/siren2.def",
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
+			"map" : "haven-original/map/siren2mini.def",
+			"iconSmall" : "haven-original/iconsSmall/siren2s.png",
+			"iconLarge" : "haven-original/iconsBig/siren2l.png",
+			"timeBetweenFidgets" : 1
+		},
+		"growth" : 4,
+		"hitPoints" : 29,
+		"level" : 4,
+		"sound" : {
+			"attack" : "haven-original/sirenkiss.wav",
+			"defend" : "haven-original/sirenhit.wav",
+			"killed" : "haven-original/sirendie.wav",
+			"move" : "HARPMOVE.wav",
+			"wince" : "haven-original/sirenhit.wav"
+		},
+		"speed" : 9,
+		"abilities" : {
+			"canFly" : {
+				"type" : "FLYING"
+			},
+			"castsBloodlust" : {
+				"type" : "SPELLCASTER",
+				"subtype" : "spell.bloodlust",
+				"val" : 2
+			},
+			"castsCount" : {
+				"type" : "CASTS",
+				"val" : 4
+			},
+			"castLength" : {
+				"type" : "CREATURE_ENCHANT_POWER",
+				"val" : 3
+			}
+		}
+	}
 }

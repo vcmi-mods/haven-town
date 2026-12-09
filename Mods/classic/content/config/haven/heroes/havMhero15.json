@@ -1,58 +1,58 @@
 {
-	"havMhero15": {
-		"class": "havMhero",
-		"female": true,
-		"texts": {
-			"name": "Amber",
-			"biography": "Amber is similar with his father Andal from almost all aspects. She knew his father as a 'famous' smuggler who can always collect crystal and gems. The girl is good at business as well as his father. Nowadays she left his father because he chose to become a servant of King Bidley. She disagreed with his decision and finally decided to start a new life, with herself.",
-			"specialty": {
-				"tooltip": "No description",
-				"name": "+1 Gems",
-				"description": "Increases kingdom's gems production by 1 per day."
+	"havMhero15" : {
+		"class" : "havMhero",
+		"female" : true,
+		"texts" : {
+			"name" : "Amber",
+			"biography" : "Amber is similar with his father Andal from almost all aspects. She knew his father as a 'famous' smuggler who can always collect crystal and gems. The girl is good at business as well as his father. Nowadays she left his father because he chose to become a servant of King Bidley. She disagreed with his decision and finally decided to start a new life, with herself.",
+			"specialty" : {
+				"tooltip" : "No description",
+				"name" : "+1 Gems",
+				"description" : "Increases kingdom's gems production by 1 per day."
 			}
 		},
-		"images": {
-			"specialtySmall": "haven/heroes/havHero15/skill15S.png",
-			"specialtyLarge": "haven/heroes/havHero15/skill15.png",
-			"large": "haven/heroes/havHero15/hero15.png",
-			"small": "haven/heroes/havHero15/hero15S.png"
+		"images" : {
+			"specialtySmall" : "haven/heroes/havHero15/skill15S.png",
+			"specialtyLarge" : "haven/heroes/havHero15/skill15.png",
+			"large" : "haven/heroes/havHero15/hero15.png",
+			"small" : "haven/heroes/havHero15/hero15S.png"
 		},
-		"spellbook": [
+		"spellbook" : [
 			"haste"
 		],
-		"army": [
+		"army" : [
 			{
-				"creature": "havC01",
-				"max": 30,
-				"min": 20
+				"creature" : "havC01",
+				"max" : 30,
+				"min" : 20
 			},
 			{
-				"creature": "havC03",
-				"max": 10,
-				"min": 8
+				"creature" : "havC03",
+				"max" : 10,
+				"min" : 8
 			},
 			{
-				"creature": "havC05",
-				"max": 6,
-				"min": 5
+				"creature" : "havC05",
+				"max" : 6,
+				"min" : 5
 			}
 		],
-		"skills": [
+		"skills" : [
 			{
-				"level": "basic",
-				"skill": "waterMagic"
+				"level" : "basic",
+				"skill" : "waterMagic"
 			},
 			{
-				"level": "basic",
-				"skill": "wisdom"
+				"level" : "basic",
+				"skill" : "wisdom"
 			}
 		],
-		"specialty": {
-			"bonuses": {
-				"mercury": {
-					"subtype": "gems",
-					"type": "GENERATE_RESOURCE",
-					"val": 1
+		"specialty" : {
+			"bonuses" : {
+				"mercury" : {
+					"subtype" : "gems",
+					"type" : "GENERATE_RESOURCE",
+					"val" : 1
 				}
 			}
 		}

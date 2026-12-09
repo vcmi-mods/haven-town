@@ -1,54 +1,54 @@
 {
-	"siren1": {
-		"name": {
-			"plural": "Sirens",
-			"singular": "Siren"
+	"siren1" : {
+		"name" : {
+			"plural" : "Sirens",
+			"singular" : "Siren"
 		},
-		"advMapAmount": {
-			"max": 20,
-			"min": 10
+		"advMapAmount" : {
+			"max" : 20,
+			"min" : 10
 		},
-		"faction": "haven-old",
-		"aiValue": 515,
-		"attack": 9,
-		"cost": {
-			"gold": 300
+		"faction" : "haven-old",
+		"aiValue" : 515,
+		"attack" : 9,
+		"cost" : {
+			"gold" : 300
 		},
-		"damage": {
-			"max": 10,
-			"min": 5
+		"damage" : {
+			"max" : 10,
+			"min" : 5
 		},
-		"defense": 9,
-		"fightValue": 496,
-		"graphics": {
-			"animation": "haven/battle/siren1.def",
-			"animationTime": {
-				"attack": 1,
-				"idle": 10,
-				"walk": 1
+		"defense" : 9,
+		"fightValue" : 496,
+		"graphics" : {
+			"animation" : "haven/battle/siren1.def",
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
 			},
-			"map": "haven/map/siren1mini.def",
-			"iconSmall": "haven/iconsSmall/siren1s.png",
-			"iconLarge": "haven/iconsBig/siren1l.png",
-			"timeBetweenFidgets": 1
+			"map" : "haven/map/siren1mini.def",
+			"iconSmall" : "haven/iconsSmall/siren1s.png",
+			"iconLarge" : "haven/iconsBig/siren1l.png",
+			"timeBetweenFidgets" : 1
 		},
-		"growth": 5,
-		"hitPoints": 30,
-		"level": 4,
-		"upgrades": [
+		"growth" : 5,
+		"hitPoints" : 30,
+		"level" : 4,
+		"upgrades" : [
 			"siren2"
 		],
-		"sound": {
-			"attack": "haven/sirenkiss.wav",
-			"defend": "haven/sirenhit.wav",
-			"killed": "haven/sirendie.wav",
-			"move": "HARPMOVE.wav",
-			"wince": "haven/sirenhit.wav"
+		"sound" : {
+			"attack" : "haven/sirenkiss.wav",
+			"defend" : "haven/sirenhit.wav",
+			"killed" : "haven/sirendie.wav",
+			"move" : "HARPMOVE.wav",
+			"wince" : "haven/sirenhit.wav"
 		},
-		"speed": 7,
-		"abilities": {
-			"canFly": {
-				"type": "FLYING"
+		"speed" : 7,
+		"abilities" : {
+			"canFly" : {
+				"type" : "FLYING"
 			}
 		}
 	}

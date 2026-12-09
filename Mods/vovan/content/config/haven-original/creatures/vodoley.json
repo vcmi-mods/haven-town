@@ -1,87 +1,87 @@
 {
-  "havVodoley": {
-    "name": {
-      "plural": "Water Bearers",
-      "singular": "Water Bearer"
-    },
-    "faction": "haven-original",
-    "aiValue": 1021,
-    "special": true,
-    "attack": 6,
-    "damage": {
-      "max": 16,
-      "min": 6
-    },
-    "defense": 6,
-    "fightValue": 916,
-    "graphics": {
-      "animation": "haven-original/battle/vodoley",
-      "iconSmall": "haven-original/iconsSmall/cmd2r",
-      "iconLarge": "haven-original/iconsBig/cmd2r.png",
-      "timeBetweenFidgets": 1,
-      "animationTime": {
-        "walk": 1.0,
-        "idle": 10.0,
-        "attack": 1.0
-      },
-      "missile": {
-        "projectile": "PORCHX",
-        "attackClimaxFrame": 6,
-        "offset": {
-          "lowerX": 42,
-          "lowerY": -83,
-          "middleX": 42,
-          "middleY": -83,
-          "upperX": 42,
-          "upperY": -83
-        },
-        "frameAngles": [
-          90,
-          72,
-          45,
-          27,
-          0,
-          -27,
-          -45,
-          -72,
-          -90,
-          0,
-          0,
-          0
-        ]
-      }
-    },
-    "growth": 1,
-    "hitPoints": 60,
-    "level": 0,
-    "shots": 24,
-    "sound": {
-      "attack": "TROGATTK.wav",
-      "defend": "TROGDFND.wav",
-      "killed": "TROGKILL.wav",
-      "move": "TROGMOVE.wav",
-      "wince": "TROGWNCE.wav"
-    },
-    "speed": 7,
-    "abilities": {
-      "noRetalitation": {
-        "type": "BLOCKS_RETALIATION"
-      },
-      "enemyDefenceReduction": {
-        "type": "ENEMY_DEFENCE_REDUCTION",
-        "val": 30
-      },
-      "canShoot": {
-        "type": "SHOOTER"
-      },
-      "generalDamageReduction": {
-        "type": "GENERAL_DAMAGE_REDUCTION",
-        "subtype": "damageTypeMelee",
-        "val": 30
-      }
-    },
-    "cost": {
-      "gold": 0
-    }
-  }
+	"havVodoley" : {
+		"name" : {
+			"plural" : "Water Bearers",
+			"singular" : "Water Bearer"
+		},
+		"faction" : "haven-original",
+		"aiValue" : 1021,
+		"special" : true,
+		"attack" : 6,
+		"damage" : {
+			"max" : 16,
+			"min" : 6
+		},
+		"defense" : 6,
+		"fightValue" : 916,
+		"graphics" : {
+			"animation" : "haven-original/battle/vodoley",
+			"iconSmall" : "haven-original/iconsSmall/cmd2r",
+			"iconLarge" : "haven-original/iconsBig/cmd2r.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1.0,
+				"idle" : 10.0,
+				"attack" : 1.0
+			},
+			"missile" : {
+				"projectile" : "PORCHX",
+				"attackClimaxFrame" : 6,
+				"offset" : {
+					"lowerX" : 42,
+					"lowerY" : -83,
+					"middleX" : 42,
+					"middleY" : -83,
+					"upperX" : 42,
+					"upperY" : -83
+				},
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
+			}
+		},
+		"growth" : 1,
+		"hitPoints" : 60,
+		"level" : 0,
+		"shots" : 24,
+		"sound" : {
+			"attack" : "TROGATTK.wav",
+			"defend" : "TROGDFND.wav",
+			"killed" : "TROGKILL.wav",
+			"move" : "TROGMOVE.wav",
+			"wince" : "TROGWNCE.wav"
+		},
+		"speed" : 7,
+		"abilities" : {
+			"noRetalitation" : {
+				"type" : "BLOCKS_RETALIATION"
+			},
+			"enemyDefenceReduction" : {
+				"type" : "ENEMY_DEFENCE_REDUCTION",
+				"val" : 30
+			},
+			"canShoot" : {
+				"type" : "SHOOTER"
+			},
+			"generalDamageReduction" : {
+				"type" : "GENERAL_DAMAGE_REDUCTION",
+				"subtype" : "damageTypeMelee",
+				"val" : 30
+			}
+		},
+		"cost" : {
+			"gold" : 0
+		}
+	}
 }

@@ -1,48 +1,48 @@
 {
-	"havC12B": {
-		"name": {
-			"plural": "Hydromancers",
-			"singular": "Hydromancer"
+	"havC12B" : {
+		"name" : {
+			"plural" : "Hydromancers",
+			"singular" : "Hydromancer"
 		},
-		"advMapAmount": {
-			"max": 10,
-			"min": 5
+		"advMapAmount" : {
+			"max" : 10,
+			"min" : 5
 		},
-		"faction": "haven",
-		"aiValue": 1440,
-		"attack": 17,
-		"cost": {
-			"gold": 1100
+		"faction" : "haven",
+		"aiValue" : 1440,
+		"attack" : 17,
+		"cost" : {
+			"gold" : 1100
 		},
-		"damage": {
-			"max": 20,
-			"min": 16
+		"damage" : {
+			"max" : 20,
+			"min" : 16
 		},
-		"defense": 13,
-		"fightValue": 1108,
-		"graphics": {
-			"animation": "haven/battle/P6Hb.def",
-			"animationTime": {
-				"attack": 1,
-				"idle": 10,
-				"walk": 1
+		"defense" : 13,
+		"fightValue" : 1108,
+		"graphics" : {
+			"animation" : "haven/battle/P6Hb.def",
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
 			},
-			"map": "haven/map/AVWHAV16.def",
-			"iconSmall": "haven/iconsSmall/port16S.png",
-			"iconLarge": "haven/iconsBig/port16.png",
-			"timeBetweenFidgets": 1,
-			"missile": {
-				"projectile": "PICEE.DEF",
-				"attackClimaxFrame": 8,
-				"offset": {
-					"upperX": 41,
-					"upperY": -92,
-					"middleX": 58,
-					"middleY": -79,
-					"lowerX": 29,
-					"lowerY": -14
+			"map" : "haven/map/AVWHAV16.def",
+			"iconSmall" : "haven/iconsSmall/port16S.png",
+			"iconLarge" : "haven/iconsBig/port16.png",
+			"timeBetweenFidgets" : 1,
+			"missile" : {
+				"projectile" : "PICEE.DEF",
+				"attackClimaxFrame" : 8,
+				"offset" : {
+					"upperX" : 41,
+					"upperY" : -92,
+					"middleX" : 58,
+					"middleY" : -79,
+					"lowerX" : 29,
+					"lowerY" : -14
 				},
-				"frameAngles": [
+				"frameAngles" : [
 					90,
 					72,
 					45,
@@ -58,60 +58,60 @@
 				]
 			}
 		},
-		"growth": 2,
-		"hitPoints": 70,
-		"level": 6,
-		"shots": 16,
-		"sound": {
-			"attack": "MAGEATTK.wav",
-			"defend": "MAGEWNCE.wav",
-			"killed": "haven/SAYLKILL.wav",
-			"move": "ENCHMOVE.wav",
-			"shoot": "ENCHSHOT.wav",
-			"wince": "haven/SAYLWNCE.wav"
+		"growth" : 2,
+		"hitPoints" : 70,
+		"level" : 6,
+		"shots" : 16,
+		"sound" : {
+			"attack" : "MAGEATTK.wav",
+			"defend" : "MAGEWNCE.wav",
+			"killed" : "haven/SAYLKILL.wav",
+			"move" : "ENCHMOVE.wav",
+			"shoot" : "ENCHSHOT.wav",
+			"wince" : "haven/SAYLWNCE.wav"
 		},
-		"speed": 8,
-		"abilities": {
-			"shooter": {
-				"type": "SHOOTER"
+		"speed" : 8,
+		"abilities" : {
+			"shooter" : {
+				"type" : "SHOOTER"
 			},
-			"iceIsComing": {
-				"type": "SPELL_LIKE_ATTACK",
-				"subtype": "iceShot",
-				"val": 1
+			"iceIsComing" : {
+				"type" : "SPELL_LIKE_ATTACK",
+				"subtype" : "iceShot",
+				"val" : 1
 			},
-			"noPenalty": {
-				"type": "NO_WALL_PENALTY"
+			"noPenalty" : {
+				"type" : "NO_WALL_PENALTY"
 			},
-			"caster": {
-				"type": "SPELL_AFTER_ATTACK",
-				"addInfo": [
+			"caster" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"addInfo" : [
 					1,
 					1,
 					-1
 				],
-				"subtype": "havenWaterWeaken",
-				"val": 20
+				"subtype" : "havenWaterWeaken",
+				"val" : 20
 			},
-			"navigationBoost": {
-				"type": "MOVEMENT",
-				"subtype": "heroMovementSea",
-				"val": 500,
-				"propagator": "HERO"
+			"navigationBoost" : {
+				"type" : "MOVEMENT",
+				"subtype" : "heroMovementSea",
+				"val" : 500,
+				"propagator" : "HERO"
 			},
-			"enraged": {
-				"type": "ENCHANTER",
-				"subtype": "havenSpell05",
-				"val": 3,
-				"addInfo": 3,
-				"limiters": [
+			"enraged" : {
+				"type" : "ENCHANTER",
+				"subtype" : "havenSpell05",
+				"val" : 3,
+				"addInfo" : 3,
+				"limiters" : [
 					"CREATURE_NATIVE_TERRAIN"
 				]
 			},
-			"castsCount": {
-				"type": "CASTS",
-				"val": 2,
-				"limiters": [
+			"castsCount" : {
+				"type" : "CASTS",
+				"val" : 2,
+				"limiters" : [
 					"CREATURE_NATIVE_TERRAIN"
 				]
 			}
