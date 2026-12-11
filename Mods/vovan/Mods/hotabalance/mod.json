@@ -24,5 +24,10 @@
 		"translations" : [
 			"translation/russian.json"
 		]
+	},
+	"english" : {
+		"translations" : [
+			"translation/specialties-english.json"
+		]
 	}
 }
