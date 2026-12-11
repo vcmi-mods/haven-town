@@ -24,7 +24,7 @@
 	},
 	"english" : {
 		"translations" : [
-			"translation/english.json"
+			"translation/specialties-english.json"
 		]
 	},
 	"chinese" : {
