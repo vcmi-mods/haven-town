@@ -53,7 +53,7 @@
 			"lucky" : {
 				"type" : "LUCK",
 				"val" : 1,
-				"valueType" : "INDEPENDENT_MAX",
+				"valueType" : "AT_LEAST",
 				"description" : "{Positive luck}\nMermaid's luck cannot be decreased below +1",
 				"icon" : "haven/icons/bonuses/positiveluck.png"
 			},

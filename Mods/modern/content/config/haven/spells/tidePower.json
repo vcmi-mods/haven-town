@@ -53,7 +53,7 @@
 							"alwaysMaximumDamage" : {
 								"val" : 0,
 								"type" : "ALWAYS_MAXIMUM_DAMAGE",
-								"valueType" : "INDEPENDENT_MAX",
+								"valueType" : "AT_LEAST",
 								"duration" : "N_TURNS",
 								"turns" : 3
 							},
