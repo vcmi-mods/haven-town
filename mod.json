@@ -1,6 +1,6 @@
 {
 	"name" : "Haven – Legacy Collection",
-	"description" : "Choose exactly one edition. Modern is enabled on first activation. Older editions are optional replacements.",
+	"description" : "Four historical editions of Haven. Choose exactly one: Modern (default), Classic, Origins or Vovan's Edition. See the player guide for differences.",
 	"author" : "Ganymed, Necronix, Deo, acidchalk, Ben Yan, Vovan16.98; see edition credits",
 	"version" : "1.58.0",
 	"modType" : "Town",
@@ -14,7 +14,7 @@
 	],
 	"polish" : {
 		"name" : "Haven – Kolekcja historyczna",
-		"description" : "Wybierz jedną edycję. Modern jest domyślnie aktywny; starsze edycje zastępują Modern.",
+		"description" : "Cztery historyczne edycje Przystani. Wybierz jedną: Modern (domyślna), Classic, Origins lub Vovan’s Edition. Różnice opisano w instrukcji gracza.",
 		"translations" : [
 			"translation/polish.json"
 		]

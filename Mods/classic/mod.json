@@ -1,6 +1,6 @@
 {
-	"name" : "Classic 1.43",
-	"description" : "Haven Classic 1.43 – historical pre-remake town and mechanics.",
+	"name" : "Haven – Classic",
+	"description" : "The pre-remake pirate and sea-creature roster, with Smoke Shell, a visit-based Lighthouse and historical recruitment costs.",
 	"author" : "Ganymed, Necronix, Deo. VCMI port acidchalk.Updated by Ben Yan(Turbanellos) in March 2022.",
 	"contact" : "http://storm-team.3dn.ru/index/haven_description/0-26",
 	"version" : "1.43",
@@ -163,22 +163,22 @@
 		"haven-town.vovan"
 	],
 	"chinese" : {
-		"name" : "峡湾 – Classic 1.43",
+		"name" : "峡湾 – Classic",
 		"description" : "峡湾是独立于港口的种族。因为彼得利用深渊号角的力量统一了瑞格纳，而不服从者则想要摆脱深渊号角的控制。这些海盗也因此去深海寻找克制这件神器的力量。",
 		"translations" : [
 			"translation/haven/chinese.json"
 		]
 	},
 	"german" : {
-		"name" : "Hafen – Classic 1.43",
+		"name" : "Hafen – Classic",
 		"description" : "Hafen Stadt",
 		"translations" : [
 			"translation/haven/german.json"
 		]
 	},
 	"polish" : {
-		"name" : "Przystań – Classic 1.43",
-		"description" : "Dodaje miasto stworzeń morskich - Przystań",
+		"name" : "Przystań – Classic",
+		"description" : "Edycja sprzed przebudowy: piraci i stworzenia morskie, Smoke Shell, latarnia odwiedzana przez bohatera i historyczne koszty rekrutacji.",
 		"translations" : [
 			"translation/haven/polish.json",
 			"translation/wiki-polish.json",
@@ -186,14 +186,14 @@
 		]
 	},
 	"czech" : {
-		"name" : "Přístav – Classic 1.43",
+		"name" : "Přístav – Classic",
 		"description" : "Nové město Přístav",
 		"translations" : [
 			"translation/haven/czech.json"
 		]
 	},
 	"russian" : {
-		"name" : "Гавань – Classic 1.43",
+		"name" : "Гавань – Classic",
 		"description" : "Добавляет город морских существ - Гавань",
 		"translations" : [
 			"translation/haven/russian.json",

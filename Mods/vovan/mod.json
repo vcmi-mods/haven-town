@@ -1,6 +1,6 @@
 {
-	"name" : "Vovan 1.1",
-	"description" : "Haven Town (original)",
+	"name" : "Haven – Vovan's Edition",
+	"description" : "Vovan16.98’s historical alternative: Sirens or Sea Lizards, distinct town buildings, a Navigation tutor and the Ghost Ship Grail.",
 	"author" : "Vovan16.98, Ganymed, Necronix, Deo. VCMI port acidchalk.",
 	"contact" : "",
 	"version" : "1.1",
@@ -88,20 +88,20 @@
 		"haven-town.legacy"
 	],
 	"english" : {
-		"name" : "Vovan 1.1",
-		"description" : "Historical Haven edition by Vovan16.98."
+		"name" : "Haven – Vovan's Edition",
+		"description" : "Vovan16.98’s historical alternative: Sirens or Sea Lizards, distinct town buildings, a Navigation tutor and the Ghost Ship Grail."
 	},
 	"polish" : {
 		"translations" : [
 			"translation/wiki-polish.json",
 			"translation/stackExperience-polish.json"
 		],
-		"name" : "Vovan 1.1",
-		"description" : "Historyczna edycja Haven autorstwa Vovan16.98."
+		"name" : "Przystań – Vovan's Edition",
+		"description" : "Historyczna alternatywa Vovan16.98: syreny lub morskie jaszczury, odmienne budynki, nauka Nawigacji i Graal Ghost Ship."
 	},
 	"language" : "english",
 	"russian" : {
-		"name" : "Vovan 1.1",
+		"name" : "Haven – Vovan's Edition",
 		"description" : "Историческая версия Гавани от Vovan16.98.",
 		"translations" : [
 			"translation/russian.json"
