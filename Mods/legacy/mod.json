@@ -1,6 +1,6 @@
 {
-	"name" : "Legacy 1.12",
-	"description" : "Old version of Haven Town",
+	"name" : "Haven – Origins",
+	"description" : "The early Haven roster: Tritons, Crabs, Undines, Sirens and Octopuses, with a five-level Mage Guild and the Angler.",
 	"author" : "Ganymed, Necronix, Deo. VCMI port acidchalk.",
 	"contact" : "http://storm-team.3dn.ru/index/haven_description/0-26",
 	"version" : "1.12",
@@ -107,6 +107,8 @@
 		"translations" : [
 			"translation/wiki-polish.json",
 			"translation/stackExperience-polish.json"
-		]
+		],
+		"name" : "Przystań – Origins",
+		"description" : "Wczesna Przystań: trytony, kraby, undyny, syreny i ośmiornice, pięciopoziomowa gildia magów oraz Angler."
 	}
 }
